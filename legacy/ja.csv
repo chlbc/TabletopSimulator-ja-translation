@@ -1,0 +1,2027 @@
+Key,Desc,Default,Japanese
+_Title,日本語,,
+_Author,CHLBC,,
+(?) or (-) will bring up a menu with all the controls. Open and close this menu to proceed. Optionally you can press (Esc) then click 'Help Menu'.,,"<?> or </> will bring up a menu with all the controls.
+Open and close this menu to proceed.
+Optionally you can press <Esc> then click 'Help Menu'.","<?> または </> を押すと、すべての操作を確認できるメニューが表示されます。
+このメニューを一度開いて閉じると先に進めます。
+<Esc> を押して「ヘルプメニュー」をクリックすることもできます。"
+(A) on an object to bring it up.,,<A> on an object to bring it up.,オブジェクトの上で <A> を押すと表示されます。
+(Back) will bring up a menu with all the controls. Open and close the menu by hitting (Back) Twice.,,"<Back> will bring up a menu with all the controls.
+Open and close the menu by hitting <Back> Twice.","<Back> を押すと、すべての操作を確認できるメニューが表示されます。
+<Back> を2回押してメニューを開閉してください。"
+(Click) Reset,,(Click) Reset,（クリック）リセット
+(Click) Zoom,,(Click) Zoom,（クリック）ズーム
+(Left Click) and hold your mouse on the deck.,,<Left Click> and hold your mouse on the deck.,デッキの上でマウスの <左クリック> を押し続けてください。
+(Left Click) and quickly drag away from the deck.,,<Left Click> and quickly drag away from the deck.,<左クリック> したまま、デッキの外へ素早くドラッグしてください。
+(Optional) An additional AssetBundle that can be used for shared effects between multiple objects to avoid duplication in memory. Great for sound and particle effects.,,(Optional) An additional AssetBundle that can be used for shared effects between multiple objects to avoid duplication in memory. Great for sound and particle effects.,（任意）複数のオブジェクトで共有するエフェクト用の追加 AssetBundle です。メモリ上の重複を避けられます。サウンドやパーティクルエフェクトに最適です。
+(Optional) Back image can be left blank.,,(Optional) Back image can be left blank.,（任意）裏面画像は空欄でもかまいません。
+(Optional) Custom model will by default generate a box collider for your model. Only use if a more accurate collider is needed due to performance costs. Supports compound colliders if there are multiple meshes (convex only). (255 triangles and triangulated.,,(Optional) Custom model will by default generate a box collider for your model. Only use if a more accurate collider is needed due to performance costs. Supports compound colliders if there are multiple meshes (convex only). <255 triangles and triangulated.,（任意）カスタムモデルには、既定でボックスコライダーが生成されます。処理負荷がかかるため、より正確なコライダーが必要な場合にのみ使用してください。メッシュが複数ある場合は複合コライダーに対応します（凸形状のみ）。三角形255未満で、三角形分割済みであること。
+(Optional) Game Types:,,(Optional) Game Types:,（任意）ゲームの種類：
+(Optional) Number of Players:,,(Optional) Number of Players:,（任意）プレイ人数：
+"(Optional) Only used if mesh collider is supplied. Non-convex collision only works on locked objects, but allows colliders with holes (ex, Chinese Checker Board). If you need a non-convex collider on a moving object use multiple meshes on your supplied collider with this setting off.",,"(Optional) Only used if mesh collider is supplied. Non-convex collision only works on locked objects, but allows colliders with holes (ex, Chinese Checker Board). If you need a non-convex collider on a moving object use multiple meshes on your supplied collider with this setting off.",（任意）メッシュコライダーを指定した場合にのみ使用します。非凸形状の衝突判定は固定したオブジェクトでのみ機能しますが、穴のあるコライダー（例：ダイヤモンドゲームの盤）を使えます。動くオブジェクトに非凸コライダーが必要な場合は、この設定をオフにして、複数のメッシュで構成したコライダーを使用してください。
+"(Optional) Upload the diffuse-image texture for your model to a web host, then copy paste the direct link here.",,"(Optional) Upload the diffuse/image texture for your model to a web host, then copy paste the direct link here.",（任意）モデル用のディフューズ／画像テクスチャをWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+"(Optional) Upload the normal-bump texture for your model to a web host, then copy paste the direct link here.",,"(Optional) Upload the normal/bump texture for your model to a web host, then copy paste the direct link here.",（任意）モデル用のノーマル／バンプテクスチャをWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+"(Optional) Upload your image to a web host, then copy paste the direct link here.",,"(Optional) Upload your image to a web host, then copy paste the direct link here.",（任意）画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+(Optional) Workshop Thumbnail URL:,,(Optional) Workshop Thumbnail Url:,（任意）ワークショップのサムネイルURL：
+(Right Bumper) and hold your pointer on the deck.,,<Right Bumper> and hold your pointer on the deck.,デッキにポインターを合わせて <右バンパー> を押し続けてください。
+(Right Bumper) and quickly drag away from the deck.,,<Right Bumper> and quickly drag away from the deck.,<右バンパー> を押したまま、デッキの外へ素早くドラッグしてください。
+(Right Click) on an object to bring it up.,,<Right Click> on an object to bring it up.,オブジェクトを <右クリック> すると表示されます。
+(Root Folder),,<Root Folder>,<ルートフォルダ>
+({0}) and hold your hand on the deck.,,<{0}> and hold your hand on the deck.,デッキに手を置いて <{0}> を押し続けてください。
+({0}) and quickly drag away from the deck.,,<{0}> and quickly drag away from the deck.,<{0}> を押したまま、デッキの外へ素早くドラッグしてください。
+10 digit number found in the URL of your mod on the Workshop,,10 digit number found in the URL of your mod on the Workshop,ワークショップのMODのURLに含まれる10桁の番号
+1ST PERSON CAMERA,,1St Person Camera,一人称視点カメラ
+1st Person,,1st Person,一人称視点
+2D,,2D,2D
+"2D Art, UI, DLCs & PR",,"2D art, UI, DLCs",2Dアート、UI、DLC
+2D Pointer,,2D Pointer,2Dポインター
+2D or 3D,,2D or 3D,2Dまたは3D
+2d3dlong,,"When in 2D measurements will be flattened onto the horizontal plane.  
+
+When in 3D height will be incorporated into the measurement.","2Dでは、計測は水平面に投影されます。
+
+3Dでは、高さも計測に含まれます。"
+3D,,3D,3D
+3D Pointer,,3D Pointer,3Dポインター
+3D Prop Art,,3D Prop Art,3D小道具アート
+3RD-TOP DOWN CAMERA,,3RD/Top Down Camera,三人称／見下ろしカメラ
+3rd Person,,3rd Person,三人称視点
+ADD AUDIO,,ADD AUDIO,音声を追加
+ADVANCED,,Advanced,詳細
+ALL SERVERS,,All Servers,すべてのサーバー
+ALL TAGS,,All Tags,すべてのタグ
+ALT Zoom and Hidden Areas do not work on it.,,ALT Zoom and Hidden Areas do not work on it.,ALTズームと非公開エリアは使用できません。
+APPLY,,Apply,適用
+Abstract Games,,Abstract Games,アブストラクトゲーム
+Action,,Action,アクション
+Active Tags Displayed Here!,,Active Tags Displayed Here!,有効なタグはここに表示されます
+Add Custom Tag:,,Add Custom Tag:,カスタムタグを追加：
+Add New,,Add New,新規追加
+Add Tag:,,Add Tag:,タグを追加：
+Add a tag to the selected components.,,Add a tag to the selected components.,選択したコンポーネントにタグを追加します。
+Additive Load,,Additive Load,追加読み込み
+Adds soft shadows to the scene for a greater sense of depth. Costly performance.,,Adds soft shadows to the scene for a greater sense of depth. Costly performance.,シーンにソフトシャドウを追加し、奥行き感を高めます。処理負荷は高めです。
+Admin,,Admin,管理者
+Advanced Mode,,Advanced Mode,上級モード
+Advanced Options,,Advanced Options,詳細オプション
+Align Zoomed Object,,Align Zoomed Object,ズーム対象の向きを揃える
+All,,All,すべて
+All Commands,,All Commands,すべてのコマンド
+All actions will be executed on all highlighted objects.,,All actions will be executed on all highlighted objects.,ハイライトされたすべてのオブジェクトに操作が実行されます。
+Allow Swapping,,Allow Swapping,交換を許可
+Allows player to be able to change their color-seat.,,Allows player to be able to change their color/seat.,プレイヤーが色／席を変更できるようにします。
+Allows players to be able to create or destroy hidden areas or randomize zones.,,Allows players to be able to create or destroy hidden areas or randomize zones.,プレイヤーが非公開エリアやランダム化ゾーンを作成・削除できるようにします。
+Allows players to be able to draw with the paint tool on the table.,,Allows players to be able to draw with the paint tool on the table.,プレイヤーがペイントツールでテーブルに描けるようにします。
+Allows players to be able to draw.,,Allows players to be able to draw.,プレイヤーが描画できるようにします。
+"Allows players to be able to interact with digital objects (Mp3 player, Counter, Clock etc).",,"Allows players to be able to interact with digital objects (Mp3 player, Counter, Clock etc).",プレイヤーがデジタルオブジェクト（MP3プレーヤー、カウンター、時計など）を操作できるようにします。
+"Allows players to be able to interact with digital objects (Tablet, Mp3 player, Counter, etc).",,"Allows players to be able to interact with digital objects (Tablet, Mp3 player, Counter, etc).",プレイヤーがデジタルオブジェクト（タブレット、MP3プレーヤー、カウンターなど）を操作できるようにします。
+Allows players to be able to interact with the music player.,,Allows players to be able to interact with the music player.,プレイヤーが音楽プレーヤーを操作できるようにします。
+Allows players to be able to interact with the tablets.,,Allows players to be able to interact with the tablets.,プレイヤーがタブレットを操作できるようにします。
+Allows players to be able to nudge objects.,,Allows players to be able to nudge objects.,プレイヤーがオブジェクトを小突けるようにします。
+Allows players to be able to peek under objects.,,Allows players to be able to peek under objects.,プレイヤーがオブジェクトの下をのぞき見できるようにします。
+Allows players to be able to save objects.,,Allows players to be able to save objects.,プレイヤーがオブジェクトを保存できるようにします。
+Allows players to be able to use the decal tool.,,Allows players to be able to use the decal tool.,プレイヤーがデカールツールを使えるようにします。
+Allows players to be able to use the line tool. This includes the to ping location.,,Allows players to be able to use the line tool. This includes the to ping location.,プレイヤーがラインツールを使えるようにします。位置ピンの表示も含みます。
+Allows players to combine objects together with the combine tool.,,Allows players to combine objects together with the combine tool.,プレイヤーが結合ツールでオブジェクトを結合できるようにします。
+Allows players to create or destroy joints.,,Allows players to create or destroy joints.,プレイヤーがジョイントを作成・削除できるようにします。
+Allows players to edit the notebook or text on screen.,,Allows players to edit the notebook or text on screen.,プレイヤーがノートや画面上のテキストを編集できるようにします。
+Allows players to flick objects.,,Allows players to flick objects.,プレイヤーがオブジェクトを弾けるようにします。
+Allows players to flip the table.,,Allows players to flip the table.,プレイヤーがテーブルをひっくり返せるようにします。
+Allows players to increase or decrease the size of objects.,,Allows players to increase or decrease the size of objects.,プレイヤーがオブジェクトの大きさを変更できるようにします。
+Allows players to join or leave teams.,,Allows players to join or leave teams.,プレイヤーがチームに参加・脱退できるようにします。
+Allows players to lock and unlock objects in place.,,Allows players to lock and unlock objects in place.,プレイヤーがオブジェクトの固定・固定解除をできるようにします。
+"Allows players to perform actions in the right click menu (Name, Deal, Search, etc.)",,"Allows players to perform actions in the right click menu (Name, Deal, Search, etc.)",プレイヤーが右クリックメニューの操作（名前、配る、検索など）を実行できるようにします。
+Alpha,,Alpha,アルファ
+Alt,,Alt,Alt
+Alt-Zoom Always On,,Alt-Zoom Always On,ALTズームを常にオン
+Alt-Zoom Follows Pointer,,Alt-Zoom Follows Pointer,ALTズームがポインターに追従
+Alternate Direction,,Alternate Direction,逆方向
+"Alternatively, you can also hold an object & press your middle mouse button.",,"Alternatively, you can also hold an object & press your middle mouse button.",オブジェクトを持った状態でマウスの中ボタンを押すこともできます。
+"Alternatively, you can also hold an object & use the scroll wheel on your mouse.",,"Alternatively, you can also hold an object & use the scroll wheel on your mouse.",オブジェクトを持った状態でマウスのスクロールホイールを使うこともできます。
+"Alternatively, you can also hold an object, press + and use the scroll wheel on your mouse to scale objects.",,"Alternatively, you can also hold an object, press + and use the scroll wheel on your mouse to scale objects.",オブジェクトを持った状態で 対応するキーを組み合わせて押しながらマウスのスクロールホイールを回して、大きさを変更することもできます。
+"Alternatively, you can press the chat icon on the bottom left to text chat.",,"Alternatively, you can press the chat icon on the bottom left to text chat.",左下のチャットアイコンを押して、テキストチャットをすることもできます。
+Always On,,Always On,常にオン
+"Always display the on-screen keyboard,",,"Always display the on-screen keyboard,",スクリーンキーボードを常に表示します。
+Amaranth,,Amaranth,Amaranth
+Ambient,,Ambient,環境光
+Ambient Intensity,,Ambient Intensity,環境光の強さ
+An advanced feature for scripting. Can be used to return all objects in this zone.,,An advanced feature for scripting. Can be used to return all objects in this zone.,スクリプト用の上級機能です。このゾーン内のすべてのオブジェクトを取得できます。
+Anchor,,Anchor,アンカー
+Anchored,,Anchored,アンカー固定
+And all our Kickstarter Supporters! Thank you very much!,,And all our Kickstarter Supporters! Thank you very much!,そしてKickstarterの支援者の皆様、本当にありがとうございました！
+Angular Drag,,Angular Drag,回転抗力
+Animals,,Animals,動物
+Animations,,Animations,アニメーション
+Anisotropic Filtering,,Anisotropic Filtering,異方性フィルタリング
+Anyone can join with an optional password.,,Anyone can join with an optional password.,誰でも参加できます（パスワードは任意）。
+Are you looking for players to join you?,,Are you looking for players to join you?,一緒に遊ぶプレイヤーを募集しますか？
+Are you sure you want to additively load {0}?,,Are you sure you want to additively load {0}?,{0} を追加読み込みしてもよろしいですか？
+Are you sure you want to clear the table?,,Are you sure you want to clear the table?,テーブル上をすべて片付けてもよろしいですか？
+Are you sure you want to delete script {0}?,,Are you sure you want to delete script {0}?,スクリプト {0} を削除してもよろしいですか？
+Are you sure you want to delete {0}?,,Are you sure you want to delete {0}?,{0} を削除してもよろしいですか？
+Are you sure you want to exit to the Main Menu?,,Are you sure you want to exit to the Main Menu?,メインメニューに戻ってもよろしいですか？
+Are you sure you want to load {0}?,,Are you sure you want to load {0}?,{0} を読み込んでもよろしいですか？
+Arms,Weapons,Arms,紋章
+Arms Coin 2,Weapons Coin 2,Arms Coin 2,紋章コイン 2
+Arms Coin 3,Weapons Coin 3,Arms Coin 3,紋章コイン 3
+Arms Coin 4,Weapons Coin 4,Arms Coin 4,紋章コイン 4
+Arms Coin 5,Weapons Coin 5,Arms Coin 5,紋章コイン 5
+Arms Coin Ace,Weapons Coin Ace,Arms Coin Ace,紋章コイン エース
+Arms Coin Blank,Weapons Coin Blank,Arms Coin Blank,紋章コイン 無地
+Arms Dice,Weapons Dice,Arms Dice,紋章ダイス
+Arms Square 2,Weapons Square 2,Arms Square 2,紋章タイル 2
+Arms Square 3,Weapons Square 3,Arms Square 3,紋章タイル 3
+Arms Square 4,Weapons Square 4,Arms Square 4,紋章タイル 4
+Arms Square 5,Weapons Square 5,Arms Square 5,紋章タイル 5
+Arms Square Ace,Weapons Square Ace,Arms Square Ace,紋章タイル エース
+Arms Square Blank,Weapons Square Blank,Arms Square Blank,紋章タイル 無地
+Arrow-Line Tool,,Arrow/Line Tool,矢印／ラインツール
+Arrows next to the top menu rewind-forward time (host only).,,Arrows next to the top menu rewind/forward time (host only).,上部メニュー横の矢印で時間を巻き戻し／早送りします（ホストのみ）。
+Asset name,,Asset name,アセット名
+AssetBundle,,AssetBundle,AssetBundle
+Assets,,Assets,アセット
+Attach,,Attach,アタッチ
+Attach the object to the other one in a parent child relationship. The object being attached is no longer it's own entity and only exists visually.,,Attach the object to the other one in a parent child relationship. The object being attached is no longer it's own entity and only exists visually.,オブジェクトを親子関係で別のオブジェクトに取り付けます。取り付けたオブジェクトは独立した存在ではなくなり、見た目のみになります。
+Attached UI Screen,,Attached UI Screen,取り付けUI画面
+Attack,,Attack,攻撃
+Audio,,Audio,音声
+Audio name,,Audio name,音声名
+Auto,,Auto,自動
+Auto Hide Chat,,Auto Hide Chat,チャットを自動的に隠す
+Auto Run,,Auto Run,自動実行
+Auto Scale,,Auto Scale,自動スケール
+Auto connect to IRC on startup.,,Auto connect to IRC on startup.,起動時にIRCへ自動接続します。
+Auto raise,,Auto raise,自動持ち上げ
+Auto scale will automatically size the UI to match the resolution ignoring the slider.,,Auto scale will automatically size the UI to match the resolution ignoring the slider.,自動スケールは、スライダーの値を無視して、解像度に合わせてUIの大きさを調整します。
+"Auto: Measure from objects where appropriate. When hovering, hold CTRL to use the pointer position instead. Free: Measure using only your pointer position.",,"Auto: Measure from objects where appropriate. When hovering, hold CTRL to use the pointer position instead. Free: Measure using only your pointer position.",自動：可能な場合はオブジェクトを基準に計測します。カーソルを重ねているときに CTRL を押し続けると、ポインター位置を使います。フリー：ポインター位置のみで計測します。
+Autofocus Search Input,,Autofocus Search Input,検索欄に自動フォーカス
+Automatic,,Automatic,自動
+Automatically arranges objects (predominantly cards),,Automatically arranges objects (predominantly cards),オブジェクト（主にカード）を自動的に整列します
+Autoraise,,Autoraise,自動持ち上げ
+Autosave Interval,,Autosave Interval,オートセーブの間隔
+Autosave Log,,Autosave Log,オートセーブ記録
+Available space on Steam Cloud. ~100 GB available total.,,Available space on Steam Cloud. ~100 GB available total.,Steamクラウドの空き容量。合計約100 GB利用可能。
+Axis,,Axis,軸
+BACKGROUNDS,,Backgrounds,背景
+BLOCK,,Block,ブロック
+BLOCKED,,Blocked,ブロック中
+Back,,Back,戻る
+Back Image,,Back Image,裏面画像
+Back is Hidden,,Back is Hidden,裏面を非公開
+Backgammon,,Backgammon,バックギャモン
+Background,,Background,背景
+Backspace,,Backspace,Backspace
+Bad Connection,,Bad Connection,接続不良
+Bag,,Bag,袋
+Barghest,,Barghest,バーゲスト
+Barrel,,Barrel,樽
+Basilisk,,Basilisk,バジリスク
+Battle For Souls,,Battle For Souls,Battle For Souls
+Bear,,Bear,クマ
+Bind,,Bind,割り当て
+Bishop,,Bishop,ビショップ
+Bishop Cast Iron,,Bishop Cast Iron,ビショップ（鋳鉄）
+Bishop Chrome,,Bishop Chrome,ビショップ（クローム）
+Bishop Dark,,Bishop Dark,ビショップ（ダーク）
+Bishop Light,,Bishop Light,ビショップ（ライト）
+Bishop Supporters,,Bishop Supporters,ビショップ（サポーター）
+Black,,Black,黒
+Black (Game Master - see all hidden information),,Black (Game Master - see all hidden information),黒（ゲームマスター － すべての非公開情報を閲覧可）
+Black (Game Master),,Black (Game Master),黒（ゲームマスター）
+Black Bowl,,Black Bowl,黒いボウル
+Black Dragon,,Black Dragon,ブラックドラゴン
+Black Piece,,Black Piece,黒の駒
+Blindfold,,Blindfold,目隠し
+Blindfolded (Can't see),,Blindfolded (Can't see),目隠し中（見えません）
+Block ?,,Block <Player>?,<Player> をブロックしますか？
+Block {0}?,,Block {0}?,{0} をブロックしますか？
+Blocks,,Blocks,ブロック
+Blue,,Blue,青
+Blue 10,,Blue 10,青 10
+Blue Rectangle,,Blue Rectangle,青い長方形
+Board,,Board,ボード
+Board Games,,Board Games,ボードゲーム
+Boardgame,,Boardgame,ボードゲーム
+Boards,,Boards,ボード
+Book Buttons On Hover,,Book Buttons On Hover,カーソルを重ねたときに本のボタンを表示
+Book Page Opacity,,Book Page Opacity,本のページの不透明度
+Book UI Opacity,,Book UI Opacity,本のUIの不透明度
+Both,,Both,両方
+Bottom Image,,Bottom Image,下の画像
+Bounciness,,Bounciness,反発力
+Bowl,,Bowl,ボウル
+Box,,Box,箱
+Box select multiple objects and press the key to group them together. This only works for stackable objects and cards. This can also be done in the Contextual Menu.,,Box select multiple objects and press the key to group them together. This only works for stackable objects and cards. This can also be done in the Contextual Menu.,範囲選択で複数のオブジェクトを選び、キーを押すとグループにまとまります。重ねられるオブジェクトとカードのみ対応します。コンテキストメニューからも実行できます。
+Break Force,,Break Force,破壊力のしきい値
+Break Torque,,Break Torque,破壊トルクのしきい値
+Brightness,,Brightness,明るさ
+Broken Confirmation Dialog!,,Broken Confirmation Dialog!,確認ダイアログが壊れています
+Brown,,Brown,茶
+Brown Backgammon,,Brown Backgammon,茶色のバックギャモン
+Browse,,Browse,参照
+Browse Local Files,,Browse Local Files,ローカルファイルを参照
+Browse Your Workshop Mods. If querying Workshop some of your mods might not be listed. You must also be subscribed to your mod to show up here.,,Browse Your Workshop Mods. If querying Workshop some of your mods might not be listed. You must also be subscribed to your mod to show up here.,ワークショップのMODを閲覧します。ワークショップへの問い合わせ時には、一部のMODが一覧に表示されない場合があります。ここに表示するには、そのMODをサブスクライブしている必要があります。
+Browse mods on the Workshop.,,Browse mods on the Workshop.,ワークショップのMODを閲覧します。
+Business Coordinator,,Business Coordinator,ビジネスコーディネーター
+CHAT COMMANDS,,Chat Commands,チャットコマンド
+CHOOSE_FOLDER,,Choose folder,フォルダを選択
+CLASSIC,,Classic,クラシック
+CLEAR,,Clear,クリア
+CLOUD,,Cloud,クラウド
+CM,,CM,CM
+COMPONENTS,,Components,コンポーネント
+CONTEXTUAL MENU,,Contextual Menu,コンテキストメニュー
+CONTROLLERS,,Controllers,コントローラー
+CONTROLS,,Controls,操作
+CREATE,,Create,作成
+CREATE ASSET,,Create Asset,アセットを作成
+CREATE DECAL,,Create Decal,デカールを作成
+CUSTOM ASSETBUNDLE,,Custom Assetbundle,カスタムAssetBundle
+CUSTOM BACKGROUND,,Custom Background,カスタム背景
+CUSTOM BOARD,,Custom Board,カスタムボード
+CUSTOM CARD,,Custom Card,カスタムカード
+CUSTOM DECK,,Custom Deck,カスタムデッキ
+CUSTOM DICE,,Custom Dice,カスタムダイス
+CUSTOM FIGURINE,,Custom Figurine,カスタムフィギュア
+CUSTOM IMAGE,,Custom Image,カスタム画像
+CUSTOM JIGSAW,,Custom Jigsaw,カスタムジグソー
+CUSTOM MODEL,,Custom Model,カスタムモデル
+CUSTOM OBJECT,,Custom Object,カスタムオブジェクト
+CUSTOM PDF,,Custom PDF,カスタムPDF
+CUSTOM TABLE,,Custom Table,カスタムテーブル
+CUSTOM TABLE SQUARE,,Custom Table Square,カスタム正方形テーブル
+CUSTOM TILE,,Custom Tile,カスタムタイル
+CUSTOM TOKEN,,Custom Token,カスタムトークン
+Calculator,,Calculator,電卓
+Camera,,Camera,カメラ
+Camera Down,,Camera Down,カメラを下へ
+Camera Hold Rotate,,Camera Hold Rotate,カメラ回転（長押し）
+Camera Left,,Camera Left,カメラを左へ
+Camera Load Spin Rate,,Camera Load Spin Rate,読み込み時のカメラ回転速度
+Camera Mode,,Camera Mode,カメラモード
+Camera Right,,Camera Right,カメラを右へ
+Camera Up,,Camera Up,カメラを上へ
+Camera mode that functions like a FPS.,,Camera mode that functions like a FPS.,FPSのように操作するカメラモードです。
+Camera mode that functions like a top down 2d game.,,Camera mode that functions like a top down 2d game.,見下ろし型2Dゲームのように操作するカメラモードです。
+Camera mode that is like a spectator camera in a FPS.,,Camera mode that is like a spectator camera in a FPS.,FPSの観戦カメラのようなカメラモードです。
+Camera mode that orbits a point similar to a MMO.,,Camera mode that orbits a point similar to a MMO.,MMOのように一点を中心に周回するカメラモードです。
+Camera mode that orbits a point.,,Camera mode that orbits a point.,一点を中心に周回するカメラモードです。
+Camera state 0 will override the space bar position for everyone at the table instead of using the hand location. Move your camera where you want your default camera position to be and press Ctrl + 0. This is the new space bar position for all users,,Camera state 0 will override the space bar position for everyone at the table instead of using the hand location. Move your camera where you want your default camera position to be and press Ctrl + 0. This is the new space bar position for all users,カメラ状態0は、テーブルの全員に対して、手札の位置の代わりにスペースキーの視点位置を上書きします。既定にしたい位置へカメラを動かし、Ctrl + 0 を押してください。これが全ユーザーの新しいスペースキー視点になります。
+Cancel,,Cancel,キャンセル
+Cannot overwrite default themes.,,Cannot overwrite default themes.,既定のテーマは上書きできません。
+Cap Framerate,,Cap Framerate,フレームレート上限
+Card,,Card,カード
+Card Games,,Card Games,カードゲーム
+Card Hands,,Card Hands,手札
+Card Is A Deck For Hotkeys,,Card Is A Deck For Hotkeys,ホットキーではカードをデッキとして扱う
+Card Scale,,Card Scale,カードの大きさ
+CardBot,,CardBot,CardBot
+CardBots Head Deck,,CardBots Head Deck,CardBots ヘッドデッキ
+CardBots Main Deck,,CardBots Main Deck,CardBots メインデッキ
+Cardboard,,Cardboard,厚紙
+Cards,,Cards,カード
+Cards-Per-Deck,,Cards Per Deck,デッキあたりの枚数
+Cast Shadows,,Cast Shadows,影を落とす
+Category,,Category,カテゴリ
+Cathedral,,Cathedral,大聖堂
+Centaur,,Centaur,ケンタウロス
+Center,,Center,中心
+Center: Gizmos placed at selected object's pivot point. Pivot: Gizmos placed at selected object's pivot point.,,Center: Gizmos placed at selected object's pivot point. Pivot: Gizmos placed at selected object's pivot point.,中心：ギズモを選択オブジェクトのピボットポイントに配置します。ピボット：ギズモを選択オブジェクトのピボットポイントに配置します。
+Center: Gizmos placed at the center of the selection. Pivot: Gizmos placed at selected object's pivot point.,,Center: Gizmos placed at the center of the selection. Pivot: Gizmos placed at selected object's pivot point.,中心：ギズモを選択範囲の中心に配置します。ピボット：ギズモを選択オブジェクトのピボットポイントに配置します。
+Centre On Mouse Wheel,,Centre On Mouse Wheel,マウスホイールで中央に寄せる
+Cerberus,,Cerberus,ケルベロス
+Certain object types have special properties to make them behave more naturally.,,Certain object types have special properties to make them behave more naturally.,一部の種類のオブジェクトには、より自然に振る舞うための特殊な性質があります。
+Chair,,Chair,椅子
+Change Color,,Change Color,色を変更
+Change Team,,Change Team,チームを変更
+"Change any settings like Graphics, Controls, UI, etc.",,"Change any settings like Graphics, Controls, UI, etc.",グラフィック、操作、UIなどの設定を変更します。
+Change between Voice Chat Modes: Push To Talk (Hold the voice key) Toggle (Toggle voice on or off) Disable (Turns off voice chat),,Change between Voice Chat Modes: Push To Talk (Hold the voice key) Toggle (Toggle voice on or off) Disable (Turns off voice chat),ボイスチャットのモードを切り替えます：プッシュトゥトーク（音声キーを押している間）、トグル（オン／オフを切り替え）、無効（ボイスチャットをオフ）
+Change the chat window color.,,Change the chat window color.,チャットウィンドウの色を変更します。
+Change the color of the light shining from above.,,Change the color of the light shining from above.,上から照らす光の色を変更します。
+Change the meta data for your currently loaded game. This info is searchable in-game and on the Workshop.,,Change the meta data for your currently loaded game. This info is searchable in-game and on the Workshop.,読み込み中のゲームのメタデータを変更します。この情報はゲーム内とワークショップで検索できます。
+Change the tooltip on object based on its rotation. Great for custom dice or tiles.,,Change the tooltip on object based on its rotation. Great for custom dice or tiles.,向きに応じてオブジェクトのツールチップを変更します。カスタムダイスやタイルに最適です。
+Change to the next page.,,Change to the next page.,次のページへ移動します。
+Change to the next state.,,Change to the next state.,次のステートに切り替えます。
+Changes chat Opacity.,,Changes chat Opacity.,チャットの不透明度を変更します。
+Changes how strong the light shines from above. This also effects the strength of the shadows.,,Changes how strong the light shines from above. This also effects the strength of the shadows.,上からの光の強さを変更します。影の濃さにも影響します。
+Changes the Camera look speed.,,Changes the Camera look speed.,カメラの視点操作速度を変更します。
+Changes the amount the camera can see.,,Changes the amount the camera can see.,カメラに映る範囲を変更します。
+Changes the color of the grid.,,Changes the color of the grid.,グリッドの色を変更します。
+Changes the font size.,,Changes the font size.,文字の大きさを変更します。
+Changes the global volume of all in-game mp3 players. You can still adjust the volume on a per object basis.,,Changes the global volume of all in-game mp3 players. You can still adjust the volume on a per object basis.,ゲーム内すべてのMP3プレーヤーの音量を一括で変更します。オブジェクトごとの音量調整も可能です。
+Changes the global volume of everything.,,Changes the global volume of everything.,全体の音量を変更します。
+Changes the in-game volume of objects.,,Changes the in-game volume of objects.,ゲーム内オブジェクトの音量を変更します。
+Changes the intensity of the LUT.,,Changes the intensity of the LUT.,LUTの適用強度を変更します。
+Changes the speed in which your camera moves.,,Changes the speed in which your camera moves.,カメラの移動速度を変更します。
+Changes the transparency the grid.,,Changes the transparency the grid.,グリッドの透明度を変更します。
+Changes the volume of other player's voice.,,Changes the volume of other player's voice.,他のプレイヤーの声の音量を変更します。
+Changes the volume of the main menu music.,,Changes the volume of the main menu music.,メインメニューの音楽の音量を変更します。
+Changes the volume of your voice.,,Changes the volume of your voice.,自分の声の音量を変更します。
+Chat,,Chat,チャット
+Chat Settings,,Chat Settings,チャット設定
+Chat will auto hide after a set amount of time.,,Chat will auto hide after a set amount of time.,一定時間が経つとチャットは自動的に隠れます。
+Chat will filter rude words and misbehaviour.,,Chat will filter rude words and misbehaviour.,チャットの不適切な語句や迷惑行為をフィルタリングします。
+Check,,Check,チェック
+Check out the patch!,,Check out the patch!,パッチを確認しよう！
+Check this to enable controller input.,,Check this to enable controller input.,コントローラー入力を有効にするにはチェックしてください。
+Check this to enable touch support. Note: This currently stops mouse input from working properly while enabled.,,Check this to enable touch support. Note: This currently stops mouse input from working properly while enabled.,タッチ操作を有効にするにはチェックしてください。注意：現時点では、有効にするとマウス入力が正しく動作しなくなります。
+Checkers,,Checkers,チェッカー
+Chess,,Chess,チェス
+Chest,,Chest,チェスト
+Chest Tools,,Chest Tools,チェストツール
+Chimera,,Chimera,キマイラ
+Chinese Checkers,,Chinese Checkers,ダイヤモンドゲーム
+Chip,,Chip,チップ
+Choose Color,,Choose [DA1918]C[E18438]o[E7E52C]l[31B32B]o[1F87FF]r,[DA1918]色[E18438]を[E7E52C]選[31B32B]択[1F87FF]する
+"Choose between a box, hex horizontal, or hex vertical grid.",,"Choose between a box, hex horizontal, or hex vertical grid.",ボックス、六角形（横）、六角形（縦）のグリッドから選択します。
+Choose between automatic or custom turns.,,Choose between automatic or custom turns.,手番順を自動にするかカスタムにするかを選択します。
+Choose between the old (Static) grid and the new one (Projection).,,Choose between the old (Static) grid and the new one (Projection).,従来の（固定）グリッドと新しい（投影）グリッドを切り替えます。
+Choose from a variety of LUTs (Look-up Texture) to change the color grading of the scene.,,Choose from a variety of LUTs (Look-up Texture) to change the color grading of the scene.,さまざまなLUT（ルックアップテーブル）から選んで、シーンの色調を変更します。
+Choose the location for your mods folder.,,Choose the location for your mods folder.,MODフォルダの場所を選択します。
+Circle,,Circle,円
+Classic Games that are included as part of Tabletop Simulator by default.,,Classic Games that are included as part of Tabletop Simulator by default.,Tabletop Simulatorに標準で収録されているクラシックゲームです。
+Clear the table.,,Clear the table.,テーブルを片付けます。
+Click Tooltip on Menu,,Click Tooltip on Menu,クリックでメニューのツールチップを表示
+Click a player hand to delete it. Click and drag to create a new hand. You can have multiple hands of the same color. Right click to change the color of the hand.,,Click a player hand to delete it. Click and drag to create a new hand. You can have multiple hands of the same color. Left-click to change the color of the hand.,プレイヤーの手札エリアをクリックすると削除します。クリックしてドラッグすると新しい手札エリアを作成します。同じ色の手札エリアを複数持てます。左クリックで色を変更します。
+Click and drag a zone for a Fog of War area.,,Click and drag a zone for a Fog of War area.,クリックしてドラッグし、フォグ・オブ・ウォーのゾーンを作成します。
+Click and drag a zone for your personal hidden area. Right click to change the color or click the settings gear for more options. Click again to delete the zone.,,Click and drag a zone for your personal hidden area. Left-click to change the color or click the settings gear for more options.,クリックしてドラッグし、自分専用の非公開エリアを作成します。左クリックで色を変更し、歯車アイコンで詳細設定を開きます。
+"Click and drag to create a randomized zone. Everything in this zone will be randomized when you right click on it. This is good for randomizing cards, tiles, etc for games that need it.",,"Click and drag to create a randomized zone. Let-click it to show the Randomize button. This is good for randomizing cards, tiles, etc for games that need it.",クリックしてドラッグし、ランダム化ゾーンを作成します。左クリックすると「ランダム化」ボタンが表示されます。カードやタイルなどをランダム化する必要があるゲームに便利です。
+Click edit to start typing here,,Click edit to start typing here,「編集」をクリックして入力を開始
+Click in the (Right Stick) to reset the camera.,,Click in the <Right Stick> to reset the camera.,<右スティック> を押し込むとカメラをリセットします。
+Click to End Turn,,Click to End Turn,クリックしてターン終了
+Click to open page to knowledge base.,,Click to open page to knowledge base.,クリックするとナレッジベースのページを開きます。
+Clone,,Clone,複製
+Clone copied objects to this location. This can also be done in the Global Contextual Menu.,,Clone copied objects to this location. This can also be done in the Global Contextual Menu.,コピーしたオブジェクトをこの場所に複製します。グローバルコンテキストメニューからも実行できます。
+Cloud Manager,,Cloud Manager,クラウドマネージャー
+Clubs,,Clubs,クラブ
+Code,,Code,コード
+Coin,,Coin,コイン
+Collapse-Show Modding Actions,,Collapse/Show Modding Actions,MOD操作を折りたたむ／表示
+Collapse-Show Movement Actions,,Collapse/Show Movement Actions,移動操作を折りたたむ／表示
+Collapse-Show Object Properties,,Collapse/Show Object Properties,オブジェクトのプロパティを折りたたむ／表示
+Collider,,Collider,コライダー
+Collision,,Collision,衝突判定
+Color,,Color,色
+Color Tint,,Color Tint,色合い
+Color which Fog of War is revealed for. (Black = All),,Color which Fog of War is revealed for. (Black = All),フォグ・オブ・ウォーを公開する対象の色です。（黒＝全員）
+Combine,,Combine,結合
+Combine Into Decks,,Combine Into Decks,デッキにまとめる
+Combine all selected objects into a single object.,,Combine all selected objects into a single object.,選択したすべてのオブジェクトを1つに結合します。
+Combining,,Combining,結合
+"Complete physics simulation. Objects can be thrown, pieces can knock down other pieces, etc.",,"Complete physics simulation. Objects can be thrown, pieces can knock down other pieces, etc.",完全な物理シミュレーションです。オブジェクトを投げたり、駒で他の駒を倒したりできます。
+Complexity,,Complexity,複雑さ
+Component Spread Distance,,Component Spread Distance,コンポーネントの展開間隔
+Component States Wrap,,Component States Wrap,コンポーネントのステートを循環
+Component Tags,,Component Tags,コンポーネントタグ
+Component Tooltip Delay,,Component Tooltip Delay,コンポーネントのツールチップ表示遅延
+Configuration,,Configuration,環境設定
+"Congratulations! You finished the tutorial! You can leave by clicking the 'Menu' button on the top bar, then click 'Main Menu'",,"Congratulations! You finished the tutorial!
+You can leave by clicking the 'Menu' button on the top bar,
+then click 'Main Menu'","おめでとうございます！チュートリアル完了です！
+上部バーの「メニュー」ボタンをクリックし、
+「メインメニュー」をクリックすると終了できます。"
+Connect,,Connect,接続
+Connect to IRC,,Connect to IRC,IRCに接続
+Connected Anchor,,Connected Anchor,接続先アンカー
+Connected through Steam relay servers. Experience might not be optimal.,,"Connected through Steam relay servers. Experience might not be optimal.
+
+Port Forward:
+UDP 3478 (Outbound)
+UDP 4379 (Outbound)
+UDP 4380 (Outbound)","Steamの中継サーバー経由で接続しています。快適に動作しない場合があります。
+
+ポート開放：
+UDP 3478（送信）
+UDP 4379（送信）
+UDP 4380（送信）"
+Connecting to this player.,,Connecting to this player.,このプレイヤーに接続しています。
+Connecting...,,Connecting...,接続中...
+Console Hotkey Lock,,Console Hotkey Lock,コンソールのホットキーを固定
+Context Menus Can Collapse,,Context Menus Can Collapse,コンテキストメニューを折りたたみ可能にする
+Context Menus Show GM Notes,,Context Menus Show GM Notes,コンテキストメニューにGMメモを表示
+Contextual,,Contextual,コンテキスト
+Contextual - Lower,,Contextual / Lower,コンテキスト／下げる
+Control Scheme,,Control Scheme,操作方式
+Controller,,Controller,コントローラー
+Controls how good the surface of all objects look. Recommend to keep on unless you have little system RAM or loading massive Mods with many textures. Off will make all textures half size.,,Controls how good the surface of all objects look. Recommend to keep on unless you have little system RAM or loading massive Mods with many textures. Off will make all textures half size.,すべてのオブジェクトの表面の見栄えを調整します。システムメモリが少ない場合や、テクスチャの多い大規模なMODを読み込む場合を除き、オンを推奨します。オフにするとすべてのテクスチャが半分のサイズになります。
+"Controls reflectivity at grazing angles. Higher = grazing angles, Lower = all angles.",,"Controls reflectivity at grazing angles. Higher = grazing angles, Lower = all angles.",浅い角度での反射率を調整します。高いほど浅い角度のみ、低いほどすべての角度で反射します。
+Cooperative Games,,Cooperative Games,協力ゲーム
+Copies an object and then deletes it.,,Copies an object and then deletes it.,オブジェクトをコピーしてから削除します。
+Copy,,Copy,コピー
+Copy all text to clipboard,,Copy all text to clipboard,すべてのテキストをクリップボードにコピー
+Copy objects to clone somewhere else. This can also be done in the Contextual Menu.,,Copy objects to clone somewhere else. This can also be done in the Contextual Menu.,別の場所に複製するオブジェクトをコピーします。コンテキストメニューからも実行できます。
+Copy player view.,,Copy player view.,プレイヤーの視点をコピーします。
+Copy to clipboard. Useful for scripting.,,Copy to clipboard. Useful for scripting.,クリップボードにコピーします。スクリプト作成に便利です。
+Core,,Core,コア
+Corner,,Corner,角
+Cosmic Encounter,,Cosmic Encounter,Cosmic Encounter
+Counter,,Counter,カウンター
+Country,,Country,国
+Crasc,,Crasc,Crasc
+Create Folder,,Create Folder,フォルダを作成
+Create Server,,Create Server,サーバーを作成
+Create States,,Create States,ステートを作成
+Create a new UI asset.,,Create a new UI asset.,新しいUIアセットを作成します。
+Create a new decal.,,Create a new decal.,新しいデカールを作成します。
+Create a new rotation value.,,Create a new rotation value.,新しい回転値を作成します。
+Create a new save file.,,Create a new save file.,新しいセーブファイルを作成します。
+Create custom scripts to do a multitude of advanced features.,,Create custom scripts to do a multitude of advanced features.,カスタムスクリプトを作成して、多彩な高度な機能を実現します。
+Create folder in Cloud,,Create folder in Cloud,クラウドにフォルダを作成
+Create folder in Saved Objects,,Create folder in Saved Objects,保存したオブジェクトにフォルダを作成
+Create folder in {0},,Create folder in {0},{0} にフォルダを作成
+Create your own custom tags. These will still be searchable but not available as filters.,,Create your own custom tags. These will still be searchable but not available as filters.,独自のカスタムタグを作成します。検索はできますが、フィルターとしては使えません。
+Created,,Created,作成日
+Credits,,Credits,クレジット
+Crowns,,Crowns,王冠
+Crowns Coin 2,,Crowns Coin 2,王冠コイン 2
+Crowns Coin 3,,Crowns Coin 3,王冠コイン 3
+Crowns Coin 4,,Crowns Coin 4,王冠コイン 4
+Crowns Coin 5,,Crowns Coin 5,王冠コイン 5
+Crowns Coin Ace,,Crowns Coin Ace,王冠コイン エース
+Crowns Coin Blank,,Crowns Coin Blank,王冠コイン 無地
+Crowns Dice,,Crowns Dice,王冠ダイス
+Crowns Square 2,,Crowns Square 2,王冠タイル 2
+Crowns Square 3,,Crowns Square 3,王冠タイル 3
+Crowns Square 4,,Crowns Square 4,王冠タイル 4
+Crowns Square 5,,Crowns Square 5,王冠タイル 5
+Crowns Square Ace,,Crowns Square Ace,王冠タイル エース
+Crowns Square Blank,,Crowns Square Blank,王冠タイル 無地
+Ctrl,,Ctrl,Ctrl
+Current Time,,Current Time,現在の時刻
+Current name of the game you are playing (Shows on server browser and friends list).,,Current name of the game you are playing (Shows on server browser and friends list).,現在プレイ中のゲームの名前です（サーバーブラウザーとフレンドリストに表示されます）。
+Current name of the game you are playing (Shows on server browser).,,Current name of the game you are playing (Shows on server browser).,現在プレイ中のゲームの名前です（サーバーブラウザーに表示されます）。
+Custom,,Custom,カスタム
+Custom Game,,Custom Game,カスタムゲーム
+Custom LUT,,Custom LUT,カスタムLUT
+Custom Models,,Custom Models,カスタムモデル
+Custom Rectangle,,Custom Rectangle,カスタム長方形
+Custom Square,,Custom Square,カスタム正方形
+Custom Token will use the transparency from your .png image to generate a mesh.,,Custom Token will use the transparency from your .png image to generate a mesh.,カスタムトークンは、.png 画像の透明部分をもとにメッシュを生成します。
+Custom UI Assets,,Custom UI Assets,カスタムUIアセット
+Custom dice type.,,Custom dice type.,カスタムダイスの種類です。
+Custom objects in queue.,,Custom objects in queue.,順番待ちのカスタムオブジェクト。
+Custom tile type. Changes the model of the object.,,Custom tile type. Changes the model of the object.,カスタムタイルの種類です。オブジェクトのモデルが変わります。
+Cut,,Cut,カット
+Cut the deck into two stacks with varying size.,,Cut the deck into two stacks with varying size.,デッキを任意の枚数で2つの山に分けます。
+Cyclops,,Cyclops,サイクロプス
+D10 Chrome,,D10 Chrome,D10（クローム）
+D12 Chrome,,D12 Chrome,D12（クローム）
+D20 Chrome,,D20 Chrome,D20（クローム）
+D4 Chrome,,D4 Chrome,D4（クローム）
+D6 Black,,D6 Black,D6（黒）
+D6 Blue,,D6 Blue,D6（青）
+D6 Chrome,,D6 Chrome,D6（クローム）
+D6 Green,,D6 Green,D6（緑）
+D6 Red,,D6 Red,D6（赤）
+D8 Chrome,,D8 Chrome,D8（クローム）
+DELETE_ALL_DECALS,,Delete all decals.,すべてのデカールを削除します。
+DELETE_ALL_TEXT_OBJECTS,,Delete all 3D text objects.,すべての3Dテキストオブジェクトを削除します。
+DELETE_DECALS,,Delete Decals,デカールを削除
+DELETE_TEXT_OBJECTS,,Delete 3D Text Objects,3Dテキストオブジェクトを削除
+DELETE_YOUR_DECALS,,Delete your decals.,自分のデカールを削除します。
+DELETE_YOUR_TEXT_OBJECTS,,Delete your 3D text objects.,自分の3Dテキストオブジェクトを削除します。
+DEVELOPERS,,Developers,開発者
+DLC (Downloadable Content) are official games we have licenses to from the various publishers and developers.,,DLC (Downloadable Content) are official games we have licenses to from the various publishers and developers.,DLC（ダウンロードコンテンツ）は、各パブリッシャーや開発者からライセンスを受けた公式ゲームです。
+DOWN_THEN_LEFT,,Down / Left,下 / 左
+DOWN_THEN_RIGHT,,Down / Right,下 / 右
+DROP DOWN,,Drop Down,ドロップダウン
+Damper,,Damper,ダンパー
+Darkness Warlord,,Darkness Warlord,闇の将軍
+Deal,,Deal,配る
+Deal to all seated players.,,Deal to all seated players.,着席している全プレイヤーに配ります。
+Deal to all.,,Deal to all.,全員に配ります。
+Deal to blue.,,Deal to blue.,青に配ります。
+Deal to brown.,,Deal to brown.,茶に配ります。
+Deal to green.,,Deal to green.,緑に配ります。
+Deal to orange.,,Deal to orange.,オレンジに配ります。
+Deal to pink.,,Deal to pink.,ピンクに配ります。
+Deal to purple.,,Deal to purple.,紫に配ります。
+Deal to red.,,Deal to red.,赤に配ります。
+Deal to teal.,,Deal to teal.,青緑に配ります。
+Deal to white.,,Deal to white.,白に配ります。
+Deal to yellow.,,Deal to yellow.,黄に配ります。
+Debug Server,,Debug Server,デバッグサーバー
+Decal,,Decal,デカール
+Decal name,,Decal name,デカール名
+Decals,,Decals,デカール
+Decals are great for adding small details or for card stickers.,,Decals are great for adding small details or for card stickers.,デカールは、細かな装飾の追加やカード用ステッカーに最適です。
+Deck,,Deck,デッキ
+Deck Builder,,Deck Builder,デッキビルダー
+Deck Editor,,Deck Editor,デッキエディター
+Default,,Default,既定
+Delete,,Delete,削除
+Delete Audioclip from Playlist?,,Delete Audioclip from Playlist?,音声クリップをプレイリストから削除しますか？
+Delete all 3D text objects?,,Delete all 3D text objects?,すべての3Dテキストオブジェクトを削除しますか？
+Delete all 3d texts.,,Delete all 3d texts.,すべての3Dテキストを削除します。
+Delete all decals.,,Delete all decals.,すべてのデカールを削除します。
+Delete all decals?,,Delete all decals?,すべてのデカールを削除しますか？
+Delete all snap points.,,Delete all snap points.,すべてのスナップポイントを削除します。
+Delete all snap points?,,Delete all snap points?,すべてのスナップポイントを削除しますか？
+Delete and Unsubscribe from {0}?,,Delete and Unsubscribe from {0}?,{0} を削除してサブスクライブを解除しますか？
+Delete tag '{0}'? (It will be removed from all components and objects.),,"Delete tag '{0}'?
+(It will be removed from all components and objects.)","タグ「{0}」を削除しますか？
+（すべてのコンポーネントとオブジェクトから削除されます。）"
+Delete theme {0}?,,Delete theme {0}?,テーマ {0} を削除しますか？
+Delete {0}?,,Delete {0}?,{0} を削除しますか？
+Delete {0}? (This will delete anything contained within this folder),,Delete {0}? (This will delete anything contained within this folder),{0} を削除しますか？（このフォルダ内の内容もすべて削除されます）
+Delete {0}? All files contained will stop working in any mods.,,Delete {0}? All files contained will stop working in any mods.,{0} を削除しますか？含まれるすべてのファイルは、どのMODでも機能しなくなります。
+Delete {0}? This file will stop working in any mods.,,Delete {0}? This file will stop working in any mods.,{0} を削除しますか？このファイルは、どのMODでも機能しなくなります。
+"Deletes objects from the table. Alternatively, you can press . This can also be done in the Contextual Menu.",,"Deletes objects from the table. Alternatively, you can press . This can also be done in the Contextual Menu.",テーブル上のオブジェクトを削除します。対応するキーを押して削除することもできます。コンテキストメニューからも実行できます。
+Demonic,,Demonic,悪魔
+Demote,,Demote,降格
+Description,,Description,説明
+Dexterity Games,,Dexterity Games,アクションゲーム
+Diamonds,,Diamonds,ダイヤ
+Dice,,Dice,ダイス
+Dice Games,,Dice Games,ダイスゲーム
+Die,,Die,ダイス
+Diffuse-Image,,Diffuse/Image,ディフューズ／画像
+Digital,,Digital,デジタル
+Digital Clock,,Digital Clock,デジタル時計
+Direct Connect,,Direct Connect,直接接続
+Direction,,Direction,方向
+Disable,,Disable,無効化
+Disable Interactions,,Disable Interactions,操作を無効化
+Disable Unused,,Disable Unused,未使用を無効化
+Disable if you wish to control the dimensions of the grid independently.,,Disable if you wish to control the dimensions of the grid independently.,グリッドの寸法を個別に調整する場合は無効にしてください。
+Disabled,,Disabled,無効
+Disables interactions when it's not a color's turn.,,Disables interactions when it's not a color's turn.,その色の手番でないときは操作を無効にします。
+Disconnected,,Disconnected,切断されました
+Display Object Drop Position,,Display Object Drop Position,オブジェクトの落下位置を表示
+Display VR Players,,Display VR Players,VRプレイヤーを表示
+Display the chat UI.,,Display the chat UI.,チャットUIを表示します。
+Display the on screen notes on the right side of the screen.,,Display the on screen notes on the right side of the screen.,画面右側に画面メモを表示します。
+Display the on-screen keyboard if you are playing in VR.,,Display the on-screen keyboard if you are playing in VR.,VRでプレイしている場合はスクリーンキーボードを表示します。
+Display the on-screen keyboard.,,Display the on-screen keyboard.,スクリーンキーボードを表示します。
+Display the player names on the top right.,,Display the player names on the top right.,右上にプレイヤー名を表示します。
+Display the top menu bar UI.,,Display the top menu bar UI.,上部メニューバーUIを表示します。
+Display tools menu on the top left.,,Display tools menu on the top left.,左上にツールメニューを表示します。
+Distance,,Distance,距離
+Do not show the on-screen keyboard.,,Do not show the on-screen keyboard.,スクリーンキーボードを表示しません。
+Do you want the puzzle image to be on the board as you are building the puzzle? This makes the puzzle easier.,,Do you want the puzzle image to be on the board as you are building the puzzle? This makes the puzzle easier.,パズルを組み立てている間、完成画像をボードに表示しますか？パズルが簡単になります。
+Do you want the tiles to stack like poker chips?,,Do you want the tiles to stack like poker chips?,タイルをポーカーチップのように重ねられるようにしますか？
+Do you want the tokens to stack like poker chips?,,Do you want the tokens to stack like poker chips?,トークンをポーカーチップのように重ねられるようにしますか？
+Do you want this token to stand up like a meeple instead of being flat like a tile?,,Do you want this token to stand up like a meeple instead of being flat like a tile?,このトークンをタイルのように平置きせず、ミープルのように立たせますか？
+Documents,,Documents,ドキュメント
+Does each card have a different card back? If so use the same template for the face cards as you do for the backs.,,Does each card have a different card back? If so use the same template for the face cards as you do for the backs.,カードごとに裏面が異なりますか？その場合は、裏面にも表面と同じテンプレートを使用してください。
+Dominoes,,Dominoes,ドミノ
+Don't show servers that are full.,,Don't show servers that are full.,満員のサーバーを表示しない。
+Don't show servers that have passwords.,,Don't show servers that have passwords.,パスワード付きのサーバーを表示しない。
+Double-Click Container Pickup,,Double-Click Container Pickup,ダブルクリックで容器を持ち上げる
+Down,,Down,下
+Downtown,,Downtown,ダウンタウン
+Drag,,Drag,ドラッグ
+Drag Selectable,,Drag Selectable,ドラッグ選択可能
+Drag left or right to increase or decrease the value.,,Drag left or right to increase or decrease the value.,左右にドラッグして値を増減します。
+Drag the colors around to determine the turn order. Custom turns must be active.,,Drag the colors around to determine the turn order. Custom turns must be active.,色をドラッグして手番順を決めます。カスタム手番が有効である必要があります。
+Drag your finger on the table or background.,,Drag your finger on the table or background.,テーブルまたは背景の上で指をドラッグしてください。
+Dragonide,,Dragonide,ドラゴナイド
+Draw,,Draw,引く
+Drawing,,Drawing,描画
+Drop,,Drop,置く
+Drop Last Grabbed,,Drop Last Grabbed,最後につかんだものを置く
+Dungeons,,Dungeons,ダンジョン
+Dynamic Friction,,Dynamic Friction,動摩擦
+DynamicAmaranth,,DynamicAmaranth,DynamicAmaranth
+DynamicAmaranthFixedNumerals,,DynamicAmaranthFixedNumerals,DynamicAmaranthFixedNumerals
+DynamicInconsolata,,DynamicInconsolata,DynamicInconsolata
+EASTWARD,,Eastward,東向き
+END TURN,,End Turn,ターン終了
+ERASE_DRAWN_LINES,,Erase Drawn Lines,描いた線を消去
+ERASE_YOUR_DRAWN_LINES,,Erase your drawn lines.,自分が描いた線を消去します。
+Edge,,Edge,端
+Edit,,Edit,編集
+Edit Note,,Edit Note,メモを編集
+Edit Tags,,Edit Tags,タグを編集
+Edit Tags...,,Edit Tags...,タグを編集...
+Edit tags on fog of war zone.,,Edit tags on fog of war zone.,フォグ・オブ・ウォーゾーンのタグを編集します。
+Edit tags on hand zone.,,Edit tags on hand zone.,手札ゾーンのタグを編集します。
+Edit tags on hidden zone.,,Edit tags on hidden zone.,非公開ゾーンのタグを編集します。
+Edit tags on layout zone.,,Edit tags on layout zone.,レイアウトゾーンのタグを編集します。
+Edit tags on randomize zone.,,Edit tags on randomize zone.,ランダム化ゾーンのタグを編集します。
+Edit tags on scripting zone.,,Edit tags on scripting zone.,スクリプトゾーンのタグを編集します。
+Edit tags on selected components.,,Edit tags on selected components.,選択したコンポーネントのタグを編集します。
+Edit tags on this snap point.,,Edit tags on this snap point.,このスナップポイントのタグを編集します。
+Edit tags snap points are created with.,,Edit tags snap points are created with.,スナップポイント作成時に付けるタグを編集します。
+Empty Game,,Empty Game,空のゲーム
+Enable,,Enable,有効化
+Enable collision between bodies connected with the joint.,,Enable collision between bodies connected with the joint.,ジョイントで接続された物体同士の衝突判定を有効にします。
+Enable or disable card hands.,,Enable or disable card hands.,手札の有効／無効を切り替えます。
+Enable the Debug Adapter Protcol server. Enables Lua debugging in VSCode etc.,,Enable the Debug Adapter Protcol server. Enables Lua debugging in VSCode etc.,Debug Adapter Protocolサーバーを有効にします。VSCodeなどでのLuaデバッグが可能になります。
+Enhanced Base Precision,,Enhanced Base Precision,高精度ベース
+Enter,,Enter,Enter
+Enter Server Password,,Enter Server Password,サーバーのパスワードを入力
+Enter name of player {0},,Enter name of player {0},プレイヤー {0} の名前を入力
+Enter value:,,Enter value:,値を入力：
+Equator,,Equator,赤道
+Erase,,Erase,消去
+Erase all drawn lines.,,Erase all drawn lines.,描いた線をすべて消去します。
+Erase all drawn lines?,,Erase all drawn lines?,描いた線をすべて消去しますか？
+Erase entire pixel drawing.,,Erase entire pixel drawing.,ピクセル画をすべて消去します。
+Error storing theme (this should never happen!).,,Error storing theme (this should never happen!).,テーマの保存中にエラーが発生しました（本来起こらないはずのエラーです）。
+Europe Proxy,,Europe Proxy,ヨーロッパプロキシ
+Everyone except the hand owner can see in hand.,,Everyone except the hand owner can see in hand.,手札の持ち主以外の全員が中身を見られます。
+Evil Watcher,,Evil Watcher,邪悪な監視者
+Exact,,Exact,厳密
+Exit Game,,Exit Game,ゲームを終了
+Expand,,Expand,展開
+Export,,Export,エクスポート
+FACING_DOWN,,Become Face Down,裏向きにする
+FACING_KEEP,,Do Not Change,変更しない
+FACING_TIPPED,,Group Is Tipped,グループを倒す
+FACING_UP,,Become Face Up,表向きにする
+FAILED_TO_WRITE_FILE,,Failed to write file,ファイルの書き込みに失敗しました
+FIFO,,FIFO,FIFO
+FIXED,,Fixed,固定
+FONT,,Font,フォント
+Face,,Face,表面
+"Face picture must be in proper deck template. Template can be found in the game folder. Upload your image to a web host, then copy paste the direct link here. 4096x4096 recommended.",,"Face picture must be in proper deck template. Template can be found in the game folder. Upload your image to a web host, then copy paste the direct link here. 4096x4096 recommended.",表面画像は、正しいデッキテンプレートに沿っている必要があります。テンプレートはゲームフォルダ内にあります。画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。推奨サイズは4096x4096です。
+Face-Down,,Face-Down,裏向き
+Face-Up,,Face-Up,表向き
+Facing,,Facing,向き
+Family Games,,Family Games,ファミリーゲーム
+Fast-forward Time,,Fast-forward Time,時間を早送りする
+Field,,Field,フィールド
+Field of View,,Field of View,視野
+Field of View of Fog of War revealed.,,Field of View of Fog of War revealed.,フォグ・オブ・ウォーを公開する視野角です。
+Figurine,,Figurine,フィギュア
+Figurines,,Figurines,フィギュア
+Filename,,Filename,ファイル名
+Filter by Tags:,,Filter by Tags:,タグで絞り込む：
+Filtered Public Servers - All Public Servers,,Filtered Public Servers / All Public Servers,絞り込んだ公開サーバー / すべての公開サーバー
+Filters,,Filters,フィルター
+Find and join a server hosted by another player.,,Find and join a server hosted by another player.,他のプレイヤーがホストするサーバーを探して参加します。
+First in first out or a queue.,,First in first out or a queue.,先入れ先出し（キュー）。
+Fixed Joint,,Fixed Joint,固定ジョイント
+Flick,,Flick,弾く
+Flicking,,Flicking,弾く
+Flicks in air when thrown.,,Flicks in air when thrown.,投げると空中で弾かれます。
+Flip,,Flip,裏返す
+Flip Other Axis,,Flip Other Axis,別の軸で裏返す
+Flip the table,,Flip the table?,テーブルをひっくり返しますか？
+Floor,,Floor,床
+Floor Of Mist,,Floor Of Mist,霧の床
+Fly Down,,Fly Down,下へ飛行
+Fly Up,,Fly Up,上へ飛行
+Fly Up & Down,,Fly Up & Down,上下に飛行
+Fog Height,,Fog Height,霧の高さ
+Fog of War,,Fog of War,フォグ・オブ・ウォー
+Fog of War Tags,,Fog of War Tags,フォグ・オブ・ウォーのタグ
+Folder Name,,Folder Name,フォルダ名
+Font Size,,Font Size,文字サイズ
+Force,,Force,力
+Forest,,Forest,森
+"Found {0} matching Custom Object(s), do you also want to update them to match?",,"Found {0} matching Custom Object(s), do you also want to update them to match?",一致するカスタムオブジェクトが {0} 個見つかりました。それらも一致するように更新しますか？
+Free,,Free,フリー
+Free Camera,,Free Camera,フリーカメラ
+Freeze the object in place stopping all physics interactions.,,Freeze the object in place stopping all physics interactions.,オブジェクトをその場に固定し、すべての物理的な相互作用を停止します。
+Fresnel Strength,,Fresnel Strength,フレネルの強さ
+Friends,,Friends,フレンド
+Friends Only,,Friends Only,フレンドのみ
+Front Image,,Front Image,表面画像
+Full,,Full,満員
+Full Size Textures,,Full Size Textures,フルサイズテクスチャ
+Fullscreen,,Fullscreen,全画面
+GENERAL,,General,一般
+GM (Black) players' pointer will be hidden in area.,,GM (Black) players' pointer will be hidden in area.,このエリアではGM（黒）プレイヤーのポインターが非表示になります。
+GM Notes (only visible to Black),,GM Notes (only visible to Black),GMメモ（黒のみ閲覧可）
+GRAPHICS,,Graphics,グラフィック
+GROUP_CHAT,,Group Chat,グループチャット
+Game,,Game,ゲーム
+Game Data,,Game Data,ゲームデータ
+Game Keys,,Game Keys,ゲームキー
+Game Name,,Game Name,ゲーム名
+Game Tags,,Game Tags,ゲームタグ
+Game Types:,,Game Types:,ゲームの種類：
+Game Volume,,Game Volume,ゲーム音量
+Games,,Games,ゲーム
+Games Add To Context Menus,,Games Add To Context Menus,ゲームによるコンテキストメニューへの追加を許可
+Games Can Show Controls UI,,Games Can Show Controls UI,ゲームによる操作UIの表示を許可
+Generic,,Generic,汎用
+Get current rotation.,,Get current rotation.,現在の回転値を取得します。
+Ghoul,,Ghoul,グール
+Giant Rat,,Giant Rat,巨大ネズミ
+Giant Viper,,Giant Viper,巨大毒蛇
+Gizmo,,Gizmo,ギズモ
+Gizmo Tool Size,,Gizmo Tool Size,ギズモツールの大きさ
+Glass,,Glass,ガラス
+Global,,Global,グローバル
+Globally controls all object snapping.,,Globally controls all object snapping.,すべてのオブジェクトのスナップを一括制御します。
+Glue,,Glue,接着
+Go,The game,Go,囲碁
+Go back 10 seconds in time.,,Go back 10 seconds in time.,時間を10秒戻します。
+Go back and forward in time to fix any mistakes.,,Go back and forward in time to fix any mistakes.,時間を戻したり進めたりして、ミスを修正できます。
+Go back and forward in time to fix any mistakes. You can also use the arrows at the top menu to rewind and forward time.,,Go back and forward in time to fix any mistakes. You can also use the arrows at the top menu to rewind and forward time.,時間を戻したり進めたりして、ミスを修正できます。上部メニューの矢印で巻き戻し・早送りすることもできます。
+Go forward 10 seconds in time.,,Go forward 10 seconds in time.,時間を10秒進めます。
+Goblin,,Goblin,ゴブリン
+Gold,,Gold,金
+Gold 1000,,Gold 1000,金 1000
+Golem,,Golem,ゴーレム
+Good! Now time to add that card to the deck.,,Good! Now time to add that card to the deck.,いいですね！次はそのカードをデッキに加えましょう。
+Grab,,Grab,つかむ
+Grab - Selection,,Grab / Selection,つかむ / 選択
+"Grab one of the objects, and then use (Pad Left) or (Pad Right) to rotate it.",,"Grab one of the objects,
+and then use <Pad Left> or <Pad Right> to rotate it.","オブジェクトを1つつかみ、
+<パッド左> または <パッド右> で回転させてください。"
+"Grab or mouse over one of the objects, and then use (Q) or (E) to rotate it.",,"Grab or mouse over one of the objects,
+and then use <Q> or <E> to rotate it.","オブジェクトを1つつかむかマウスを重ね、
+<Q> または <E> で回転させてください。"
+Grabbing Hides Gem,,Grabbing Hides Gem,つかむと宝石が非表示になる
+Gradient,,Gradient,グラデーション
+Gradient Colors,,Gradient Colors,グラデーションの色
+Gravity,,Gravity,重力
+Great camera work! Time to rotate an object.,,Great camera work! Time to rotate an object.,見事なカメラ操作です！次はオブジェクトを回転させましょう。
+Great for checking a dice roll or reading a card.,,Great for checking a dice roll or reading a card.,ダイスの出目の確認やカードを読むのに便利です。
+Great shuffling! Now let's put a card in our hand. Drop a single card above the white name on the table. When a card is in your hand other players cannot see what it is.,,"Great shuffling! Now let's put a card in our hand.
+Drop a single card above the white name on the table.
+When a card is in your hand other players cannot see what it is.","見事なシャッフルです！次はカードを手札に入れましょう。
+テーブルの白い名前の上にカードを1枚置いてください。
+手札にあるカードは、他のプレイヤーには見えません。"
+Great stacking! Now pull one card from the deck.,,Great stacking! Now pull one card from the deck.,きれいに重ねられました！次はデッキからカードを1枚引いてください。
+Green,,Green,緑
+Green 50,,Green 50,緑 50
+Green Triangle,,Green Triangle,緑の三角形
+Grey,,Grey,灰
+Grey (All),,Grey (All),灰（全員）
+Grey (Spectator),,Grey (Spectator),灰（観戦者）
+Greyout Visited,,Greyout Visited,閲覧済みを灰色表示
+Grid,,Grid,グリッド
+Grid Projection,,Grid Projection,グリッド投影
+Grid Size,,Grid Size,グリッドの大きさ
+Grid lines are drawn on the surface of the table.,,Grid lines are drawn on the surface of the table.,テーブルの表面にグリッド線を描画します。
+Grid will be projected onto the table and any object that has grid projection turned on.,,Grid will be projected onto the table and any object that has grid projection turned on.,テーブルと、グリッド投影が有効なすべてのオブジェクトにグリッドを投影します。
+Griffon,,Griffon,グリフォン
+Ground,,Ground,地面
+Group,,Group,グループ
+Grouping,,Grouping,グループ化
+Groups,,Groups,グループ
+HINGE,,Hinge,ヒンジ
+HOST COMMANDS,,Host Commands,ホストコマンド
+Hand Component Hotkey Draw,,Hand Component Hotkey Draw,手札コンポーネントをホットキーで引く
+Hand Minimized Size,,Hand Minimized Size,最小化時の手札の大きさ
+Hand View,,Hand View,手札ビュー
+Hand View Angle,,Hand View Angle,手札ビューの角度
+Hand View Scale,,Hand View Scale,手札ビューの大きさ
+Hand Zone Tags,,Hand Zone Tags,手札ゾーンのタグ
+Hands,,Hands,手札
+Hands are areas near names on the table that can hold cards and dominoes.,,Hands are areas near names on the table that can hold cards and dominoes.,手札エリアは、テーブル上の名前の近くにあり、カードやドミノを持てる領域です。
+Hands not used by a player will not be enabled.,,Hands not used by a player will not be enabled.,プレイヤーが使っていない手札エリアは有効になりません。
+Hearts,,Hearts,ハート
+Height,,Height,高さ
+Help,,Help,ヘルプ
+Help Menu,,Help Menu,ヘルプメニュー
+Heroes,,Heroes,ヒーロー
+Hex,,Hex,六角形
+Hex (Rounded),,Hex (Rounded),六角形（角丸）
+Hex Horizontal,,Hex Horizontal,六角形（横）
+Hex Rotated,,Hex Rotated,六角形（回転）
+Hex Vertical,,Hex Vertical,六角形（縦）
+Hexagon,,Hexagon,六角形
+Hidden,,Hidden,非表示
+Hidden Zone Hide Opacity,,Hidden Zone Hide Opacity,非公開ゾーンの非表示時の不透明度
+Hidden Zone Show Opacity,,Hidden Zone Show Opacity,非公開ゾーンの表示時の不透明度
+Hidden Zone Tags,,Hidden Zone Tags,非公開ゾーンのタグ
+Hide Face Down,,Hide Face Down,裏向きを隠す
+Hide Full,,Hide Full,満員を隠す
+Hide GM Pointer,,Hide GM Pointer,GMポインターを隠す
+Hide GUI,,Hide GUI,GUIを隠す
+Hide Hand,,Hide Hand,手札を隠す
+Hide Locked,,Hide Locked,ロック付きを隠す
+Hide Objects,,Hide Objects,オブジェクトを隠す
+Hide Pointers,,Hide Pointers,ポインターを隠す
+Hiding,,Hiding,非公開
+Hiding objects will be reversed so everyone but the color of the area can see inside.,,Hiding objects will be reversed so everyone but the color of the area can see inside.,非公開の対象を反転し、エリアの色のプレイヤー以外の全員が中を見られるようにします。
+High,,High,高
+High Complexity,,High Complexity,複雑さ：高
+Hinge Joint,,Hinge Joint,ヒンジジョイント
+Hold (Alt) while mousing over an object.,,Hold <Alt> while mousing over an object.,<Alt> を押しながらオブジェクトにマウスを重ねてください。
+Hold (Left Bumper) while hovering over an object.,,Hold <Left Bumper> while hovering over an object.,オブジェクトにカーソルを重ねながら <左バンパー> を押し続けてください。
+Hold ({0}) down for a few seconds.,,Hold <{0}> down for a few seconds.,<{0}> を数秒間押し続けてください。
+Hold ({0}) on both controllers. Then move your hands closer or further apart. This will scale you up and down!,,"Hold <{0}> on both controllers.
+Then move your hands closer or further apart.
+This will scale you up and down!","両方のコントローラーで <{0}> を押し続け、
+両手を近づけたり離したりしてください。
+自分の大きさを拡大・縮小できます！"
+Hold ({0}) then drag yourself around.,,Hold <{0}> then drag yourself around.,<{0}> を押し続けながら、自分を引っ張るように移動してください。
+Hold an object then press (A) on another object.,,Hold an object then press <A> on another object.,オブジェクトを持った状態で、別のオブジェクトの上で <A> を押してください。
+Hold an object then press (Right Mouse) or (T) on another object.,,Hold an object then press <Right Mouse> or <T> on another object.,オブジェクトを持った状態で、別のオブジェクトの上で <右マウス> または <T> を押してください。
+Hold down (Right Mouse Button) and move your mouse.,,Hold down <Right Mouse Button> and move your mouse.,<マウスの右ボタン> を押しながらマウスを動かしてください。
+Hold right mouse button to rotate your camera.,,Hold right mouse button to rotate your camera.,マウスの右ボタンを押し続けるとカメラを回転できます。
+Hold the key and nudge push objects with your pointer.,,Hold the <N> key and nudge/push objects with your pointer.,<N> キーを押しながら、ポインターでオブジェクトを小突いたり押したりできます。
+Hold the key and nudge-push objects with your pointer.,,Hold the key and nudge/push objects with your pointer.,キーを押しながら、ポインターでオブジェクトを小突いたり押したりできます。
+Holding the right mouse button will freely move your camera around.,,Holding the right mouse button will freely move your camera around.,マウスの右ボタンを押し続けると、カメラを自由に動かせます。
+Horizontal,,Horizontal,水平
+Host,,Host,ホスト
+Host Server,,Host Server,サーバーをホスト
+Host a game and have other players join you.,,Host a game and have other players join you.,ゲームをホストして、他のプレイヤーに参加してもらいます。
+Hotseat,,Hotseat,ホットシート
+Hotseat: Ask For Names,,Hotseat: Ask For Names,ホットシート：名前を確認する
+Hotseat: Confirm Turn Start,,Hotseat: Confirm Turn Start,ホットシート：手番開始を確認する
+Hotseat: Delay Between Turns,,Hotseat: Delay Between Turns,ホットシート：手番の間の待ち時間
+Hotseat: Reset Camera On Turn,,Hotseat: Reset Camera On Turn,ホットシート：手番ごとにカメラをリセット
+Hotseat: Show Turn Button,,Hotseat: Show Turn Button,ホットシート：ターンボタンを表示
+Hover Highlight,,Hover Highlight,カーソルを重ねたときに強調表示
+Hover Tooltips,,Hover Tooltips,カーソルを重ねたときのツールチップ
+"Hover or hold an RPG figurine and press 1, 2, or 3 to see the different actions. You can also activate these in the Contextual Menu.",,"Hover or hold an RPG figurine and press 1, 2, or 3 to see the different actions. You can also activate these in the Contextual Menu.",RPGフィギュアにカーソルを重ねるか持った状態で 1、2、3 を押すと、さまざまなアクションが見られます。コンテキストメニューからも実行できます。
+Hover or hold an object and press L to lock in place. You can also do this in the Contextual Menu.,,Hover or hold an object and press L to lock in place. You can also do this in the Contextual Menu.,オブジェクトにカーソルを重ねるか持った状態で L を押すと、その場に固定します。コンテキストメニューからも実行できます。
+Hover or hold an object and press the R key to raise it continuously. This can also be used to quickly roll dice and shuffle cards.,,Hover or hold an object and press the R key to raise it continuously. This can also be used to quickly roll dice and shuffle cards.,オブジェクトにカーソルを重ねるか持った状態で R キーを押すと、持ち上げ続けます。ダイスを素早く振ったり、カードをシャッフルしたりすることもできます。
+Hover over an object you wish to place beneath another and press the key. Great for layering objects under mats.,,Hover over an object you wish to place beneath another and press the key. Great for layering objects under mats.,下に敷きたいオブジェクトにカーソルを重ねてキーを押します。マットの下にオブジェクトを重ねるのに便利です。
+Hover over dice-decks & type a number to show-draw that amount.,,Hover over dice/decks & type a number to show/draw that amount.,ダイスやデッキにカーソルを重ねて数字を入力すると、その目を表示したり、その枚数を引いたりできます。
+Hover over each item in this help menu to bring up more info.,,Hover over each item in this help menu to bring up more info.,このヘルプメニューの各項目にカーソルを重ねると、詳しい情報が表示されます。
+Hover over the die and press (Pad Right).,,Hover over the die and press <Pad Right>.,ダイスにカーソルを重ねて <パッド右> を押してください。
+Hovered Object,,Hovered Object,カーソルを重ねたオブジェクト
+"How accurate it will try to trace your image. Lower = more accurate & expensive, Higher = less accurate.",,"How accurate it will try to trace your image. Lower = more accurate & expensive, Higher = less accurate.",画像の輪郭をどの程度正確になぞるかを指定します。低いほど正確で負荷が高く、高いほど正確さが下がります。
+How bouncy is the surface? A value of 0 will not bounce. A value of 1 will bounce without any loss of energy.,,How bouncy is the surface? A value of 0 will not bounce. A value of 1 will bounce without any loss of energy.,表面の弾みやすさです。0 では跳ねません。1 ではエネルギーを失わずに跳ね返ります。
+How fast all objects fall (Default = 0.5).,,How fast all objects fall (Default = 0.5).,すべてのオブジェクトが落下する速さです（既定値 = 0.5）。
+How high off the surface objects will be held.,,How high off the surface objects will be held.,持ったオブジェクトが表面から浮く高さです。
+How many cards tall is your deck? Default template is 7.,,How many cards tall is your deck? Default template is 7.,デッキ画像は縦に何枚ですか？既定のテンプレートは7枚です。
+How many cards wide is your deck? Default template is 10.,,How many cards wide is your deck? Default template is 10.,デッキ画像は横に何枚ですか？既定のテンプレートは10枚です。
+"How mirror-like the object is. Higher = Mirror, Lower = Dull.",,"How mirror-like the object is. Higher = Mirror, Lower = Dull.",オブジェクトがどの程度鏡のように映すかを指定します。高いほど鏡面、低いほど光沢がなくなります。
+"How much air resistance affects the object when moving from forces. 0 means no air resistance, and infinity makes the object stop moving immediately.",,"How much air resistance affects the object when moving from forces. 0 means no air resistance, and infinity makes the object stop moving immediately.",力を受けて移動するときの空気抵抗の大きさです。0 は空気抵抗なし、無限大にするとオブジェクトは直ちに停止します。
+How much air resistance affects the object when rotating from torque. 0 means no air resistance. Note that you cannot make the object stop rotating just by setting its Angular Drag to infinity.,,How much air resistance affects the object when rotating from torque. 0 means no air resistance. Note that you cannot make the object stop rotating just by setting its Angular Drag to infinity.,トルクを受けて回転するときの空気抵抗の大きさです。0 は空気抵抗なしです。回転抗力を無限大にするだけでは、回転を止めることはできません。
+How much physics you want in your games.,,How much physics you want in your games.,ゲームに適用する物理演算の度合いです。
+How strong reflections are on shiny objects.,,How strong reflections are on shiny objects.,光沢のあるオブジェクトの反射の強さです。
+How strong the ambient or mood lighting is.,,How strong the ambient or mood lighting is.,環境光（雰囲気照明）の強さです。
+Hue,,Hue,色相
+Hydra,,Hydra,ヒドラ
+IMPORT,,Import,インポート
+INFO,,Info,情報
+INTERFACE,,Interface,インターフェース
+"If enabled, the object is affected by gravity.",,"If enabled, the object is affected by gravity.",有効にすると、オブジェクトは重力の影響を受けます。
+If freeSpin is enabled the motor will only accelerate but never slow down.,,If freeSpin is enabled the motor will only accelerate but never slow down.,freeSpin を有効にすると、モーターは加速のみを行い、減速しません。
+"If you need a bit more structure, then you can enable Turns so that everyone knows whose turn it is and when it s their own turn.",,"If you need a bit more structure, then you can enable Turns so that everyone knows whose turn it is and when it s their own turn.",もう少し進行を整えたい場合は「手番」を有効にすると、誰の手番か、自分の手番がいつかが全員に分かります。
+Ignore Fog Of War,,Ignore Fog Of War,フォグ・オブ・ウォーを無視
+Image,,Image,画像
+Image On Board,,Image On Board,ボードに画像を表示
+Image URL,,Image URL,画像URL
+"Image must be in proper dice template. Template can be found in the game folder. Upload your image to a web host, then copy paste the direct link here.",,"Image must be in proper dice template. Template can be found in the game folder. Upload your image to a web host, then copy paste the direct link here.",画像は正しいダイステンプレートに沿っている必要があります。テンプレートはゲームフォルダ内にあります。画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+Import-Export,,Import/Export,インポート／エクスポート
+Improves texture quality at angles. Recommended on unless starved for performance.,,Improves texture quality at angles. Recommended on unless starved for performance.,斜めから見たときのテクスチャ品質を向上させます。動作に余裕がない場合を除き、オンを推奨します。
+In-Game,,In-Game,ゲーム内
+Inch,,Inch,インチ
+Inch Size,,Inch Size,インチの大きさ
+Infinite,,Infinite,無限
+Infinite Bag,,Infinite Bag,無限袋
+Inserts a timestamp before each message.,,Inserts a timestamp before each message.,各メッセージの前にタイムスタンプを挿入します。
+Instant Refill,,Instant Refill,即時補充
+InstantRefillTooltip,,"When enabled, if ever a group is picked up or removed the rest of the layout will trigger to fill in the gap.",有効にすると、グループが取り上げられるか取り除かれた際に、残りのレイアウトが隙間を詰めます。
+Instead of using the last slot on face image for the hidden card the back image will be used.,,Instead of using the last slot on face image for the hidden card the back image will be used.,非公開カードには、表面画像の最後の枠ではなく裏面画像を使用します。
+Interface Click Threshold,,Interface Click Threshold,インターフェースのクリック判定しきい値
+Interface Repeat Duration,,Interface Repeat Duration,インターフェースのリピート間隔
+Invert,,Invert,反転
+Inverts the camera look directions.,,Inverts the camera look directions.,カメラの視点操作の向きを反転します。
+Invite,,Invite,招待
+Invite Friends,,Invite Friends,フレンドを招待
+Is your card sideways? This rotates ALT Zoom.,,Is your card sideways? This rotates ALT Zoom.,カードは横向きですか？ALTズームを回転させます。
+Is your deck sideways? This rotates ALT Zoom.,,Is your deck sideways? This rotates ALT Zoom.,デッキは横向きですか？ALTズームを回転させます。
+JIGSAW PUZZLES,,Jigsaw Puzzles,ジグソーパズル
+JOIN,,Join,参加
+Jigsaw,,Jigsaw,ジグソー
+Join new Server Host?,,Join new Server Host?,新しいサーバーホストに接続しますか？
+Joint,,Joint,ジョイント
+Joint that locks two objects in place without creating a parent child relationship like the Attach tool. Right click the jointed object and click Joint to bring up the new menu.,,Joint that locks two objects in place without creating a parent child relationship like the Attach tool. Right click the jointed object and click Joint to bring up the new menu.,アタッチツールのような親子関係を作らずに、2つのオブジェクトを固定するジョイントです。ジョイントしたオブジェクトを右クリックし、「ジョイント」をクリックすると新しいメニューが表示されます。
+Joint that works just like it sounds a spring. Right click the jointed object and click Joint to bring up the new menu.,,Joint that works just like it sounds a spring. Right click the jointed object and click Joint to bring up the new menu.,その名のとおりバネのように働くジョイントです。ジョイントしたオブジェクトを右クリックし、「ジョイント」をクリックすると新しいメニューが表示されます。
+Joint with door hinge like connection. Can even have motors. Right click the jointed object and click Joint to bring up the new menu.,,Joint with door hinge like connection. Can even have motors. Right click the jointed object and click Joint to bring up the new menu.,ドアの蝶番のように接続するジョイントです。モーターも設定できます。ジョイントしたオブジェクトを右クリックし、「ジョイント」をクリックすると新しいメニューが表示されます。
+Joints,,Joints,ジョイント
+Joker,,Joker,ジョーカー
+Jokers,,Jokers,ジョーカー
+Joypad Emulation,,Joypad Emulation,ジョイパッドエミュレーション
+Keyboard,,Keyboard,キーボード
+Keyboard Single Digit Draw,,Keyboard Single Digit Draw,キーボードの1桁入力で引く
+Kickstarter,,Kickstarter,Kickstarter
+King,,King,キング
+King Cast Iron,,King Cast Iron,キング（鋳鉄）
+King Chrome,,King Chrome,キング（クローム）
+King Dark,,King Dark,キング（ダーク）
+King Light,,King Light,キング（ライト）
+King Supporters,,King Supporters,キング（サポーター）
+Knight,,Knight,ナイト
+Knight Cast Iron,,Knight Cast Iron,ナイト（鋳鉄）
+Knight Chrome,,Knight Chrome,ナイト（クローム）
+Knight Dark,,Knight Dark,ナイト（ダーク）
+Knight Light,,Knight Light,ナイト（ライト）
+Knight Supporters,,Knight Supporters,ナイト（サポーター）
+Kobold,,Kobold,コボルド
+LAN,,LAN,LAN
+LANGUAGE_BROWSE_TOOLTIP,,Find community translation mods on the Workshop.,ワークショップでコミュニティ翻訳MODを探します。
+LANGUAGE_EXPORT_TOOLTIP,,Export current translation as a .csv file so that you can mod and upload it to the Workshop.,現在の翻訳を .csv ファイルとしてエクスポートし、改変してワークショップにアップロードできます。
+LANGUAGE_HELP,,Change your language to the provided translations or create and use community created translations.,用意された翻訳に言語を切り替えるか、コミュニティ翻訳を作成して利用できます。
+LANGUAGE_UPLOAD_TOOLTIP,,Upload the currently loaded translation to the Workshop.,読み込み中の翻訳をワークショップにアップロードします。
+LATEST DLC NOW AVAILABLE!,,Latest DLC Now Available!,最新DLC配信中！
+LEFT_THEN_DOWN,,Left / Down,左 / 下
+LEFT_THEN_UP,,Left / Up,左 / 上
+LIFO,,LIFO,LIFO
+LIGHTING,,Lighting,照明
+LUT,,LUT,LUT
+LUT Contribution,,LUT Contribution,LUT提供
+Label,,Label,ラベル
+Language,,Language,言語
+Language Code,,EN,JA
+Laser Activation Threshold,,Laser Activation Threshold,レーザー起動しきい値
+Laser Always On,,Laser Always On,レーザーを常にオン
+Laser Angled,,Laser Angled,レーザーに角度を付ける
+Laser Beam Opacity,,Laser Beam Opacity,レーザー光線の不透明度
+Laser Beam Thickness,,Laser Beam Thickness,レーザー光線の太さ
+Laser Beam Visible,,Laser Beam Visible,レーザー光線を表示
+Laser Dot Size,,Laser Dot Size,レーザードットの大きさ
+Last in last out or a reverse queue.,,Last in last out or a reverse queue.,後入れ先出し（スタック）。
+Layout,,Layout,レイアウト
+Layout Zone,,Layout Zone,レイアウトゾーン
+Layout Zone Tags,,Layout Zone Tags,レイアウトゾーンのタグ
+LayoutZoneAllowSwapping,,"When moving an object from one full group to another, the object you drop on will be moved to the original group.",満杯のグループから別の満杯のグループへオブジェクトを移すと、置き先のオブジェクトが元のグループへ移動します。
+LayoutZoneAlternateDirection,,"Objects added to a group will be aligned up or right, different from the preceding object in the group.  Used, for example, in trick-taking games to make counting easier.",グループに追加されたオブジェクトは、直前のオブジェクトと区別して上または右にずらして並びます。例えばトリックテイキングゲームで、数えやすくするために使います。
+LayoutZoneCardsPerDeck,,Sets the size of decks made by the layout zone when it combines newly added cards.,レイアウトゾーンが新しく追加されたカードをまとめる際の、デッキの枚数を設定します。
+LayoutZoneCombineIntoDecks,,Whether cards added to the zone should be combined into decks.  You may specify the number of cards per deck.,ゾーンに追加したカードをデッキにまとめるかどうかを指定します。デッキあたりの枚数も指定できます。
+LayoutZoneComponents,,"Which components will be added to the zone, and how.",どのコンポーネントを、どのようにゾーンへ追加するかを指定します。
+LayoutZoneDirection,,The directions the groups in the zone expand into.  This will determine the origin corner.,ゾーン内のグループが広がる方向です。これにより起点の角が決まります。
+LayoutZoneFaceDown,,Face-Down components dropped on zone will be layed out.,ゾーンに置かれた裏向きのコンポーネントを整列します。
+LayoutZoneFaceUp,,Face-Up components dropped on zone will be layed out.,ゾーンに置かれた表向きのコンポーネントを整列します。
+LayoutZoneFacing,,Determines whether newly added objects are turned face-up or face-down.,新しく追加されたオブジェクトを表向きにするか裏向きにするかを指定します。
+LayoutZoneGroupDirection,,The direction the objects within a group will expand into.,グループ内のオブジェクトが広がる方向です。
+LayoutZoneGroupObjects,,"When new objects are added to a zone, they will be gathered into groups of this many objects.",新しいオブジェクトがゾーンに追加されると、この数ずつのグループにまとめられます。
+LayoutZoneHorizontalPadding,,How much horizontal space is inserted between groups.,グループ間の横方向の間隔です。
+LayoutZoneHorizontalSpread,,How far each object in a group is moved horizontally from the previous object.,グループ内の各オブジェクトを、直前のオブジェクトから横方向にずらす距離です。
+LayoutZoneManualTooltip,,The zone will not automatically lay out objects: it must be triggered manually.,ゾーンはオブジェクトを自動整列しません。手動で実行する必要があります。
+LayoutZoneMaxGroupObjects,,Each group in the zone may not contain more than this number of objects.,ゾーン内の各グループに入るオブジェクトは、この数までです。
+LayoutZoneNonCards,,Non-card components dropped on zone will be layed out.,ゾーンに置かれたカード以外のコンポーネントを整列します。
+LayoutZonePadding,,How much space is inserted between groups layed out in the zone.,ゾーンに整列するグループ間の間隔です。
+LayoutZoneRandomizeTooltip,,Objects will be randomized whenever they are layed out.,整列するたびにオブジェクトをランダムに並べ替えます。
+LayoutZoneSort,,How groups are sorted internally.,グループ内の並べ替え方法です。
+LayoutZoneSortExisting,,"When enabled all groups will be sorted when layed out, rather than only newly added groups.",有効にすると、新しく追加されたグループだけでなく、整列時にすべてのグループを並べ替えます。
+LayoutZoneSplitTooltip,,Decks added to the zone will be split into their individual cards.,ゾーンに追加されたデッキは、1枚ずつのカードに分割されます。
+LayoutZoneSpread,,How far apart objects within a group are spread.,グループ内のオブジェクトを広げる間隔です。
+LayoutZoneVerticalPadding,,How much vertical space is inserted between groups.,グループ間の縦方向の間隔です。
+LayoutZoneVerticalSpread,,How far each object in a group is moved vertically from the previous object.,グループ内の各オブジェクトを、直前のオブジェクトから縦方向にずらす距離です。
+"Lead, Code, Design",,"Lead, Code, Design",リーダー、コード、デザイン
+Learn the basics in this short tutorial.,,Learn the basics in this short tutorial.,この短いチュートリアルで基本を学びましょう。
+Left,,Left,左
+Left Pad Down,,Left Pad Down,左パッド下
+Left Tool Hotkeys,,Left Tool Hotkeys,左手ツールのホットキー
+Let Game Set Theme,,Let Game Set Theme,ゲームによるテーマ設定を許可
+Let's get a better look!,,Let's get a better look!,もっとよく見てみましょう！
+Lets players choose which color to pass their turn to.,,Lets players choose which color to pass their turn to.,手番をどの色に渡すかをプレイヤーが選べるようにします。
+Lift Height,,Lift Height,持ち上げる高さ
+Light,,Light,ライト
+Light Color,,Light Color,ライトの色
+Light Intensity,,Light Intensity,ライトの強さ
+Like this!,,Like this!,こんな感じです！
+Limits FPS to monitor refresh rate (Hz) to eliminate screen tearing. FPS drops with vsync on will introduce stuttering and will increase input lag.,,Limits FPS to monitor refresh rate (Hz) to eliminate screen tearing. FPS drops with vsync on will introduce stuttering and will increase input lag.,画面のティアリングを防ぐため、FPSをモニターのリフレッシュレート（Hz）に制限します。垂直同期がオンの状態でFPSが低下すると、カクつきや入力遅延が増えます。
+Limits FPS to monitor refresh rate (Hz) to reduce system usage. Great for laptops.,,Limits FPS to monitor refresh rate (Hz) to reduce system usage. Great for laptops.,システム負荷を抑えるため、FPSをモニターのリフレッシュレート（Hz）に制限します。ノートPCに最適です。
+Line,,Line,線
+Line Thickness,,Line Thickness,線の太さ
+Line Tool,,Line Tool,ラインツール
+Lines,,Lines,線
+Liquorish,,Liquorish,Liquorish
+Living Dead,,Living Dead,リビングデッド
+Lizard Warrior,,Lizard Warrior,リザードウォリアー
+Lizards,,Lizards,トカゲ
+Load,,Load,読み込み
+Load Camera,,Load Camera,カメラを読み込む
+Load Camera View,,Load Camera View,カメラ視点を読み込む
+Loaded,,Loaded,読み込み完了
+Loading,,Loading,読み込み中
+Loading...,,Loading...,読み込み中...
+Local,,Local,ローカル
+Local: Gizmos are in selected object's rotation. Global: Gizmos are in global rotation.,,Local: Gizmos are in selected object's rotation. Global: Gizmos are in global rotation.,ローカル：ギズモは選択オブジェクトの回転に合わせます。グローバル：ギズモはグローバル座標の回転に合わせます。
+Lock,,Lock,固定
+Lock the X and Y size together.,,Lock the X and Y size together.,XとYの大きさを連動させる。
+Locked,,Locked,固定中
+Locking,,Locking,固定
+Log,,Log,ログ
+Logging,,Logging,ログ記録
+Long press on an object to bring it up.,,Long press on an object to bring it up.,オブジェクトを長押しすると表示されます。
+Look Speed,,Look Speed,視点操作速度
+Looking For Players,,Looking For Players,プレイヤー募集中
+Looping Effect,,Looping Effect,ループ効果
+Low,,Low,低
+Low Complexity,,Low Complexity,複雑さ：低
+Lower-Multi-Grab,,Lower/Multi-Grab,下げる／複数つかむ
+Lua scripts automatically execute on load.,,Lua scripts automatically execute on load.,Luaスクリプトは読み込み時に自動実行されます。
+Lut Name,,Lut Name,LUT名
+MANIPULATED_THE_DECK,,manipulated the deck,がデッキを操作しました
+MINIMAL_COLLIDER,,Minimal Collider,最小コライダー
+MINIMAL_COLLIDER_DESCRIPTION,,If enabled then the figurine will only collide at its center.,有効にすると、フィギュアは中心部分のみで衝突します。
+MIRROR,,Mirror,ミラー
+MIRROR_FIGURINE_BACK,,MIrror the back of the figurine. Leaving the back texture url empty will use the front texture.,フィギュアの裏面を反転表示します。裏面テクスチャのURLを空欄にすると、表面テクスチャを使用します。
+MODEL,,MODEL,モデル
+MODIFIERS,,Modifiers,修飾キー
+MORE,,More,その他
+MSAA,,MSAA,MSAA
+Mage,,Mage,魔術師
+Magnify,,Magnify,拡大
+Mahjong,,Mahjong,麻雀
+Main,,Main,メイン
+Main Menu,,Main Menu,メインメニュー
+Main Menu Volume,,Main Menu Volume,メインメニューの音量
+Manticora,,Manticora,マンティコア
+Manual Only,,Manual Only,手動のみ
+Map,,Map,マップ
+Marbles,,Marbles,ビー玉
+Mass,,Mass,質量
+Master Volume,,Master Volume,マスター音量
+Matching Custom Object Query,,Matching Custom Object Query,一致するカスタムオブジェクトの検索
+Material,,Material,マテリアル
+Mature Games,,Mature Games,成人向けゲーム
+Max,,Max,最大
+Max Distance,,Max Distance,最大距離
+Max Objects Per Group,,Max. Objects Per Group,グループあたりの最大オブジェクト数
+Max Players,,Max Players,最大プレイヤー数
+Max Players (2-8),,Max Players (2-8),最大プレイヤー数（2～8）
+Measure Arrows Angle,,Measure Arrows Angle,計測矢印の角度
+Measure Font Size,,Measure Font Size,計測の文字サイズ
+Measure Movement,,Measure Movement,移動を計測
+Measure tool will automatically be used when moving this object.,,Measure tool will automatically be used when moving this object.,このオブジェクトを動かすと、計測ツールが自動的に使用されます。
+Medium,,Medium,中
+Medium Complexity,,Medium Complexity,複雑さ：中
+Memory Games,,Memory Games,記憶ゲーム
+Menu,,Menu,メニュー
+Merge Distance,,Merge Distance,結合距離
+Message,,Message,メッセージ
+Metal,,Metal,金属
+Microphone,,Microphone,マイク
+Min,,Min,最小
+Min Distance,,Min Distance,最小距離
+Miniature Games,,Miniature Games,ミニチュアゲーム
+Misc,,Misc,その他
+Misc. Settings,,Misc. Settings,その他の設定
+Misc. Settings...,,Misc. Settings...,その他の設定...
+Miscellaneous,,Miscellaneous,その他
+Missing Binding Warning,,Missing Binding Warning,キー割り当て未設定の警告
+Mistfall,,Mistfall,Mistfall
+Mod Caching,,Mod Caching,MODキャッシュ
+Mod Save Location,,Mod Save Location,MODの保存場所
+Mod Threading,,Mod Threading,MODのマルチスレッド読み込み
+Modding,,Modding,MOD作成
+Mode,,Mode,モード
+Model-Mesh,,Model/Mesh,モデル／メッシュ
+Moons,,Moons,月
+Moons Coin 2,,Moons Coin 2,月コイン 2
+Moons Coin 3,,Moons Coin 3,月コイン 3
+Moons Coin 4,,Moons Coin 4,月コイン 4
+Moons Coin 5,,Moons Coin 5,月コイン 5
+Moons Coin Ace,,Moons Coin Ace,月コイン エース
+Moons Coin Blank,,Moons Coin Blank,月コイン 無地
+Moons Dice,,Moons Dice,月ダイス
+Moons Square 2,,Moons Square 2,月タイル 2
+Moons Square 3,,Moons Square 3,月タイル 3
+Moons Square 4,,Moons Square 4,月タイル 4
+Moons Square 5,,Moons Square 5,月タイル 5
+Moons Square Ace,,Moons Square Ace,月タイル エース
+Moons Square Blank,,Moons Square Blank,月タイル 無地
+Motor Force,,Motor Force,モーターの力
+Motor Free Spin,,Motor Free Spin,モーターのフリースピン
+Motor Velocity,,Motor Velocity,モーターの速度
+Mouse Shake Threshold,,Mouse Shake Threshold,マウスシェイクのしきい値
+Move,,Move,移動
+Move Camera,,Move Camera,カメラを移動
+Move FrictioN,,Move FrictioN,移動時の摩擦
+Move With Inertia,,Move With Inertia,慣性付きで移動
+Move the position of the grid to fit your layout.,,Move the position of the grid to fit your layout.,レイアウトに合わせてグリッドの位置を移動します。
+"Move your camera where you want, press & a number to save its position. You can also do this in the Global Contextual Menu.",,"Move your camera where you want, press & a number to save its position. You can also do this in the Global Contextual Menu.",カメラを好きな位置に動かし、対応するキーと数字を押すと位置を保存します。グローバルコンテキストメニューからも実行できます。
+Move {0}?,,Move {0}?,{0} を移動しますか？
+Movement Speed,,Movement Speed,移動速度
+"Moves the camera forward, backwards and side to side. Pressing and holding the middle mouse button will pan the camera around.",,"Moves the camera forward, backwards and side to side. Pressing and holding the middle mouse button will pan the camera around.",カメラを前後左右に移動します。マウスの中ボタンを押し続けると、カメラを平行移動できます。
+Moves the position of the camera. You can also press and hold the middle mouse button to pan around.,,Moves the position of the camera. You can also press and hold the middle mouse button to pan around.,カメラの位置を移動します。マウスの中ボタンを押し続けて平行移動することもできます。
+Mp3 Player,,MP3 Player,MP3プレーヤー
+Mp3 Volume,,MP3 Volume,MP3の音量
+Multi-Select,,Multi-Select,複数選択
+Multiplayer,,Multiplayer,マルチプレイ
+Mummy,,Mummy,ミイラ
+Museum,,Museum,博物館
+Music,,Music,音楽
+Music Player,,Music Player,音楽プレーヤー
+Muted,,Muted,ミュート中
+Mythological,,Mythological,神話
+NA,,NA,NA
+NAT,,NAT,NAT
+NAT Punchthrough is a way the game tries to get around manual port forwarding.,,NAT Punchthrough is a way the game tries to get around manual port forwarding.,NATパンチスルーは、手動のポート開放を回避するためにゲームが試みる方法です。
+NORTHWARD,,Northward,北向き
+Name,,Name,名前
+Name MSG,,Name MSG,名前 メッセージ
+Negative Typed Numbers,,Negative Typed Numbers,負の数字入力
+New Label,,New Label,新しいラベル
+New snap points will have these tags.,,New snap points will have these tags.,新しいスナップポイントには、これらのタグが付きます。
+Next State,,Next State,次のステート
+Nice shaking! Now let's rotate the camera.,,Nice shaking! Now let's rotate the camera.,いい振り方です！次はカメラを回転させましょう。
+Nice! Now let's shuffle the deck of cards.,,Nice! Now let's shuffle the deck of cards.,いいですね！次はデッキをシャッフルしましょう。
+"Nice! Now let's spin our view. Hold ({0}) on both controllers, then move your hands as if you were turning a wheel.",,"Nice! Now let's spin our view.
+Hold <{0}> on both controllers,
+then move your hands as if you were turning a wheel.","いいですね！次は視点を回転させましょう。
+両方のコントローラーで <{0}> を押し続け、
+ハンドルを回すように両手を動かしてください。"
+No,,No,いいえ
+No Log,,No Log,ログなし
+No special properties.,,No special properties.,特殊な性質はありません。
+Non-Cards,,Non-Cards,カード以外
+Non-Convex,,Non-Convex,非凸形状
+None,,None,なし
+Normal-Bump,,Normal/Bump,ノーマル／バンプ
+North America Proxy,,North America Proxy,北米プロキシ
+Not connected to this player.,,Not connected to this player.,このプレイヤーに接続していません。
+Notebook,,Notebook,ノート
+Notecard,,Notecard,メモカード
+Notepad,,Notepad,メモ帳
+Notes,,Notes,メモ
+Nudge,,Nudge,小突く
+Nudging,,Nudging,小突く
+Number,,Number,番号
+Number of Players,,Number of Players,プレイ人数
+Number of Players:,,Number of Players:,プレイ人数：
+Number of cards in the deck (2-69). Last card slot is used for the hidden card.,,Number of cards in the deck (2-69). Last card slot is used for the hidden card.,デッキのカード枚数（2～69）。最後のカード枠は非公開カードに使われます。
+Number of pages to compensate for pdf page numbering being offset from actual page numbering.,,Number of pages to compensate for pdf page numbering being offset from actual page numbering.,PDFのページ番号と実際のページ番号のずれを補正するためのページ数です。
+Number of people currently playing Tabletop Simulator,,Number of people currently playing Tabletop Simulator,現在Tabletop Simulatorをプレイしている人数
+Number of puzzle pieces.,,Number of puzzle pieces.,パズルのピース数。
+OC,,OC,OC
+Objects,,Objects,オブジェクト
+Objects Per Group,,Objects Per Group,グループあたりのオブジェクト数
+Objects are not hidden in hands.,,Objects are not hidden in hands.,手札内のオブジェクトは非公開になりません。
+Objects in queue.,,Objects in queue.,順番待ちのオブジェクト。
+Objects snap to both the lines and the center of the grid.,,Objects snap to both the lines and the center of the grid.,オブジェクトはグリッド線と中心の両方にスナップします。
+Objects snap to center of each grid location.,,Objects snap to center of each grid location.,オブジェクトは各グリッドマスの中心にスナップします。
+Objects snap to line intersections.,,Objects snap to line intersections.,オブジェクトは線の交点にスナップします。
+Objects will be hidden in area.,,Objects will be hidden in area.,このエリアではオブジェクトが非公開になります。
+"Objects will only be included in a drag selection if this is enabled, or if the player holds the key.",,"Objects will only be included in a drag selection if this is enabled, or if the player holds the key.",これが有効な場合、またはプレイヤーがキーを押している場合にのみ、オブジェクトはドラッグ選択の対象になります。
+Oceanic Proxy,,Oceanic Proxy,オセアニアプロキシ
+Octagon,,Octagon,八角形
+Off,,Off,オフ
+Offset,,Offset,オフセット
+Offset for the Field of View of Fog of War revealed.,,Offset for the Field of View of Fog of War revealed.,フォグ・オブ・ウォーを公開する視野のオフセットです。
+Ogre,,Ogre,オーガ
+Ok,,Ok,OK
+Old school way to connect with IP and Port.,,Old school way to connect with IP and Port.,IPとポートを指定する昔ながらの接続方法です。
+On-Screen Keyboard,,On-Screen Keyboard,スクリーンキーボード
+On-screen Keyboard Echo,,On-screen Keyboard Echo,スクリーンキーボードの入力表示
+On-screen Keyboard Scale,,On-screen Keyboard Scale,スクリーンキーボードの大きさ
+One Last Thing! Time for some mayhem! Press the 'Flip' button on the top bar!,,"One Last Thing! Time for some mayhem!
+Press the 'Flip' button on the top bar!","最後にもうひとつ！ひと暴れしましょう！
+上部バーの「裏返す」ボタンを押してください！"
+Only invited people can join.,,Only invited people can join.,招待された人だけが参加できます。
+Only the hand owner can see in their hand.,,Only the hand owner can see in their hand.,手札の持ち主だけが中身を見られます。
+Only your friends can join.,,Only your friends can join.,フレンドだけが参加できます。
+Opacity,,Opacity,不透明度
+Opacity Of Drop Indicator,,Opacity Of Drop Indicator,落下位置表示の不透明度
+Opacity Of Spawn Indicator,,Opacity Of Spawn Indicator,生成位置表示の不透明度
+Open,,Open,開く
+Open folder in OS,,Open folder in OS,OSでフォルダを開く
+Opposing players' pointers will be hidden in area.,,Opposing players' pointers will be hidden in area.,このエリアでは相手プレイヤーのポインターが非表示になります。
+Options,,Options,オプション
+Options -) Info,,Options -> Info,オプション -> 情報
+Orange,,Orange,オレンジ
+Orc,,Orc,オーク
+Order,,Order,順番
+Orient Object Delay,,Orient Object Delay,オブジェクトの向き調整の遅延
+Original Controls,,Original Controls,オリジナル操作
+Original Games,,Original Games,オリジナルゲーム
+Overwrite,,Overwrite,上書き
+Overwrite theme {0}?,,Overwrite theme {0}?,テーマ {0} を上書きしますか？
+Overwrite {0}?,,Overwrite {0}?,{0} を上書きしますか？
+PDF File,,PDF File,PDFファイル
+PDF Viewer,,PDF Viewer,PDFビューアー
+PERMISSIONS,,Permissions,権限
+PM (Global),,PM (Global),PM（グローバル）
+PM (In Game),,PM (In Game),PM（ゲーム内）
+Pachisi,,Pachisi,パチーシ
+Pad Icons Always On,,Pad Icons Always On,パッドのアイコンを常に表示
+Pad Up = Teleport,,Pad Up = Teleport,パッド上 = テレポート
+Padding,,Padding,余白
+Page,,Page,ページ
+Page Offset,,Page Offset,ページのオフセット
+Painting,,Painting,ペイント
+Pan,,Pan,パン
+Pan Camera,,Pan Camera,カメラを平行移動
+Particle Effects,,Particle Effects,パーティクルエフェクト
+Party Games,,Party Games,パーティーゲーム
+Pass Turns,,Pass Turns,手番を渡す
+Password,,Password,パスワード
+Paste,,Paste,貼り付け
+"Paste clipboard, replacing text.",,"Paste clipboard, replacing text.",クリップボードの内容を貼り付けて、テキストを置き換えます。
+Pawn,,Pawn,ポーン
+Pawn Cast Iron,,Pawn Cast Iron,ポーン（鋳鉄）
+Pawn Chrome,,Pawn Chrome,ポーン（クローム）
+Pawn Dark,,Pawn Dark,ポーン（ダーク）
+Pawn Light,,Pawn Light,ポーン（ライト）
+Pawn Supporters,,Pawn Supporters,ポーン（サポーター）
+Peek Cards & Objects,,Peek Cards & Objects,カードとオブジェクトののぞき見
+Peeking,,Peeking,のぞき見
+Pen,,Pen,ペン
+Perfect! Now let's move the entire deck of cards.,,Perfect! Now let's move the entire deck of cards.,完璧です！次はデッキ全体を移動させましょう。
+Persistent,,Persistent,永続
+Physical UI Screen,,Physical UI Screen,物理UI画面
+Physics,,Physics,物理演算
+Physics are slightly toned down. Objects that are at rest will no longer interact with other objects.,,Physics are slightly toned down. Objects that are at rest will no longer interact with other objects.,物理演算を少し抑えます。静止しているオブジェクトは、他のオブジェクトと相互作用しなくなります。
+Pick Up,,Pick Up,持ち上げる
+Picture-in-Picture,,Picture-in-Picture,ピクチャーインピクチャー
+Piecepack,,Piecepack,Piecepack
+Pieces,,Pieces,駒
+Ping to player,,Ping to player,プレイヤーへのping
+Pink,,Pink,ピンク
+Pivot,,Pivot,ピボット
+Pivot Point,,Pivot Point,ピボットポイント
+Pixel,,Pixel,ピクセル
+Pixel Paint,,Pixel Paint,ピクセルペイント
+Placeholder,,Placeholder,プレースホルダー
+Plastic,,Plastic,プラスチック
+Play Area,,Play Area,プレイエリア
+Play Scripts,,Play Scripts,スクリプトを実行
+"Play a solo game, or create your own custom games. Great for prototyping and testing.",,"Play a solo game, or create your own custom games. Great for prototyping and testing.",ソロゲームを遊んだり、独自のカスタムゲームを作成したりできます。試作やテストに最適です。
+"Play by yourself, great for creating games or playing solo games.",,"Play by yourself, great for creating games or playing solo games.",一人でプレイします。ゲーム作成やソロゲームに最適です。
+Play games with people online.,,Play games with people online.,オンラインで他の人とゲームを遊びます。
+Play on the same computer with multiple people.,,Play on the same computer with multiple people.,1台のパソコンで複数人でプレイします。
+Play with multiple people on the same computer taking turns.,,Play with multiple people on the same computer taking turns.,1台のパソコンを使い、複数人が交代でプレイします。
+Play with other people.,,Play with other people.,他の人とプレイします。
+Player 1,,Player 1,プレイヤー1
+Player 1's Turn,,Player 1's Turn,プレイヤー1の手番
+Player Name,,Player Name,プレイヤー名
+Player Names,,Player Names,プレイヤー名
+Player Pawns,,Player Pawns,プレイヤー駒
+Players,,Players,プレイヤー
+Players on the same team can see each others hidden info and communicate with team text chat and team voice chat .,,Players on the same team can see each others hidden info and communicate with team text chat and team voice chat .,同じチームのプレイヤーは、互いの非公開情報を見ることができ、チームのテキストチャットとボイスチャットで会話できます。
+Playing Time,,Playing Time,プレイ時間
+Playlist,,Playlist,プレイリスト
+Please enter password,,Please enter password,パスワードを入力してください
+Please pickup the card using ({0}) on either controller.,,Please pickup the card using <{0}> on either controller.,どちらかのコントローラーの <{0}> でカードを持ち上げてください。
+Please pickup the card using your finger.,,Please pickup the card using your finger.,指でカードを持ち上げてください。
+Please pickup the card with (Left Mouse Button).,,Please pickup the card with <Left Mouse Button>.,<マウスの左ボタン> でカードを持ち上げてください。
+Please pickup the card with (Right Bumper).,,Please pickup the card with <Right Bumper>.,<右バンパー> でカードを持ち上げてください。
+Point,,Point,ポイント
+Pointer,,Pointer,ポインター
+Pointer - Zoom (Click) - Pan Camera (Hold),,Pointer / Zoom (Click) / Pan Camera (Hold),ポインター / ズーム（クリック） / カメラ平行移動（長押し）
+Poker,,Poker,ポーカー
+Poker Chips,,Poker Chips,ポーカーチップ
+Pop-out,,Pop-out,ポップアウト
+Port (11155 is default),,Port (11155 is default),ポート（既定は11155）
+Port (Default is 11155),,Port (Default is 11155),ポート（既定は11155）
+Portraits,,Portraits,ポートレート
+Position,,Position,位置
+Position of the anchor relative to the connected Rigidbody.,,Position of the anchor relative to the connected Rigidbody.,接続先Rigidbodyに対するアンカーの位置です。
+Post AA,,Post AA,ポストAA
+Post processing sharpen effect to enhance the clarity of textures.,,Post processing sharpen effect to enhance the clarity of textures.,テクスチャの鮮明さを高める、ポストプロセスのシャープ化効果です。
+"Precise drawing, draw on locked objects, and change the color. +-- to scale the thickness.",,"Precise drawing, draw on locked objects, and change the color. +/- to scale the thickness.",精密な描画ができ、固定したオブジェクトにも描けます。色の変更も可能です。+/- で太さを調整します。
+Preset Quality,,Preset Quality,品質プリセット
+Presets,,Presets,プリセット
+Press (Space) to reset the camera.,,Press <Space> to reset the camera.,<Space> を押すとカメラをリセットします。
+Press F11 to quickly hide the UI. SHIFT + F11 for HD Screenshots,,Press F11 to quickly hide the UI. SHIFT + F11 for HD Screenshots,F11 を押すとUIを素早く非表示にします。SHIFT + F11 でHDスクリーンショット
+"Press and hold the left mouse button to pick up objects. Grab and hold to pick up stacks and decks. To grab a single item from stacks and decks, grab and move your mouse off the deck quickly.",,"Press and hold the left mouse button to pick up objects. Grab and hold to pick up stacks and decks. To grab a single item from stacks and decks, grab and move your mouse off the deck quickly.",マウスの左ボタンを押し続けるとオブジェクトを持ち上げます。長くつかむと山やデッキごと持ち上げます。山やデッキから1つだけ取るには、つかんですぐにマウスをデッキの外へ動かしてください。
+Press and hold your finder on the deck for a second then drag.,,Press and hold your finder on the deck for a second then drag.,デッキの上で指を1秒間押し続けてから、ドラッグしてください。
+Press or the middle mouse button to quickly zoom to where your mouse is pointing.,,Press or the middle mouse button to quickly zoom to where your mouse is pointing.,対応するキーまたはマウスの中ボタンを押すと、マウスが指している場所へ素早くズームします。
+Press plus a number to load up a saved camera view. You can also do this in the Global Contextual Menu.,,Press plus a number to load up a saved camera view. You can also do this in the Global Contextual Menu.,対応するキーと数字を押すと、保存したカメラ視点を読み込みます。グローバルコンテキストメニューからも実行できます。
+Press the key to bring down the curtain as your blindfold. You can also bring this up in the Global Contextual Menu.,,Press the key to bring down the curtain as your blindfold. You can also bring this up in the Global Contextual Menu.,キーを押すと目隠しの幕が下ります。グローバルコンテキストメニューからも呼び出せます。
+Press the key to magnify everything on the table. You can also zoom in & out with the scroll wheel on your mouse.,,Press the key to magnify everything on the table. You can also zoom in & out with the scroll wheel on your mouse.,キーを押すとテーブル上のすべてを拡大表示します。マウスのスクロールホイールでズームイン／アウトもできます。
+Press the key to quickly bring up the main menu.,,Press the key to quickly bring up the main menu.,キーを押すとメインメニューを素早く開きます。
+"Press to lower an object you're holding or to pick up other objects. Alternatively, you can press down with the right mouse button.",,"Press to lower an object you're holding or to pick up other objects. Alternatively, you can press down with the right mouse button.",押すと、持っているオブジェクトを下げたり、他のオブジェクトを持ち上げたりします。マウスの右ボタンでも下げられます。
+Press to talk to only those people on the same team as you.,,Press to talk to only those people on the same team as you.,押している間、同じチームの人とだけ話します。
+Preview,,Preview,プレビュー
+Previous State,,Previous State,前のステート
+Primary,,Primary,プライマリ
+Private,,Private,非公開
+Profanity Filter,,Profanity Filter,不適切語フィルター
+Progress,,Progress,進行状況
+Projection,,Projection,投影
+Promote,,Promote,昇格
+Promoted,,Promoted,昇格済み
+Props,,Props,小道具
+Proxy,,Proxy,プロキシ
+"Proxy servers will increase latency for clients, but should ensure a connection. Clients will only connect through the proxy server as a last resort.",,"Proxy servers will increase latency for clients, but should ensure a connection. Clients will only connect through the proxy server as a last resort.",プロキシサーバーを使うとクライアントの遅延は増えますが、接続しやすくなります。クライアントは最後の手段としてのみプロキシ経由で接続します。
+Public,,Public,公開
+Pure,,Pure,ピュア
+Pure Mode: Floor Mist,,Pure Mode: Floor Mist,ピュアモード：床の霧
+Pure Mode: Hide Custom Image,,Pure Mode: Hide Custom Image,ピュアモード：カスタム画像を非表示
+Purple,,Purple,紫
+Push To Talk,,Push To Talk,プッシュトゥトーク
+Puzzle Games,,Puzzle Games,パズルゲーム
+Quarter,,Quarter,クォーター
+Queen,,Queen,クイーン
+Queen Cast Iron,,Queen Cast Iron,クイーン（鋳鉄）
+Queen Chrome,,Queen Chrome,クイーン（クローム）
+Queen Dark,,Queen Dark,クイーン（ダーク）
+Queen Light,,Queen Light,クイーン（ライト）
+Queen Supporters,,Queen Supporters,クイーン（サポーター）
+Quick Zoom,,Quick Zoom,クイックズーム
+Quick tap on an object.,,Quick tap on an object.,オブジェクトを軽くタップしてください。
+Quick way to change graphical settings without having to tweak individual options. Only use low or very low if you have FPS issues.,,Quick way to change graphical settings without having to tweak individual options. Only use low or very low if you have FPS issues.,個別の項目を調整せずに、グラフィック設定をまとめて変更します。「低」や「非常に低い」は、FPSに問題がある場合にのみ使用してください。
+Quickly drag away from the deck.,,Quickly drag away from the deck.,デッキの外へ素早くドラッグしてください。
+Quit playing.,,Quit playing.,ゲームを終了します。
+REMOVE BLINDFOLD,,Remove Blindfold,目隠しを外す
+RESET_SCALE,,Reset Scale,大きさをリセット
+RIGHT_THEN_DOWN,,Right / Down,右 / 下
+RIGHT_THEN_UP,,Right / Up,右 / 上
+RIGIDBODY,,Rigidbody,Rigidbody
+ROTATIONS,,Rotations,回転
+RPG,,RPG,RPG
+RPG Attack,,RPG Attack,RPG攻撃
+RPG Die,,RPG Die,RPGダイス
+RPG Figurines - Protofactor,,RPG Figurines - Protofactor,RPGフィギュア － Protofactor
+"RPG Figurines are fully animated. Use 1, 2, 3 to activate.",,"RPG Figurines are fully animated. Use 1, 2, 3 to activate.",RPGフィギュアは完全にアニメーションします。1、2、3 で動作します。
+RPG Kit,,RPG Kit,RPGキット
+RPG Mode,,RPG Mode,RPGモード
+Raise,,Raise,持ち上げる
+Raise-Randomize,,Raise/Randomize,持ち上げる／ランダム化
+Random,,Random,ランダム
+Random Card,,Random Card,ランダムなカード
+Random Domino,,Random Domino,ランダムなドミノ
+Random Mahjong,,Random Mahjong,ランダムな麻雀牌
+Randomize,,Randomize,ランダム化
+Randomize - Raise,,Randomize / Raise,ランダム化／持ち上げる
+Randomize Zone Tags,,Randomize Zone Tags,ランダム化ゾーンのタグ
+Randomize all objects in this zone?,,Randomize all objects in this zone?,このゾーン内のすべてのオブジェクトをランダム化しますか？
+Randomizes rotation when shaken and spins when thrown.,,Randomizes rotation when shaken and spins when thrown.,振ると回転がランダムになり、投げるとスピンします。
+Randomly play an audioclip from a the playlist?,,Randomly play an audioclip from a the playlist?,プレイリストの音声クリップをランダム再生しますか？
+Range of Fog of War revealed.,,Range of Fog of War revealed.,フォグ・オブ・ウォーを公開する範囲です。
+Ranger,,Ranger,レンジャー
+ReHide Objects,,Re-Hide Objects,オブジェクトを再び非公開にする
+Read more on our Knowledge Base.,,Read more on our Knowledge Base.,詳しくはナレッジベースをご覧ください。
+Real,,Real,リアル
+Rectangle,,Rectangle,長方形
+Rectangle (Rounded),,Rectangle (Rounded),長方形（角丸）
+Red,,Red,赤
+Red 100,,Red 100,赤 100
+Red Square,,Red Square,赤い正方形
+Reflection Intensity,,Reflection Intensity,反射の強さ
+Refresh server list,,Refresh server list,サーバーリストを更新
+Regal,,Regal,王家風
+Region,,Region,地域
+Remove all {0} controls?,,Remove all {0} controls?,{0} の操作をすべて削除しますか？
+Remove block on {0}?,,Remove block on {0}?,{0} のブロックを解除しますか？
+Rename,,Rename,名前を変更
+Rename theme?,,Rename theme?,テーマ名を変更しますか？
+Render Drawing over UI,,Render Drawing Over UI,描画をUIの上に表示
+Repeat current audioclip?,,Repeat current audioclip?,現在の音声クリップをリピートしますか？
+Reset,,Reset,リセット
+Reset All,,Reset All,すべてリセット
+Reset Camera,,Reset Camera,カメラをリセット
+Reset Data,,Reset Data,データをリセット
+Reset Fog,,Reset Fog,フォグをリセット
+Reset View,,Reset View,視点をリセット
+Reset the camera!,,Reset the camera!,カメラをリセットしましょう！
+Reset to Default,,Reset to Default,既定に戻す
+Reset to default Light scheme (CTRL-F12),,Reset to default Light scheme (CTRL-F12),既定のライト配色に戻す（CTRL-F12）
+"Resets all saved data (General, Controls, UI, etc).",,"Resets all saved data (General, Controls, UI, etc).",保存されたすべてのデータ（一般、操作、UIなど）をリセットします。
+Resets the camera to its default position based on your seat position. This can be overridden by saving a camera view by pressing + .,,Resets the camera to its default position based on your seat position. This can be overridden by saving a camera view by pressing + .,席の位置に応じた既定の位置にカメラを戻します。対応するキーの組み合わせを押してカメラ視点を保存すると、この位置を上書きできます。
+Resolution,,Resolution,解像度
+Resume Game,,Resume Game,ゲームを再開
+Reveal Color,,Reveal Color,公開する色
+Reveal FoV,,Reveal FoV,視野を公開
+Reveal FoV Offset,,Reveal FoV Offset,公開する視野のオフセット
+Reveal Fog of War,,Reveal Fog of War,フォグ・オブ・ウォーを解除
+Reveal Height,,Reveal Height,公開する高さ
+Reveal Range,,Reveal Range,公開する範囲
+Reveal to all.,,Reveal to all.,全員に公開します。
+Reveal to blue.,,Reveal to blue.,青に公開します。
+Reveal to brown.,,Reveal to brown.,茶に公開します。
+Reveal to green.,,Reveal to green.,緑に公開します。
+Reveal to orange.,,Reveal to orange.,オレンジに公開します。
+Reveal to pink.,,Reveal to pink.,ピンクに公開します。
+Reveal to purple.,,Reveal to purple.,紫に公開します。
+Reveal to red.,,Reveal to red.,赤に公開します。
+Reveal to teal.,,Reveal to teal.,青緑に公開します。
+Reveal to white.,,Reveal to white.,白に公開します。
+Reveal to yellow.,,Reveal to yellow.,黄に公開します。
+Revealer,,Revealer,公開者
+Reverse,,Reverse,反転
+Reverse Hiding,,Reverse Hiding,非公開の対象を反転
+Reverse Order,,Reverse Order,逆順
+Reversed,,Reversed,逆順
+ReversedSort,,When enabled the sort order inside a group is reversed.,有効にすると、グループ内の並び順が逆になります。
+Reverses the turn order from the default.,,Reverses the turn order from the default.,手番順を既定と逆にします。
+Reversi,,Reversi,リバーシ
+Reversi Chip,,Reversi Chip,リバーシの石
+Rewind Time,,Rewind Time,時間を巻き戻す
+Right,,Right,右
+Right Pad Down,,Right Pad Down,右パッド下
+Right Tool Hotkeys,,Right Tool Hotkeys,右手ツールのホットキー
+Right click on an object for more options.,,"Right click on an object
+for more options.","オブジェクトを右クリックすると
+詳しいオプションが表示されます。"
+Right click on non-objects for global menu options.,,"Right click on non-objects for
+global menu options.","オブジェクト以外の場所を右クリックすると
+グローバルメニューが表示されます。"
+Rock,,Rock,岩
+Role-playing Games,,Role-playing Games,ロールプレイングゲーム
+Roll,,Roll,振る
+Rook,,Rook,ルーク
+Rook Cast Iron,,Rook Cast Iron,ルーク（鋳鉄）
+Rook Chrome,,Rook Chrome,ルーク（クローム）
+Rook Dark,,Rook Dark,ルーク（ダーク）
+Rook Light,,Rook Light,ルーク（ライト）
+Rook Supporters,,Rook Supporters,ルーク（サポーター）
+Rooms,,Rooms,ルーム
+Rotate,,Rotate,回転
+Rotate Camera,,Rotate Camera,カメラを回転
+Rotate Camera - Reset (Click),,Rotate Camera / Reset (Click),カメラを回転 / リセット（クリック）
+Rotate Left,,Rotate Left,左に回転
+Rotate Other Axis,,Rotate Other Axis,別の軸で回転
+Rotate Right,,Rotate Right,右に回転
+Rotate Snap,,Rotate Snap,回転スナップ
+"Rotate snap points are the same as the snap points, except you can change the rotation position. So if you turned a snap point 30 degrees to the right, when you place an object on top if it, it will snap into place and also rotate 30 degrees.",,"Rotate snap points are the same as the snap points, except you can change the rotation position. So if you turned a snap point 30 degrees to the right, when you place an object on top if it, it will snap into place and also rotate 30 degrees.",回転スナップポイントはスナップポイントと同じですが、回転の向きも指定できます。例えばスナップポイントを右に30度回すと、その上に置いたオブジェクトは位置が吸着すると同時に30度回転します。
+Rotation,,Rotation,回転
+Rotation Degrees,,Rotation Degrees,回転角度
+Rotation Value,,Rotation Value,回転値
+Round,,Round,丸
+Round Glass,,Round Glass,丸型ガラス
+Rounded,,Rounded,角丸
+Ruler mode,,Ruler mode,定規モード
+Rules,,Rules,ルール
+SAVE & EXIT,,Save & Exit,セーブして終了
+SAVE & LOAD,,Save & Load,セーブ＆ロード
+SAVE GAME,,Save Game,ゲームをセーブ
+SAVED OBJECTS,,Saved Objects,保存したオブジェクト
+SERVER,,Server,サーバー
+SORT_BY_ADDED,,Added Time,追加時刻
+SORT_BY_DESC,,Description,説明
+SORT_BY_GM,,GM Notes,GMメモ
+SORT_BY_MEMO,,Memo,メモ
+SORT_BY_NAME,,Name,名前
+SORT_BY_VALUE,,Value,値
+SORT_NONE,,None,なし
+SOUND,,Sound,サウンド
+SOUTHWARD,,Southward,南向き
+SPOTLIGHT,,Spotlight,スポットライト
+SSAO,,SSAO,SSAO
+STAR_FOLDER,,Star Folder,お気に入りフォルダ
+SUBMIT,,Submit,送信
+Sandbox,,Sandbox,サンドボックス
+Saturation,,Saturation,彩度
+Save,,Save,保存
+Save & Play,,Save & Play,保存してプレイ
+Save Camera,,Save Camera,カメラを保存
+Save Camera View,,Save Camera View,カメラ視点を保存
+Save Object,,Save Object,オブジェクトを保存
+Save Object(s),,Save Object(s),オブジェクトを保存
+Save a game you have playing for a long time and load it up again when you're ready to play it again.,,Save a game you have playing for a long time and load it up again when you're ready to play it again.,長時間プレイしているゲームをセーブし、再開したいときに読み込めます。
+Save current theme as...,,Save current theme as...,現在のテーマに名前を付けて保存...
+Save to Chest,,Save to Chest,チェストに保存
+Saves scripting changes to the last open save and reloads the game with any script changes. Any changes that were not script related will be lost.,,Saves scripting changes to the last open save and reloads the game with any script changes. Any changes that were not script related will be lost.,スクリプトの変更を最後に開いたセーブに保存し、その変更を反映してゲームを再読み込みします。スクリプト以外の変更は失われます。
+Saving,,Saving,保存中
+Scale,,Scale,大きさ
+Scale Down,,Scale Down,縮小
+Scale Up,,Scale Up,拡大
+Scaling,,Scaling,拡大縮小
+"Scaling applied to card only, not to base.",,"Scaling applied to card only, not to base.",拡大縮小はカードにのみ適用され、ベースには適用されません。
+Scripting,,Scripting,スクリプティング
+Scripting 1,,Scripting 1,スクリプト 1
+Scripting 10,,Scripting 10,スクリプト 10
+Scripting 2,,Scripting 2,スクリプト 2
+Scripting 3,,Scripting 3,スクリプト 3
+Scripting 4,,Scripting 4,スクリプト 4
+Scripting 5,,Scripting 5,スクリプト 5
+Scripting 6,,Scripting 6,スクリプト 6
+Scripting 7,,Scripting 7,スクリプト 7
+Scripting 8,,Scripting 8,スクリプト 8
+Scripting 9,,Scripting 9,スクリプト 9
+Scripting Editor,,Scripting Editor,スクリプトエディター
+Scripting Zone Tags,,Scripting Zone Tags,スクリプトゾーンのタグ
+Scripting: Automated,,Scripting: Automated,スクリプティング：自動化
+Search,,Search,検索
+Search privately without others being able to see what's inside.,,Search privately without others being able to see what's inside.,他の人に中身を見られないように、非公開で検索します。
+Search publicly with others being able to see what's inside.,,Search publicly with others being able to see what's inside.,他の人にも中身が見える状態で、公開で検索します。
+Secondary,,Secondary,セカンダリ
+Seconds,,Seconds,秒
+See everyone who has contributed to Tabletop Simulator's development.,,See everyone who has contributed to Tabletop Simulator's development.,Tabletop Simulatorの開発に貢献した皆さんを表示します。
+See-through,,See-through,半透明
+Select,,Select,選択
+Selection Height,,Selection Height,選択の高さ
+Selection Style,,Selection Style,選択スタイル
+Selects the microphone to use for Voice Chat.,,Selects the microphone to use for Voice Chat.,ボイスチャットに使用するマイクを選択します。
+Semi-Lock,,Semi-Lock,半固定
+Server Browser,,Server Browser,サーバーブラウザー
+Server IP,,Server IP,サーバーIP
+Server Name,,Server Name,サーバー名
+Server Password,,Server Password,サーバーパスワード
+Server Type,,Server Type,サーバーの種類
+Set Camera 0,,Set Camera 0,カメラ0を設定
+Set UI Visibility,,Set UI Visibility,UIの表示を設定
+Sets the Radius,,Sets the Radius,半径を設定します
+Shadow Quality,,Shadow Quality,影の品質
+Shadow Technique,,Shadow Technique,影の描画方式
+Shadow rendering technique. PCF is the Unity default. PCSS is a more computationally expensive technique that produces more realistic shadows.,,Shadow rendering technique. PCF is the Unity default. PCSS is a more computationally expensive technique that produces more realistic shadows.,影のレンダリング方式です。PCFはUnityの標準方式です。PCSSは処理負荷が高くなりますが、よりリアルな影になります。
+Shadows,,Shadows,影
+Sharpen,,Sharpen,シャープ化
+Shift,,Shift,Shift
+Should player hands hold objects?,,Should player hands hold objects?,手札エリアがオブジェクトを保持するようにしますか？
+Should the hidden area be semi-transparent when hiding?,,Should the hidden area be semi-transparent when hiding?,非公開にする際、非公開エリアを半透明にしますか？
+Should the object cast shadows? It's a good idea to disable this for ceiling objects.,,Should the object cast shadows? It's a good idea to disable this for ceiling objects.,オブジェクトが影を落とすようにしますか？天井のオブジェクトは無効にするのがおすすめです。
+Should the object snap to any grid points?,,Should the object snap to any grid points?,オブジェクトをグリッドの点にスナップさせますか？
+Should the object snap to any snap points?,,Should the object snap to any snap points?,オブジェクトをスナップポイントにスナップさせますか？
+Should the object survive loading between saves and mods?,,Should the object survive loading between saves and mods?,セーブやMODを読み込み直しても、オブジェクトを残しますか？
+Should this object go into player hands?,,Should this object go into player hands?,このオブジェクトを手札に入れられるようにしますか？
+Should this object receive grid lines projected onto it?,,Should this object receive grid lines projected onto it?,このオブジェクトにグリッド線を投影しますか？
+Show For Grid,,Show For Grid,グリッド用に表示
+Show For Snap Points,,Show For Snap Points,スナップポイント用に表示
+Show Hand,,Show Hand,手札を見せる
+Show Lines,,Show Lines,線を表示
+Show When Not Snapping,,Show When Not Snapping,スナップしていないときに表示
+Show floating Steam Avatars where the player is seated.,,Show floating Steam Avatars where the player is seated.,プレイヤーが着席している場所に、浮かぶSteamアバターを表示します。
+Show hand to all players.,,Show hand to all players.,手札を全員に見せます。
+Show hand to blue.,,Show hand to blue.,手札を青に見せます。
+Show hand to brown.,,Show hand to brown.,手札を茶に見せます。
+Show hand to chosen player.,,Show hand to chosen player.,手札を選択したプレイヤーに見せます。
+Show hand to green.,,Show hand to green.,手札を緑に見せます。
+Show hand to orange.,,Show hand to orange.,手札をオレンジに見せます。
+Show hand to pink.,,Show hand to pink.,手札をピンクに見せます。
+Show hand to purple.,,Show hand to purple.,手札を紫に見せます。
+Show hand to red.,,Show hand to red.,手札を赤に見せます。
+Show hand to teal.,,Show hand to teal.,手札を青緑に見せます。
+Show hand to white.,,Show hand to white.,手札を白に見せます。
+Show hand to yellow.,,Show hand to yellow.,手札を黄に見せます。
+Show only servers that your friends are in.,,Show only servers that your friends are in.,フレンドがいるサーバーのみを表示します。
+Show-Hide Note,,Show/Hide Note,メモを表示／非表示
+Showing Hand,,Showing Hand,手札を公開中
+Shuffle,,Shuffle,シャッフル
+Sideways,,Sideways,横向き
+Silver 500,,Silver 500,銀 500
+Singleplayer,,Singleplayer,シングルプレイ
+Size,,Size,大きさ
+Size Of Collapsed Section,,Size Of Collapsed Section,折りたたんだセクションの大きさ
+Size of the UI.,,Size of the UI.,UIの大きさです。
+"Size of the play area, includes the size of the invisible walls and camera zoom (Default = 0.5).",,"Size of the play area, includes the size of the invisible walls and camera zoom (Default = 0.5).",プレイエリアの大きさです。見えない壁の大きさやカメラのズーム範囲も含みます（既定値 = 0.5）。
+Skeleton Knight,,Skeleton Knight,スケルトンナイト
+Skip Empty Hands,,Skip Empty Hands,手札が空のプレイヤーを飛ばす
+Skip to the next audioclip?,,Skip to the next audioclip?,次の音声クリップへスキップしますか？
+Skip to the start or previous audioclip?,,Skip to the start or previous audioclip?,先頭または前の音声クリップへ移動しますか？
+Skips players who have nothing in their hands.,,Skips players who have nothing in their hands.,手札に何もないプレイヤーを飛ばします。
+Sky,,Sky,空
+Smooths the edges of objects to reduce jaggies. Costly performance.,,Smooths the edges of objects to reduce jaggies. Costly performance.,オブジェクトの輪郭を滑らかにしてジャギーを軽減します。処理負荷は高めです。
+"Smooths the edges of objects to reduce jaggies. Less costly than MSAA, but will slightly blur textures. (Post Processing SMAA)",,"Smooths the edges of objects to reduce jaggies. Less costly than MSAA, but will slightly blur textures. (Post Processing SMAA)",オブジェクトの輪郭を滑らかにしてジャギーを軽減します。MSAAより負荷は低いものの、テクスチャが少しぼやけます。（ポストプロセスSMAA）
+Snap,,Snap,スナップ
+Snap Point Creation Tags,,Snap Point Creation Tags,スナップポイント作成時のタグ
+Snap Point Tags,,Snap Point Tags,スナップポイントのタグ
+Snap points are just basic snap points so the object snaps into place like a magnet. Delete a snap point by clicking on it.,,Snap points are just basic snap points so the object snaps into place like a magnet. Delete a snap point by clicking on it.,スナップポイントは、オブジェクトが磁石のように吸着する基本的な点です。クリックすると削除できます。
+Snapping,,Snapping,スナップ
+Solitaire,,Solitaire,ソリティア
+Solve,,Solve,解く
+Sort,,Sort,並べ替え
+Sort Existing,,Sort Existing,既存のものを並べ替え
+Sort Games:,,Sort Games:,ゲームの並べ替え：
+Sounds,,Sounds,サウンド
+Space,,Space,スペース
+Spades,,Spades,スペード
+Spawn,,Spawn,生成
+Spawn In Air,,Spawn In Air,空中に生成
+Spawn Snap-To-Object,,Spawn Snap-To-Object,生成時にオブジェクトへスナップ
+Spawning Hides Components,,Spawning Hides Components,生成時にコンポーネントを隠す
+Special Thanks,,Special Thanks,スペシャルサンクス
+Specular Color,,Specular Color,鏡面反射の色
+Specular Intensity,,Specular Intensity,鏡面反射の強さ
+Specular Sharpness,,Specular Sharpness,鏡面反射の鋭さ
+Split,,Split,分割
+Split the deck into multiple stacks.,,Split the deck into multiple stacks.,デッキを複数の山に分割します。
+Spread,,Spread,広げる
+Spread cards out on table.,,Spread cards out on table.,テーブルにカードを広げます。
+Spring,,Spring,バネ
+Spring Joint,,Spring Joint,バネジョイント
+Square,,Square,正方形
+Stackable,,Stackable,重ねられる
+Stacks like poker chips.,,Stacks like poker chips.,ポーカーチップのように重なります。
+Stacks like poker chips. (Note: custom collider will only determine the thickness of the stack),,Stacks like poker chips. (Note: custom collider will only determine the thickness of the stack),ポーカーチップのように重なります。（注意：カスタムコライダーは山の厚みの決定にのみ使われます）
+Stand Up,,Stand Up,立てる
+Standard Deck,,Standard Deck,標準デッキ
+Start,,Start,開始
+State,,State,ステート
+Static,,Static,固定
+Static Friction,,Static Friction,静止摩擦
+Stationary grid drawn in world space.,,Stationary grid drawn in world space.,ワールド空間に描画される固定グリッドです。
+Stats Monitor,,Stats Monitor,統計モニター
+Steam ID,,Steam ID,Steam ID
+Sticky,,Sticky,吸着
+Sticky Cards,,Sticky Cards,くっつくカード
+Sticky Grab,,Sticky Grab,まとめてつかむ
+StickyCardsTooltip,,"When picked up, cards above the grabbed card will also be lifted.",カードを持ち上げると、つかんだカードより上のカードも一緒に持ち上がります。
+Stop Looking For Players,,Stop Looking For Players,プレイヤー募集を停止
+Stop Search,,Stop Search,検索を停止
+Stop showing hand.,,Stop showing hand.,手札を見せるのをやめます。
+Stopwatch,,Stopwatch,ストップウォッチ
+Store,,Store,ストア
+Store mod data on disk to speed up mod loading.,,Store mod data on disk to speed up mod loading.,MODデータをディスクに保存して、MODの読み込みを高速化します。
+Straighten self upright when picked up.,,Straighten self upright when picked up.,持ち上げると自動的に起き上がります。
+Strategy Games,,Strategy Games,ストラテジーゲーム
+"Strength of the reflectiveness of the object. Higher = Shiny, Lower = Matte.",,"Strength of the reflectiveness of the object. Higher = Shiny, Lower = Matte.",オブジェクトの反射の強さです。高いほど光沢が出て、低いほどマットになります。
+Stretch to Aspect Ratio,,Stretch to Aspect Ratio,縦横比に合わせて引き伸ばす
+Style,,Style,スタイル
+Suns,,Suns,太陽
+Suns Coin 2,,Suns Coin 2,太陽コイン 2
+Suns Coin 3,,Suns Coin 3,太陽コイン 3
+Suns Coin 4,,Suns Coin 4,太陽コイン 4
+Suns Coin 5,,Suns Coin 5,太陽コイン 5
+Suns Coin Ace,,Suns Coin Ace,太陽コイン エース
+Suns Coin Blank,,Suns Coin Blank,太陽コイン 無地
+Suns Dice,,Suns Dice,太陽ダイス
+Suns Square 2,,Suns Square 2,太陽タイル 2
+Suns Square 3,,Suns Square 3,太陽タイル 3
+Suns Square 4,,Suns Square 4,太陽タイル 4
+Suns Square 5,,Suns Square 5,太陽タイル 5
+Suns Square Ace,,Suns Square Ace,太陽タイル エース
+Suns Square Blank,,Suns Square Blank,太陽タイル 無地
+Sunset,,Sunset,夕焼け
+Sync Axis,,Sync Axis,軸を同期
+System,,System,システム
+System Console,,System Console,システムコンソール
+TABLES,,Tables,テーブル
+TEAMS,,Teams,チーム
+TEXT_ALIGNMENT,,Text Alignment,文字の配置
+TIPS & HINTS,,Tips & Hints,ヒントとコツ
+TRANSFORM,,Transform,変形
+TTS-PaperUI-Atlas,,TTS-PaperUI-Atlas,TTS-PaperUI-Atlas
+Tab,,Tab,Tab
+Tab1,,Tab1,Tab1
+Table,,Table,テーブル
+Table Flip,,Table Flip,テーブル返し
+"Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players. Seats can be customized using the ""Hands Zone Tool"".",,"Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players. Seats can be customized using the ""Hands Zone Tool"".",テーブルは、現実と同じようにゲームをする場所です。最も小さいのは正方形テーブルで最大4人です。六角形テーブルは最大6人、カスタム長方形テーブルは10人、その他のテーブルは最大8人が座れます。席は「手札ゾーンツール」でカスタマイズできます。
+"Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players. Seats can be customized using the Hands Zone Tool .",,"Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players.
+ Seats can be customized using the ""Hands Zone Tool"". 
+  <Click to open page to knowledge base.>","テーブルは、現実と同じようにゲームをする場所です。最も小さいのは正方形テーブルで最大4人です。六角形テーブルは最大6人、カスタム長方形テーブルは10人、その他のテーブルは最大8人が座れます。
+ 席は「手札ゾーンツール」でカスタマイズできます。
+  <クリックするとナレッジベースのページを開きます。>"
+Tablet,,Tablet,タブレット
+Tabletop Simulator VR Beta,,Tabletop Simulator VR Beta,Tabletop Simulator VR ベータ版
+Tags,,Tags,タグ
+"Tags can be used to refine whether components interact with certain game systems (for example, Snap Points). Once you have defined a tag here it becomes available to use in those areas.",,"Tags can be used to refine whether components interact with certain game systems (for example, Snap Points). Once you have defined a tag here it becomes available to use in those areas.",タグを使うと、コンポーネントが特定のゲームシステム（例：スナップポイント）と連動するかどうかを細かく指定できます。ここで定義したタグは、それらの場所で使えるようになります。
+Tags change how components interact with game systems. If a system has any tags set then only components which have a matching tag will interact with it.,,Tags change how components interact with game systems. If a system has any tags set then only components which have a matching tag will interact with it.,タグは、コンポーネントとゲームシステムの連動方法を変えます。システムにタグが設定されている場合、一致するタグを持つコンポーネントだけが連動します。
+Takes effect when playing,,Takes effect when playing,プレイ時に反映されます
+Taking Item Closes Search,,Taking Item Closes Search,アイテムを取り出すと検索を閉じる
+Talk to other people via voice.,,Talk to other people via voice.,他の人と音声で会話します。
+Tap,,Tap,タップ
+Tap to bring out the Ping Arrow to point where something should go. Hold and drag your mouse to use the Line Tool.,,Tap to bring out the Ping Arrow to point where something should go. Hold and drag your mouse to use the Line Tool.,タップすると、置き場所などを指し示すピン矢印が表示されます。長押ししてマウスをドラッグすると、ラインツールを使えます。
+Teal,,Teal,青緑
+Team,,Team,チーム
+Team Voice Chat,,Team Voice Chat,チームボイスチャット
+Templates,,Templates,テンプレート
+Text,,Text,テキスト
+Text Chat,,Text Chat,テキストチャット
+The Cloud Manager is the location of files you have uploaded to the Cloud. Click on a file to copy the link URL. Click the triple dot icon for more options. You can also import files into the cloud by clicking the file icon on the top left.,,The Cloud Manager is the location of files you have uploaded to the Cloud. Click on a file to copy the link URL. Click the triple dot icon for more options. You can also import files into the cloud by clicking the file icon on the top left.,クラウドマネージャーには、クラウドにアップロードしたファイルが保管されています。ファイルをクリックするとリンクURLをコピーします。三点アイコンをクリックすると詳細オプションが表示されます。左上のファイルアイコンをクリックすると、クラウドにファイルをインポートできます。
+The Complexity of the game you are playing (Used to search for games).,,The Complexity of the game you are playing (Used to search for games).,プレイ中のゲームの複雑さです（ゲームの検索に使われます）。
+The Contextual Menu brings up a menu with many different and varying options depending on the object you clicked on.,,The Contextual Menu brings up a menu with many different and varying options depending on the object you clicked on.,コンテキストメニューは、クリックしたオブジェクトに応じたさまざまなオプションを表示します。
+The Direction of the axis around which the body is constrained.,,The Direction of the axis around which the body is constrained.,物体の動きが拘束される軸の方向です。
+The Global Contextual Menu is where you can use the Camera Saves & Blindfold.,,The Global Contextual Menu is where you can use the Camera Saves & Blindfold.,グローバルコンテキストメニューでは、カメラの保存と目隠しを使用できます。
+"The Objects menu is where you can spawn all the different kinds of Objects in the games like Components, Tables, Backgrounds, and Saved Objects.",,"The Objects menu is where you can spawn all the different kinds of Objects in the games like Components, Tables, Backgrounds, and Saved Objects.",オブジェクトメニューでは、コンポーネント、テーブル、背景、保存したオブジェクトなど、ゲーム内のあらゆるオブジェクトを生成できます。
+The Position of the anchor around which the joints motion is constrained.,,The Position of the anchor around which the joints motion is constrained.,ジョイントの動きが拘束される中心となる、アンカーの位置です。
+"The back deck image. Upload your image to a web host, then copy paste the direct link here.",,"The back deck image. Upload your image to a web host, then copy paste the direct link here.",デッキの裏面画像です。画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+"The backgrounds not only provide the backdrop while you re playing, but are the main light sources. Custom backgrounds will give you different scenes, but you can only choose one of the included light effects.",,"The backgrounds not only provide the backdrop while you re playing, but are the main light sources. Custom backgrounds will give you different scenes, but you can only choose one of the included light effects.",背景はプレイ中の景色になるだけでなく、主な光源にもなります。カスタム背景では別の景色を使えますが、照明効果は収録されているものから1つを選ぶ必要があります。
+"The combine tool is a tool where you can link objects together. To unlink objects, click on the original combined object and link to nothing. The combine tool is great for making dials, wheels, roulette tables and even just sticking objects together.",,"The combine tool is a tool where you can link objects together. To unlink objects, click on the original combined object and link to nothing. The combine tool is great for making dials, wheels, roulette tables and even just sticking objects together.",結合ツールは、オブジェクト同士をつなぐツールです。解除するには、結合元のオブジェクトをクリックして、何もない場所につないでください。ダイヤル、車輪、ルーレット台を作るほか、単にオブジェクトをくっつけるのにも便利です。
+The components menu is where you can spawn basic objects. You can click to spawn or drag and drop.,,The components menu is where you can spawn basic objects. You can click to spawn or drag and drop.,コンポーネントメニューでは、基本的なオブジェクトを生成できます。クリック、またはドラッグ＆ドロップで生成します。
+The damper force used to dampen the spring force.,,The damper force used to dampen the spring force.,バネの力を減衰させるためのダンパーの力です。
+The force that needs to be applied for this joint to break.,,The force that needs to be applied for this joint to break.,このジョイントを破壊するために必要な力です。
+"The friction used when already moving. Usually a value from 0 to 1. A value of zero feels like ice, a value of 1 will make it come to rest very quickly unless a lot of force or gravity pushes the object.",,"The friction used when already moving. Usually a value from 0 to 1. A value of zero feels like ice, a value of 1 will make it come to rest very quickly unless a lot of force or gravity pushes the object.",動いているときに働く摩擦です。通常は0～1の値です。0では氷の上のように滑り、1では強い力や重力で押さない限り、すぐに止まります。
+"The friction used when an object is laying still on a surface. Usually a value from 0 to 1. A value of zero feels like ice, a value of 1 will make it very hard to get the object moving.",,"The friction used when an object is laying still on a surface. Usually a value from 0 to 1. A value of zero feels like ice, a value of 1 will make it very hard to get the object moving.",オブジェクトが表面で静止しているときに働く摩擦です。通常は0～1の値です。0では氷の上のように滑り、1では非常に動かしにくくなります。
+The global chat is moderated to keep it family friendly. You can read the full list of rules on our website.,,The global chat is moderated to keep it family friendly. You can read the full list of rules on our website.,グローバルチャットは、誰もが安心して使えるように管理されています。ルールの全文は公式サイトをご覧ください。
+"The grid can be used when you need to have proper placement in your games. You can choose from either a box or hex grid, enable object snapping, change the size and shape of the grid, and also change the position of the grid.",,"The grid can be used when you need to have proper placement in your games. You can choose from either a box or hex grid, enable object snapping, change the size and shape of the grid, and also change the position of the grid.",グリッドは、ゲームで正確な配置が必要な場合に使います。ボックスか六角形のグリッドを選び、オブジェクトのスナップを有効にしたり、大きさ、形、位置を変更したりできます。
+The grid will be projected onto the surface of the table or any object that has grid projection turned on in it's toggle menu.,,The grid will be projected onto the surface of the table or any object that has grid projection turned on in it's toggle menu.,グリッドは、テーブルの表面や、切り替えメニューでグリッド投影を有効にしたオブジェクトに投影されます。
+"The line tool can be used for basic measuring, or click it to ping the area. You may hold the line tool key (default: TAB) to activate this while in other modes. Doing so while holding an object will measure from the pickup point (Auto mode only).",,"The line tool can be used for basic measuring, or click it to ping the area. You may hold the line tool key (default: TAB) to activate this while in other modes. Doing so while holding an object will measure from the pickup point (Auto mode only).",ラインツールは簡単な計測に使えるほか、クリックするとその場所に位置ピンを表示します。ラインツールキー（既定：TAB）を押し続けると、他のモード中でも使用できます。オブジェクトを持ったまま使うと、持ち上げた地点から計測します（自動モードのみ）。
+The mass of the object (arbitrary units). You should not make masses more or less than 100 times that of other Rigidbodies.,,The mass of the object (arbitrary units). You should not make masses more or less than 100 times that of other Rigidbodies.,オブジェクトの質量です（任意の単位）。他のRigidbodyの100倍を超える、または100分の1未満の質量にはしないでください。
+The material the object is made out of. Affects the sounds and shader of the object. You can control the shader below.,,The material the object is made out of. Affects the sounds and shader of the object. You can control the shader below.,オブジェクトの材質です。サウンドとシェーダーに影響します。シェーダーは下で調整できます。
+The material the object is made out of. Affects the sounds that object makes. These sounds can be overriden using the TTSAssetBundleSound script.,,The material the object is made out of. Affects the sounds that object makes. These sounds can be overriden using the TTSAssetBundleSound script.,オブジェクトの材質です。オブジェクトが出す音に影響します。これらの音は TTSAssetBundleSound スクリプトで上書きできます。
+The max number of players in the server.,,The max number of players in the server.,サーバーの最大プレイヤー数です。
+The maximum distance between the bodies relative to their initial distance.,,The maximum distance between the bodies relative to their initial distance.,初期距離を基準とした、物体間の最大距離です。
+The minimum distance between the bodies relative to their initial distance.,,The minimum distance between the bodies relative to their initial distance.,初期距離を基準とした、物体間の最小距離です。
+"The most reduced physics mode. Objects that are at rest will no longer interact with other objects. No throwing, clumping, lowering, or pushing.",,"The most reduced physics mode. Objects that are at rest will no longer interact with other objects. No throwing, clumping, lowering, or pushing.",物理演算を最も抑えたモードです。静止しているオブジェクトは他のオブジェクトと相互作用しなくなります。投げる、固まる、下げる、押すといった動作はできません。
+The motor will apply a force up to a maximum force to achieve the velocity in degrees per second.,,The motor will apply a force up to a maximum force to achieve the velocity in degrees per second.,モーターは、指定した速度（度／秒）に達するまで、最大の力を上限として力を加えます。
+The name for the server.,,The name for the server.,サーバーの名前です。
+The name of the asset.,,The name of the asset.,アセットの名前です。
+The name of the audio asset.,,The name of the audio asset.,音声アセットの名前です。
+The name of the decal.,,The name of the decal.,デカールの名前です。
+The number of pixels the game uses to render. Recommended to be the same as your monitor.,,The number of pixels the game uses to render. Recommended to be the same as your monitor.,ゲームの描画に使うピクセル数です。モニターと同じ解像度を推奨します。
+The object will stretch to match the aspect ratio of the supplied image.,,The object will stretch to match the aspect ratio of the supplied image.,指定した画像の縦横比に合わせて、オブジェクトが引き伸ばされます。
+The password for the server. Only usable for public servers.,,The password for the server. Only usable for public servers.,サーバーのパスワードです。公開サーバーでのみ使用できます。
+The points tool can be used to create snap points and rotate snap points to make placing objects down much easier and smoother. Clicking on an unlocked object will place the snap point right where it's place. Clicking on a locked object will attache the snap point to that object.,,The points tool can be used to create snap points and rotate snap points to make placing objects down much easier and smoother. Clicking on an unlocked object will place the snap point right where it's place. Clicking on a locked object will attache the snap point to that object.,ポイントツールでスナップポイントや回転スナップポイントを作成すると、オブジェクトをずっと簡単かつ滑らかに配置できます。固定していないオブジェクトをクリックすると、その場所にスナップポイントを置きます。固定したオブジェクトをクリックすると、スナップポイントはそのオブジェクトに取り付けられます。
+"The quality, filtering, and distance of shadows. Also affects the lighting quality.",,"The quality, filtering, and distance of shadows. Also affects the lighting quality.",影の品質、フィルタリング、表示距離です。照明の品質にも影響します。
+"The reflective color of the object. RGB 255, 255, 255.",,"The reflective color of the object. RGB 255, 255, 255.","オブジェクトの反射色です。RGB 255, 255, 255。"
+The saved objects menu is where you can saved and spawn any of your custom objects. You can click to spawn or drag and drop.,,The saved objects menu is where you can saved and spawn any of your custom objects. You can click to spawn or drag and drop.,保存したオブジェクトメニューでは、カスタムオブジェクトを保存・生成できます。クリック、またはドラッグ＆ドロップで生成します。
+The size of the decal in inches.,,The size of the decal in inches.,デカールの大きさ（インチ）です。
+The spring force used to keep the two objects together.,,The spring force used to keep the two objects together.,2つのオブジェクトをつなぎとめるバネの力です。
+The text tool can be used to write text on any locked object. You can change the size of the font and the color.,,The text tool can be used to write text on any locked object. You can change the size of the font and the color.,テキストツールでは、固定したオブジェクトに文字を書けます。文字の大きさと色も変更できます。
+The thickness or depth of the mesh.,,The thickness or depth of the mesh.,メッシュの厚み（奥行き）です。
+The torque that needs to be applied for this joint to break.,,The torque that needs to be applied for this joint to break.,このジョイントを破壊するために必要なトルクです。
+The type of the game you are playing (Used to search for games).,,The type of the game you are playing (Used to search for games).,プレイ中のゲームの種類です（ゲームの検索に使われます）。
+The zone tool is a collection of tools that deal with rectangle areas.,,The zone tool is a collection of tools that deal with rectangle areas.,ゾーンツールは、長方形の領域を扱うツール群です。
+Thematic Games,,Thematic Games,テーマ重視ゲーム
+Theme,,Theme,テーマ
+Theme Editor,,Theme Editor,テーマエディター
+Theme:,,Theme:,テーマ：
+Theme: {0},,Theme: {0},テーマ：{0}
+"There are a lot of tips, tricks and tutorials that can really enchance your gameplay and prototyping in our Knowledge Base.",,"There are a lot of tips, tricks and tutorials that can really enchance your gameplay and prototyping in our Knowledge Base.",ナレッジベースには、ゲームプレイや試作がもっと充実するヒント、コツ、チュートリアルがたくさんあります。
+There tags are used to filter your games.,,There tags are used to filter your games.,これらのタグは、ゲームの絞り込みに使われます。
+Theses backgrounds provide the different lighting effects on the objects.,,Theses backgrounds provide the different lighting effects on the objects.,これらの背景は、オブジェクトにそれぞれ異なる照明効果を与えます。
+Thick,,Thick,太い
+Thickness,,Thickness,厚み
+Thief,,Thief,盗賊
+Thin,,Thin,細い
+This Menu,,This Menu,このメニュー
+This determines how objects are hidden in hands.,,This determines how objects are hidden in hands.,手札内のオブジェクトを非公開にする方法を指定します。
+"This is an advanced feature that gives you more control on how multiple objects work together. You can create moving wheels, spinners, and much more.",,"This is an advanced feature that gives you more control on how multiple objects work together. You can create moving wheels, spinners, and much more.",複数のオブジェクトの連動を細かく制御できる上級機能です。動く車輪やスピナーなど、さまざまなものを作れます。
+This is an advanced feature which gives you control on the physics and materials of objects.,,This is an advanced feature which gives you control on the physics and materials of objects.,オブジェクトの物理特性とマテリアルを制御できる上級機能です。
+This is tags used to search in the Steam Workshop.,,This is tags used to search in the Steam Workshop.,Steamワークショップでの検索に使われるタグです。
+This is the amount of time the current game takes (Used to search for games).,,This is the amount of time the current game takes (Used to search for games).,現在のゲームにかかる時間です（ゲームの検索に使われます）。
+This is the number of players the current game allows (different from the max number of players allowed on the server).,,This is the number of players the current game allows (different from the max number of players allowed on the server).,現在のゲームに対応するプレイ人数です（サーバーの最大プレイヤー数とは異なります）。
+This menu is used to update an existing mod on the Workshop.,,This menu is used to update an existing mod on the Workshop.,このメニューは、ワークショップにある既存のMODを更新するためのものです。
+"This menu is used to upload the current state of the table to Steam Workshop as a game. If you wish to update an existing mod you have already uploaded, make sure to choose the ""Update Workshop"" tab. If not, you will generate multiple versions of your mod.",,"This menu is used to upload the current state of the table to Steam Workshop as a game. If you wish to update an existing mod you have already uploaded, make sure to choose the ""Update Workshop"" tab. If not, you will generate multiple versions of your mod.",このメニューは、テーブルの現在の状態をゲームとしてSteamワークショップにアップロードするためのものです。アップロード済みのMODを更新する場合は、必ず「ワークショップを更新」タブを選んでください。そうしないと、MODが重複して作成されます。
+"This menu is used to upload the current state of the table to Steam Workshop as a game. If you wish to update an existing mod you have already uploaded, make sure to choose the Update Workshop tab. If not, you will generate multiple versions of your mod.",,"This menu is used to upload the current state of the table to Steam Workshop as a game. If you wish to update an existing mod you have already uploaded, make sure to choose the ""Update Workshop"" tab. If not, you will generate multiple versions of your mod.  <Click to open page to knowledge base.>",このメニューは、テーブルの現在の状態をゲームとしてSteamワークショップにアップロードするためのものです。アップロード済みのMODを更新する場合は、必ず「ワークショップを更新」タブを選んでください。そうしないと、MODが重複して作成されます。  <クリックするとナレッジベースのページを開きます。>
+This object will hold one object inside with an infinite number of them.,,This object will hold one object inside with an infinite number of them.,このオブジェクトは、中に入れた1つのオブジェクトを無限に取り出せます。
+This object will hold others inside.,,This object will hold others inside.,このオブジェクトは、他のオブジェクトを中に入れられます。
+This only takes effect if you are using the gradient mode above.,,This only takes effect if you are using the gradient mode above.,上のグラデーションモードを使用している場合にのみ反映されます。
+"This switches you between 3 different camera modes: 3rd Person (Default), 1st Person & Topdown.",,"This switches you between 3 different camera modes: 3rd Person (Default), 1st Person & Topdown.",3つのカメラモードを切り替えます：三人称視点（既定）、一人称視点、見下ろし視点。
+Tile,,Tile,タイル
+Tileset,,Tileset,タイルセット
+Tilt Angle,,Tilt Angle,傾き角度
+Tilt Mode,,Tilt Mode,傾きモード
+Time to move those feet!,,Time to move those feet!,足を動かす時間です！
+Timer,,Timer,タイマー
+Timer Seconds,,Timer Seconds,タイマー（秒）
+Timestamp Game,,Timestamp Game,タイムスタンプ：ゲーム
+Timestamp Global,,Timestamp Global,タイムスタンプ：グローバル
+Timestamp System,,Timestamp System,タイムスタンプ：システム
+Timestamp Team,,Timestamp Team,タイムスタンプ：チーム
+Timestamps,,Timestamps,タイムスタンプ
+Title,,Title,タイトル
+"To select more than one object, hold and press the left mouse button over each object you want to select. Alternatively, you can drag a box around multiple objects to select them.",,"To select more than one object, hold and press the left mouse button over each object you want to select. Alternatively, you can drag a box around multiple objects to select them.",複数のオブジェクトを選択するには、対応するキーを押しながら、選びたい各オブジェクトの上でマウスの左ボタンを押します。複数のオブジェクトを囲むようにドラッグして選択することもできます。
+"To use double digits, just type them quickly. There is a slight delay before the dice changes.",,"To use double digits, just type them quickly. There is a slight delay before the dice changes.",2桁の数字は、続けて素早く入力してください。ダイスが切り替わるまで少し間があります。
+Toggle,,Toggle,トグル
+Toggle Lua scripting on or off.,,Toggle Lua scripting on or off.,Luaスクリプトのオン／オフを切り替えます。
+Toggle between a thin or thick line.,,Toggle between a thin or thick line.,線の太さ（細／太）を切り替えます。
+Toggle between using the ambient light of the selected background or the gradient colors below.,,Toggle between using the ambient light of the selected background or the gradient colors below.,選択した背景の環境光と、下のグラデーションの色のどちらを使うかを切り替えます。
+Toggle between window or fullscreen.,,Toggle between window or fullscreen.,ウィンドウ表示と全画面を切り替えます。
+Toggle revealing of Fog of War by this piece.,,Toggle revealing of Fog of War by this piece.,この駒によるフォグ・オブ・ウォーの解除を切り替えます。
+Toggles,,Toggles,切り替え
+Token,,Token,トークン
+Tool,,Tool,ツール
+Tool Icon Colored,,Tool Icon Colored,ツールアイコンをカラー表示
+Tools,,Tools,ツール
+Tooltip,,Tooltip,ツールチップ
+Tooltips Action Enabled,,Tooltips Action Enabled,ツールチップの操作を有効化
+Tooltips Always On,,Tooltips Always On,ツールチップを常に表示
+Tooltips Initial Duration,,Tooltips Initial Duration,ツールチップの初回表示時間
+Top Down,,Top Down,見下ろし
+Top Image,,Top Image,上の画像
+Top Menu,,Top Menu,トップメニュー
+Touch,,Touch,タッチ
+Touch (Pad Down) on a controller while hovering over an object (with either controller).,,Touch <Pad Down> on a controller while hovering over an object (with either controller).,オブジェクトにカーソルを重ねながら、コントローラーの <パッド下> をタッチしてください（どちらのコントローラーでも可）。
+Trading Card Games,,Trading Card Games,トレーディングカードゲーム
+Transform Space,,Transform Space,変形の座標空間
+Tree,,Tree,木
+Tree Ent,,Tree Ent,樹人（エント）
+Trigger Effect,,Trigger Effect,トリガーエフェクト
+Troll,,Troll,トロール
+Tunnel,,Tunnel,トンネル
+Turn (Click to skip),,Turn (Click to skip),手番（クリックでスキップ）
+Turns,,Turns,手番
+Turns allow an easy way to keep track of who should be playing.,,Turns allow an easy way to keep track of who should be playing.,手番を使うと、誰がプレイする番かを簡単に把握できます。
+Tutorial,,Tutorial,チュートリアル
+Tutorial Test Font,,Tutorial Test Font,チュートリアル テストフォント
+Type,,Type,種類
+Type determines the shape of the cards.,,Type determines the shape of the cards.,種類によってカードの形が決まります。
+Type help in both the GLOBAL and GAME tabs to bring up all the chat commands for each tab.,,Type /help in both the GLOBAL and GAME tabs to bring up all the chat commands for each tab.,GLOBALタブとGAMEタブの両方で /help と入力すると、それぞれのタブのチャットコマンド一覧が表示されます。
+Type of server you want to have. This limits who can join.,,Type of server you want to have. This limits who can join.,立てるサーバーの種類です。参加できる人が制限されます。
+UI Mode,,UI Mode,UIモード
+UI Scale,,UI Scale,UIスケール
+UI Tooltip Delay,,UI Tooltip Delay,UIツールチップの表示遅延
+UPDATE,,Update,更新
+UPLOAD_MUSIC,,Upload Music,音楽をアップロード
+UPLOAD_MUSIC_FOLDER,,Upload Music Folder,音楽フォルダをアップロード
+UP_THEN_LEFT,,Up / Left,上 / 左
+UP_THEN_RIGHT,,Up / Right,上 / 右
+URL,,URL,URL
+USE_GIZMO_FOR_GRID,,Use Gizmo Tool to align grid: select a component to center grid on it.  ctrl-click a second component to align grid size.,ギズモツールでグリッドを合わせます：コンポーネントを選択すると、グリッドの中心をそこに合わせます。2つ目のコンポーネントを ctrl+クリックすると、グリッドの大きさを合わせます。
+Ultra,,Ultra,最高
+Under,,Under,下
+Unique Backs,,Unique Backs,固有の裏面
+Units,,Units,単位
+Unknown Title,,Unknown Title,不明なタイトル
+Up,,Up,上
+Update Existing Mod,,Update Existing Mod,既存のMODを更新
+Update Workshop,,Update Workshop,ワークショップを更新
+Updated,,Updated,更新日
+Upload,,Upload,アップロード
+Upload All Loaded Files,,Upload All Loaded Files,読み込み中のファイルをすべてアップロード
+Upload File,,Upload File,ファイルをアップロード
+Upload Local File,,Upload Local File,ローカルファイルをアップロード
+Upload Workshop,,Upload Workshop,ワークショップにアップロード
+"Upload all currently loaded custom files to the Steam Cloud. Great for converting your local content to work in multiplayer or backing up mods with dead links to the Steam Cloud. Custom files must be cached to disk to work, so search any bags first to force a cache.",,"Upload all currently loaded custom files to the Steam Cloud. Great for converting your local content to work in multiplayer or backing up mods with dead links to the Steam Cloud. Custom files must be cached to disk to work, so search any bags first to force a cache.",現在読み込まれているすべてのカスタムファイルをSteamクラウドにアップロードします。ローカルのコンテンツをマルチプレイで使えるようにしたり、リンク切れのあるMODをSteamクラウドにバックアップしたりするのに便利です。カスタムファイルはディスクにキャッシュされている必要があるため、先に袋の中を検索してキャッシュさせてください。
+Upload all loaded custom files to the Steam Cloud?,,Upload all loaded custom files to the Steam Cloud?,読み込み中のすべてのカスタムファイルをSteamクラウドにアップロードしますか？
+Upload file to the Steam Cloud or load from your local disk. (Note: Local files will not work in multiplayer),,Upload file to the Steam Cloud or load from your local disk. (Note: Local files will not work in multiplayer),ファイルをSteamクラウドにアップロードするか、ローカルディスクから読み込みます。（注意：ローカルファイルはマルチプレイでは使えません）
+"Upload your AssetBundle to a web host, then copy paste the direct link here. This is an advanced feature for people that know how to use the Unity engine. You can find a link to the project on our Knowledge base. AssetBundles give full shader material support, animations, sounds, lights, particles, and much more.",,"Upload your AssetBundle to a web host, then copy paste the direct link here. This is an advanced feature for people that know how to use the Unity engine. You can find a link to the project on our Knowledge base. AssetBundles give full shader / material support, animations, sounds, lights, particles, and much more.",AssetBundleをWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。これはUnityエンジンの扱いを知っている人向けの上級機能です。プロジェクトへのリンクはナレッジベースにあります。AssetBundleは、シェーダー／マテリアル、アニメーション、サウンド、ライト、パーティクルなどに完全対応しています。
+"Upload your PDF File to a web host, then copy paste the direct link here.",,"Upload your PDF File to a web host, then copy paste the direct link here.",PDFファイルをWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+"Upload your audio to a web host, then copy paste the direct link here.",,"Upload your audio to a web host, then copy paste the direct link here.",音声をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+"Upload your image to a web host, then copy paste the direct link here.",,"Upload your image to a web host, then copy paste the direct link here.",画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。
+"Upload your image to a web host, then copy paste the direct link here. JPG or PNG.",,"Upload your image to a web host, then copy paste the direct link here. JPG or PNG.",画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。JPGまたはPNG。
+"Upload your image to a web host, then copy paste the direct link here. JPG or PNG. (256x16)",,"Upload your image to a web host, then copy paste the direct link here. JPG or PNG. (256x16)",画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。JPGまたはPNG。（256x16）
+"Upload your image to a web host, then copy paste the direct link here. PNG with transparency recommended.",,"Upload your image to a web host, then copy paste the direct link here. PNG with transparency recommended.",画像をWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。透明部分のあるPNGを推奨します。
+"Upload your model to a web host, then copy paste the direct link here. Make sure it's triangulated.",,"Upload your model to a web host, then copy paste the direct link here. Make sure it's triangulated.",モデルをWebホスティングサービスにアップロードし、直接リンクをここに貼り付けてください。必ず三角形分割してください。
+Use (Dpad) to pan the camera around.,,Use <Dpad> to pan the camera around.,<方向パッド> でカメラを平行移動します。
+Use (Right Trigger) or (Left Trigger) while holding an object.,,Use <Right Trigger> or <Left Trigger> while holding an object.,オブジェクトを持った状態で <右トリガー> または <左トリガー> を使います。
+Use (WASD) to pan the camera around.,,Use <WASD> to pan the camera around.,<WASD> でカメラを平行移動します。
+Use ({0}) on an object to bring it up.,,Use <{0}> on an object to bring it up.,オブジェクトの上で <{0}> を使うと表示されます。
+Use Gravity,,Use Gravity,重力を使用
+Use a two finger rotate gesture on an object.,,Use a two finger rotate gesture on an object.,オブジェクトの上で2本指の回転ジェスチャーを行います。
+Use for main object movement like grabbing and flipping when playing a game.,,Use for main object movement like grabbing and flipping when playing a game.,ゲーム中につかむ、裏返すなど、オブジェクトの主な操作に使います。
+Use high resolution HDRI Panorama. ((4000x2000),,Use high resolution HDRI Panorama. (<4000x2000),高解像度のHDRIパノラマを使用してください。（<4000x2000）
+Use multiple cores of your CPU to load mods faster. If you are unable to load any mods try turning this off.,,Use multiple cores of your CPU to load mods faster. If you are unable to load any mods try turning this off.,CPUの複数コアを使ってMODをより速く読み込みます。MODが読み込めない場合は、オフにしてみてください。
+Use pinch to zoom in and out.,,Use pinch to zoom in and out.,ピンチ操作でズームイン／アウトします。
+"Use the Gizmo to manipulate an object's position, rotation, and scale.",,"Use the Gizmo to manipulate an object's position, rotation, and scale.",ギズモを使って、オブジェクトの位置、回転、大きさを操作します。
+Use the pixel paint tool for a more cartoony and pixelated look. Hold shift to draw straight lines.,,Use the pixel paint tool for a more cartoony and pixelated look. Hold shift to draw straight lines.,ピクセルペイントツールを使うと、よりカートゥーン風のドット絵のような見た目になります。Shift を押しながらだと直線を描けます。
+Use the scroll wheel to zoom in and out.,,Use the scroll wheel to zoom in and out.,スクロールホイールでズームイン／アウトします。
+Use this to supply custom value to dice or tile sides.,,Use this to supply custom value to dice or tile sides.,ダイスやタイルの面にカスタム値を設定するために使います。
+Use to move an object in space. Snap move. Screen space translation.,,Use to move an object in space. Snap move. Screen space translation.,空間内でオブジェクトを移動します。スナップ移動。スクリーン空間での平行移動。
+Use to rotate an object. Snap rotate.,,Use to rotate an object. Snap rotate.,オブジェクトを回転させます。回転スナップ。
+Use to scale an object by stretching its sides. Snap scaling. Scale from center.,,Use to scale an object by stretching its sides. Snap scaling. Scale from center.,辺を引き伸ばしてオブジェクトの大きさを変えます。拡大縮小スナップ。中心を基準に拡大縮小。
+Use to scale an object. Snap scaling. Uniform scale.,,Use to scale an object. Snap scaling. Uniform scale.,オブジェクトの大きさを変えます。拡大縮小スナップ。均等拡大縮小。
+Use two fingers in a dragging motion.,,Use two fingers in a dragging motion.,2本指でドラッグします。
+Use your (Right Stick).,,Use your <Right Stick>.,<右スティック> を使ってください。
+User Interfaces,,User Interfaces,ユーザーインターフェース
+Utility,,Utility,ユーティリティ
+VR Settings,,VR Settings,VR設定
+VR Settings...,,VR Settings...,VR設定...
+VSync,,VSync,垂直同期
+Value,,Value,値
+Vampire,,Vampire,ヴァンパイア
+Velocity,,Velocity,速度
+Vertical,,Vertical,垂直
+Very High,,Very High,非常に高い
+Very Low,,Very Low,非常に低い
+Villains,,Villains,悪役
+Virtual Hand View,,Virtual Hand View,仮想手札ビュー
+Visibility,,Visibility,表示範囲
+Visible,,Visible,表示
+Visual Mode,,Visual Mode,表示モード
+Visualize Field of View.,,Visualize Field of View.,視野を可視化します。
+Visualize FoV,,Visualize FoV,視野を可視化
+Voice Chat,,Voice Chat,ボイスチャット
+Voice Chat Toggle,,Voice Chat Toggle,ボイスチャット切り替え
+Voice From Player Position,,Voice From Player Position,プレイヤーの位置から音声を再生
+Voice Input,,Voice Input,音声入力
+Voice Output,,Voice Output,音声出力
+Voice Team Chat,,Voice Team Chat,チームボイスチャット
+Volume Scale,,Volume Scale,音量スケール
+WESTWARD,,Westward,西向き
+WORKSHOP,,Workshop,ワークショップ
+Waiting for players,,Waiting for players,プレイヤーを待っています
+Wall,,Wall,壁
+"Want more actions? The contextual menu has all sorts of options. You can deal cards, name objects, color tint, and much more!",,"Want more actions? The contextual menu has all sorts of options.
+You can deal cards, name objects, color tint, and much more!","もっと操作したいですか？コンテキストメニューにはさまざまなオプションがあります。
+カードを配る、オブジェクトに名前を付ける、色合いを変えるなど、いろいろできます！"
+Wargames,,Wargames,ウォーゲーム
+Warrior,,Warrior,戦士
+We could not find this Workshop item. It was likely deleted. Do you want to unsubscribe from the following Workshop item?,,We could not find this Workshop item. It was likely deleted. Do you want to unsubscribe from the following Workshop item?,このワークショップアイテムが見つかりません。削除された可能性があります。次のワークショップアイテムのサブスクライブを解除しますか？
+Website URL,,Website URL,WebサイトURL
+Welcome to the tutorial!,,Welcome to the tutorial!,チュートリアルへようこそ！
+Werewolf,,Werewolf,ウェアウルフ
+When Unrestricted will show the view you see. When Restricted will show the view a Grey spectator would see.,,When Unrestricted will show the view you see. When Restricted will show the view a Grey spectator would see.,「制限なし」では自分に見えている視点を表示します。「制限あり」では灰の観戦者に見える視点を表示します。
+When held object will automatically raise above other potential collisions and ignore collisions when held.,,When held object will automatically raise above other potential collisions and ignore collisions when held.,持ち上げたオブジェクトは、他と衝突しそうな場合は自動的に高く上がり、持っている間は衝突を無視します。
+When holding an object press plus & to rotate along the other axis. You can also use + your mouse scroll wheel.,,When holding an object press plus & to rotate along the other axis. You can also use + your mouse scroll wheel.,オブジェクトを持った状態で 対応するキーを組み合わせて押すと、別の軸で回転します。マウスのスクロールホイールを併用することもできます。
+When hovering over an object do you want to hightlight it?,,When hovering over an object do you want to hightlight it?,オブジェクトにカーソルを重ねたときに強調表示しますか？
+"When hovering over tooltips will appear for this object (Name, Description, Icon).",,"When hovering over tooltips will appear for this object (Name, Description, Icon).",カーソルを重ねると、このオブジェクトのツールチップ（名前、説明、アイコン）が表示されます。
+When in 2D measurements will be flattened onto the horizontal plane. When in 3D height will be incorporated into the measurement.,,When in 2D measurements will be flattened onto the horizontal plane. When in 3D height will be incorporated into the measurement.,2Dでは、計測は水平面に投影されます。3Dでは、高さも計測に含まれます。
+When measuring from an object: Edge: Measure from its nearest edge Center: Measure from its center,,When measuring from an object: Edge: Measure from its nearest edge Center: Measure from its center,オブジェクトから計測する場合：端：最も近い端から計測します　中心：中心から計測します
+When object is face down it will be hidden as a question mark.,,When object is face down it will be hidden as a question mark.,裏向きのとき、オブジェクトは「？」マークとして隠されます。
+When object is inside fog of war it will remain visible.,,When object is inside fog of war it will remain visible.,フォグ・オブ・ウォー内でもオブジェクトは見えたままになります。
+"When objects are dropped, they snap to the closest position on the grid. Objects must have grid enabled on their toggle menu to snap.",,"When objects are dropped, they snap to the closest position on the grid. Objects must have grid enabled on their toggle menu to snap.",オブジェクトを置くと、グリッド上の最も近い位置にスナップします。スナップするには、オブジェクトの切り替えメニューでグリッドを有効にする必要があります。
+When picked up objects above this one will be attached to it.,,When picked up objects above this one will be attached to it.,持ち上げると、このオブジェクトの上にあるオブジェクトがくっついてきます。
+When rotating objects this is the degrees by which they will spin.,,When rotating objects this is the degrees by which they will spin.,オブジェクトを回転させるとき、1回に回る角度です。
+Whether to log all players' measurements to the chat window.,,Whether to log all players' measurements to the chat window.,全プレイヤーの計測結果をチャットウィンドウに記録するかどうかを指定します。
+Whether to measure in Imperial (inches) or Metric (cm),,Whether to measure in Imperial (inches) or Metric (cm),ヤード・ポンド法（インチ）とメートル法（cm）のどちらで計測するかを指定します
+"While holding a group of objects, hold and press the right mouse button to drop the last item grabbed. This will also drop the bottom card of a deck or an item from a stack.",,"While holding a group of objects, hold and press the right mouse button to drop the last item grabbed. This will also drop the bottom card of a deck or an item from a stack.",複数のオブジェクトを持った状態でマウスの右ボタンを押し続けると、最後につかんだものを置きます。デッキの一番下のカードや、山のアイテムを置くこともできます。
+"While holding an object, press plus to flip on the other axis. You can also use + the middle mouse button.",,"While holding an object, press plus to flip on the other axis. You can also use + the middle mouse button.",オブジェクトを持った状態で 対応するキーを組み合わせて押すと、別の軸で裏返します。マウスの中ボタンを併用することもできます。
+"While holding over a card or object, press to see the backside. Players will be notified when someone is peeking with an eye icon over the object.",,"While holding over a card or object, press to see the backside. Players will be notified when someone is peeking with an eye icon over the object.",カードやオブジェクトにカーソルを重ねながら対応するキーを押すと、裏側を見られます。のぞき見中は、オブジェクトの上に目のアイコンが表示され、他のプレイヤーに通知されます。
+While holding the deck shake it with your finger.,,While holding the deck shake it with your finger.,デッキを持ったまま、指で振ってください。
+While holding the deck shake your hand.,,While holding the deck shake your hand.,デッキを持ったまま、手を振ってください。
+While holding the deck shake your mouse.,,While holding the deck shake your mouse.,デッキを持ったまま、マウスを振ってください。
+While holding the deck shake your pointer.,,While holding the deck shake your pointer.,デッキを持ったまま、ポインターを振ってください。
+While holding the die shake it with your finger.,,While holding the die shake it with your finger.,ダイスを持ったまま、指で振ってください。
+While holding the die shake your mouse.,,While holding the die shake your mouse.,ダイスを持ったまま、マウスを振ってください。
+While holding the die shake your pointer.,,While holding the die shake your pointer.,ダイスを持ったまま、ポインターを振ってください。
+While in VR,,While in VR,VR使用時
+White,,White,白
+White Backgammon,,White Backgammon,白のバックギャモン
+White Bowl,,White Bowl,白いボウル
+White Piece,,White Piece,白の駒
+Width,,Width,幅
+"With the flick tool selected, grab and object and pull. Your pointer will change to the flick pointer. Let go to flick the object. This is useful for games like pool, golf, shuffle board and many others.",,"With the flick tool selected, grab and object and pull. Your pointer will change to the flick pointer. Let go to flick the object. This is useful for games like pool, golf, shuffle board and many others.",弾くツールを選択した状態で、オブジェクトをつかんで引っ張ります。ポインターが弾くポインターに変わります。離すとオブジェクトが弾かれます。ビリヤード、ゴルフ、シャッフルボードなど、多くのゲームで便利です。
+Wolf,,Wolf,オオカミ
+Wonderful spinning! Let's pick up more than one object.,,Wonderful spinning! Let's pick up more than one object.,見事な回転です！次は複数のオブジェクトを持ち上げてみましょう。
+Wood,,Wood,木材
+Workshop Description:,,Workshop Description:,ワークショップの説明：
+Workshop ID:,,Workshop ID:,ワークショップID：
+Workshop Tags,,Workshop Tags,ワークショップタグ
+Workshop Tags:,,Workshop Tags:,ワークショップタグ：
+Workshop Thumbnail URL:,,Workshop Thumbnail URL:,ワークショップのサムネイルURL：
+Workshop Title:,,Workshop Title:,ワークショップのタイトル：
+Workshop Upload,,Workshop Upload,ワークショップへのアップロード
+Workshop is where all the mods you subscribed to from the Steam Workshop is located.,,Workshop is where all the mods you subscribed to from the Steam Workshop is located.,ワークショップには、SteamワークショップでサブスクライブしたすべてのMODがあります。
+WorkshopTitle,,Workshop Title,ワークショップのタイトル
+Would you like to play the quick Tutorial?,,Would you like to play the quick Tutorial?,簡単なチュートリアルをプレイしますか？
+Wyvern,,Wyvern,ワイバーン
+Yellow,,Yellow,黄
+Yes,,Yes,はい
+You are a natural! Now let's roll some dice.,,You are a natural! Now let's roll some dice.,筋がいいですね！次はダイスを振りましょう。
+You can adjust the lighting to give directional sun light and ambient light.,,You can adjust the lighting to give directional sun light and ambient light.,照明を調整して、太陽の平行光と環境光を設定できます。
+You can also grab more than one object by (Left Click) dragging a box selection.,,"You can also grab more than one object by
+<Left Click> dragging a box selection.","<左クリック> でドラッグして範囲選択すると、
+複数のオブジェクトをつかむこともできます。"
+You can also grab more than one object by (Right Bumper) dragging a box selection.,,"You can also grab more than one object by
+<Right Bumper> dragging a box selection.","<右バンパー> でドラッグして範囲選択すると、
+複数のオブジェクトをつかむこともできます。"
+You can also hide individual parts of the UI in the Configuration UI menu.,,You can also hide individual parts of the UI in the Configuration/UI menu.,UIの各部分は、環境設定のUIメニューで個別に非表示にできます。
+You can change the permissions for other players. These are global settings that persist between saves.,,You can change the permissions for other players. These are global settings that persist between saves.,他のプレイヤーの権限を変更できます。これは全体設定で、セーブをまたいで保持されます。
+You can change the physic mode of the game and update the gravity and room size per game.,,You can change the physic mode of the game and update the gravity and room size per game.,ゲームの物理演算モードを変更したり、重力やルームの大きさをゲームごとに調整したりできます。
+You can change the tags of the game used to search in-game and in the Steam Workshop.,,You can change the tags of the game used to search in-game and in the Steam Workshop.,ゲーム内やSteamワークショップでの検索に使うゲームタグを変更できます。
+You can grab more than one object by ({0}) dragging a box selection.,,"You can grab more than one object by
+<{0}> dragging a box selection.","<{0}> でドラッグして範囲選択すると、
+複数のオブジェクトをつかめます。"
+You can grab more than one object by Long pressing on multiple objects in a row.,,"You can grab more than one object by
+Long pressing on multiple objects in a row.","複数のオブジェクトを続けて長押しすると、
+まとめてつかめます。"
+"You can update the server name, password and max players in real time.",,"You can update the server name, password and max players in real time.",サーバー名、パスワード、最大プレイヤー数はリアルタイムで更新できます。
+You can use the (Right Trigger) and (Left Trigger) to zoom in and out.,,You can use the <Right Trigger> and <Left Trigger> to zoom in and out.,<右トリガー> と <左トリガー> でズームイン／アウトできます。
+You can use the (Scroll Wheel) or (Z) to toggle zoom.,,You can use the <Scroll Wheel> or <Z> to toggle zoom.,<スクロールホイール> または <Z> でズームを切り替えられます。
+"You can use the scroll wheel to zoom in and out and and to rotate the zoomed object. This only works on objects. To view boards, tables, etc, use the Magnify control under the Advanced section. To view the other side of an object, hold + .",,"You can use the scroll wheel to zoom in and out and and to rotate the zoomed object. This only works on objects. To view boards, tables, etc, use the Magnify control under the Advanced section. To view the other side of an object, hold + .",スクロールホイールでズームイン／アウトしたり、ズーム中のオブジェクトを回転させたりできます。これはオブジェクトのみ対象です。ボードやテーブルなどを見るには、「詳細」にある拡大機能を使ってください。オブジェクトの反対側を見るには、対応するキーの組み合わせを押し続けてください。
+"You must be in a game to use this. In the GAME tab, type color message to talk to someone privately. For example: blue What should I do?",,"You must be in a game to use this. In the GAME tab, type /color message to talk to someone privately. For example: /blue What should I do?",この機能はゲーム中にのみ使えます。GAMEタブで /色 メッセージ と入力すると、特定の相手にこっそり話しかけられます。例：/blue どうすればいい？
+"You must have IRC enabled in your chat settings. In the GLOBAL tab, you can private message anyone who is connected to global chat. Type msg name message. For example: msg Kimikat Hello!",,"You must have IRC enabled in your chat settings. In the GLOBAL tab, you can private message anyone who is connected to global chat. Type /msg name message. For example: /msg Kimikat Hello!",チャット設定でIRCを有効にする必要があります。GLOBALタブでは、グローバルチャットに接続している誰にでもプライベートメッセージを送れます。/msg 名前 メッセージ と入力してください。例：/msg Kimikat こんにちは！
+"You still need to go to your workshop page, upload some screenshots, and make the mod public.",,"You still need to go to your workshop page, upload some screenshots, and make the mod public.",この後、ワークショップページでスクリーンショットをアップロードし、MODを公開設定にする必要があります。
+You will need to flip it with (F) so it stacks. Then drop the card on the deck.,,"You will need to flip it with <F> so it stacks.
+Then drop the card on the deck.","重ねるには <F> で裏返す必要があります。
+それからデッキの上にカードを置いてください。"
+You will need to flip it with (Pad Up) so it stacks. Then drop the card on top of the deck.,,"You will need to flip it with <Pad Up> so it stacks.
+Then drop the card on top of the deck.","重ねるには <パッド上> で裏返す必要があります。
+それからデッキの上にカードを置いてください。"
+You will need to flip it with (X) so it stacks. Then drop the card on top of the deck.,,"You will need to flip it with <X> so it stacks.
+Then drop the card on top of the deck.","重ねるには <X> で裏返す必要があります。
+それからデッキの上にカードを置いてください。"
+You will need to flip it with double tap so it stacks. Then drop the card on top of the deck.,,"You will need to flip it with double tap so it stacks.
+Then drop the card on top of the deck.","重ねるにはダブルタップで裏返す必要があります。
+それからデッキの上にカードを置いてください。"
+Your upload to Workshop was successful! Save this number to update the mod in the future. (Can also be found in the URL for your mod),,Your upload to Workshop was successful! Save this number to update the mod in the future. (Can also be found in the URL for your mod),ワークショップへのアップロードに成功しました！今後MODを更新するために、この番号を控えてください。（MODのURLでも確認できます）
+Zone,,Zone,ゾーン
+Zones,,Zones,ゾーン
+Zoom,,Zoom,ズーム
+Zoom In,,Zoom In,ズームイン
+Zoom In - Rotate Right,,Zoom In / Rotate Right,ズームイン / 右に回転
+Zoom Object,,Zoom Object,オブジェクトをズーム
+Zoom Object (Hold) - Contextual (Click),,Zoom Object (Hold) / Contextual (Click),オブジェクトをズーム（長押し） / コンテキスト（クリック）
+Zoom Out,,Zoom Out,ズームアウト
+Zoom Out - Rotate Left,,Zoom Out / Rotate Left,ズームアウト / 左に回転
+Zoom Toggle,,Zoom Toggle,ズーム切り替え
+Zoom in-out,,Zoom in/out,ズームイン／アウト
+Zoom time!,,Zoom time!,ズームの時間です！
+combinelong,,"The combine tool is a tool where you can link objects together. To unlink objects, click on the original combined object and link to nothing.  The combine tool is great for making dials, wheels, roulette tables and even just sticking objects together.",結合ツールは、オブジェクト同士をつなぐツールです。解除するには、結合元のオブジェクトをクリックして、何もない場所につないでください。  ダイヤル、車輪、ルーレット台を作るほか、単にオブジェクトをくっつけるのにも便利です。
+decallong,,"The decal tool can be used to make card stickers, bullet holes, or other effects that need transparency. +/- to scale size. Q/E to rotate.",デカールツールでは、カード用ステッカー、弾痕など、透明部分が必要な効果を作れます。+/- で大きさを調整し、Q/E で回転します。
+edgecenterlong,,"When measuring from an object:
+
+Edge: Measure from its nearest edge
+
+Center: Measure from its center","オブジェクトから計測する場合：
+
+端：最も近い端から計測します
+
+中心：中心から計測します"
+fixedjointlong,,"Joint that locks two objects in place without creating a parent child relationship like the Attach tool.
+Right click the jointed object and click Joint to bring up the new menu. ","アタッチツールのような親子関係を作らずに、2つのオブジェクトを固定するジョイントです。
+ジョイントしたオブジェクトを右クリックし、「ジョイント」をクリックすると新しいメニューが表示されます。"
+gizmoslong,,"Local: Gizmos are in selected object's rotation.
+Global: Gizmos are in global rotation.","ローカル：ギズモは選択オブジェクトの回転に合わせます。
+グローバル：ギズモはグローバル座標の回転に合わせます。"
+hingejointlong,,"Joint with door hinge like connection. Can even have motors.
+Right click the jointed object and click Joint to bring up the new menu. ","ドアの蝶番のように接続するジョイントです。モーターも設定できます。
+ジョイントしたオブジェクトを右クリックし、「ジョイント」をクリックすると新しいメニューが表示されます。"
+linelong,,"The line tool can be used for basic measuring, or click it to ping the area.  
+
+You may hold the line tool key (default: TAB)  to activate this while in other modes.  Doing so while holding an object will measure from the pickup point (Auto mode only).  ","ラインツールは簡単な計測に使えるほか、クリックするとその場所に位置ピンを表示します。
+
+ラインツールキー（既定：TAB）を押し続けると、他のモード中でも使用できます。オブジェクトを持ったまま使うと、持ち上げた地点から計測します（自動モードのみ）。"
+localized_language,Name of current language in that language,English,日本語
+movelong,,"Use to move an object in space.
+<Ctrl> Snap move.
+<Shift> Screen space translation.","空間内でオブジェクトを移動します。
+<Ctrl> スナップ移動。
+<Shift> スクリーン空間での平行移動。"
+or,,or,または
+restrictunrestrictlong,,"When Unrestricted will show the view you see. 
+
+When Restricted will show the view a Grey spectator would see.","「制限なし」では自分に見えている視点を表示します。
+
+「制限あり」では灰の観戦者に見える視点を表示します。"
+rotatelong,,"Use to rotate an object.
+<Ctrl> Snap rotate.","オブジェクトを回転させます。
+<Ctrl> 回転スナップ。"
+rulerautofree,,"Auto: Measure from objects where appropriate.  When hovering, hold CTRL to use the pointer position instead.
+
+Free: Measure using only your pointer position.","自動：可能な場合はオブジェクトを基準に計測します。カーソルを重ねているときに CTRL を押し続けると、ポインター位置を使います。
+
+フリー：ポインター位置のみで計測します。"
+scalelong,,"Use to scale an object.
+<Ctrl> Snap scaling.
+<Shift> Scale from center.","オブジェクトの大きさを変えます。
+<Ctrl> 拡大縮小スナップ。
+<Shift> 中心を基準に拡大縮小。"
+springjointlong,,"Joint that works just like it sounds a spring.
+Right click the jointed object and click Joint to bring up the new menu. ","その名のとおりバネのように働くジョイントです。
+ジョイントしたオブジェクトを右クリックし、「ジョイント」をクリックすると新しいメニューが表示されます。"
+tagslong,,Tags change how components interact with game systems.  If a system has any tags set then only components which have a matching tag will interact with it.,タグは、コンポーネントとゲームシステムの連動方法を変えます。システムにタグが設定されている場合、一致するタグを持つコンポーネントだけが連動します。
+typing,,typing,入力中
+volumescalelong,,"Use to scale an object by stretching its sides.
+<Ctrl> Snap scaling.
+<Shift> Scale from center.","辺を引き伸ばしてオブジェクトの大きさを変えます。
+<Ctrl> 拡大縮小スナップ。
+<Shift> 中心を基準に拡大縮小。"
+will move your camera up and will move your camera down.,,<Space> will move your camera up and <Ctrl> will move your camera down.,<Space> でカメラが上に、<Ctrl> でカメラが下に移動します。
+{0} already exists at this location. Move and overwrite?,,{0} already exists at this location. Move and overwrite?,{0} はこの場所にすでに存在します。移動して上書きしますか？
+{0} already exists. Do you want to overwrite this file?,,{0} already exists. Do you want to overwrite this file?,{0} はすでに存在します。このファイルを上書きしますか？
+{0} copied to clipboard,,{0} copied to clipboard,{0} をクリップボードにコピーしました
+{0} free,"For example, ""93GB free""",{0} free,空き {0}
