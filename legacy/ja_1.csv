@@ -2025,3 +2025,5 @@ will move your camera up and will move your camera down.,,<Space> will move your
 {0} already exists. Do you want to overwrite this file?,,{0} already exists. Do you want to overwrite this file?,{0} はすでに存在します。このファイルを上書きしますか？
 {0} copied to clipboard,,{0} copied to clipboard,{0} をクリップボードにコピーしました
 {0} free,"For example, ""93GB free""",{0} free,空き {0}
+Are you sure you want to Quit Tabletop Simulator?,,Are you sure you want to Quit Tabletop Simulator?,"Tabletop Simulatorを
+終了してもよろしいですか？"
