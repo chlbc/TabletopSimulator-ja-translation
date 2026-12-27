@@ -1,0 +1,18 @@
+﻿類型,保留內容,處理方式
+佔位符,{0} {1} {2} …,原樣保留，可依日文語序移動
+按鍵標記,<…>（含 <System Modifier>）,控制項代號保留英文不翻；<Root Folder> 等畫面上可見的文字可翻譯
+指令,/help、/color、/blue,不翻譯
+程式識別字,"Lua、GUID、onUIInput、onTriggerEnter、onTriggerExit、(player, event)、EXT_mesh_gpu_instancing、TTSAssetBundleSound、TTS-PaperUI-Atlas、KHR",不翻譯
+字型名稱,Amaranth、DynamicAmaranth、DynamicAmaranthFixedNumerals、DynamicInconsolata,不翻譯
+產品與品牌,Tabletop Simulator、Steam、CardBots、遊戲與 DLC 標題,不翻譯
+技術縮寫,PDF、IRC、GPU、NAT、JSON、BBCode、PNG、JPG、GTAO、PCF、PCSS、PiP、ID、URL,不翻譯
+名稱,AssetBundle、Workshop（說明要求保留）,保留英文
+CSV 識別字,Key、Desc、Default、_Title、_Author,不翻譯
+音樂,歌曲名稱與播放識別字,不翻譯
+玩家資料,玩家名稱、路徑、檔名、副檔名、例外訊息、自訂欄位名稱、物件標籤,原樣帶入
+骰子記法,1d20 與數值 20,保留
+座位顏色,Navy、Pine、Mint、Tan、Sky、Plum 的 Lua／存檔識別字,顯示名稱要翻譯，程式識別字不變
+範例顏色,UI Builder 的 visibility 說明中的顏色名稱,保留英文
+數值限制,"8,192 像素、512 個檔案、256 MB 等",數字照原文
+字數限制,佈景主題預設說明,最多 200 字元
+語言欄位,EN / English,填該語言代碼 JA 與自稱「日本語」
