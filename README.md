@@ -2,7 +2,7 @@
 
 ## 概要
 
-[Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/) の日本語化MODです。
+[Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/)の日本語化MODです。
 
 旧版（legacy）向けはこちら：[legacy](./legacy/)
 
@@ -12,8 +12,8 @@
 
 ## ダウンロード
 
-- [Steamワークショップ－日本語化／Japanese Translation／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3859536280)
-- [Steamワークショップ－日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113)
+- [Steamワークショップ－日本語化／Japanese Translation／ja]()
+- [Steamワークショップ－日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864196627)
 
 ---
 
@@ -31,8 +31,8 @@ feel free to open an issue, start a discussion, or submit a PR.
 
 ## Download
 
-- [Steam Workshop - 日本語化／Japanese Translation／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3859536280)
-- [Steam Workshop - 日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113)
+- [Steam Workshop - 日本語化／Japanese Translation／ja]()
+- [Steam Workshop - 日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864196627)
 
 ---
 
@@ -50,5 +50,5 @@ feel free to open an issue, start a discussion, or submit a PR.
 
 ## 下載
 
-- [Steamワークショップ－日本語化／Japanese Translation／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3859536280)
-- [Steamワークショップ－日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113)
+- [Steamワークショップ－日本語化／Japanese Translation／ja]()
+- [Steamワークショップ－日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864196627)
