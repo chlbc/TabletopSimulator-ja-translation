@@ -25,7 +25,7 @@ ui.workshop.thumbnail_optional.label,Workshop upload field label for an optional
 ui.tutorial.deck.pick_up.gamepad.instruction,Legacy tutorial instruction for picking up a whole card deck. Preserve <Right Bumper> controller-button token.,<Right Bumper> and hold your pointer on the deck.,デッキにポインターを合わせて <Right Bumper> を押し続けてください。
 ui.tutorial.deck.draw.gamepad.instruction,Legacy tutorial instruction for drawing one card by dragging quickly from a deck. Preserve <Right Bumper> controller-button token.,<Right Bumper> and quickly drag away from the deck.,<Right Bumper> を押したまま、デッキの外へ素早くドラッグしてください。
 ui.tutorial.object_menu.mouse.instruction,Legacy mouse tutorial instruction for opening an object's context menu. Preserve <Right Click> token.,<Right Click> on an object to open its menu.,オブジェクトを <Right Click> するとメニューが開きます。
-ui.files.root_folder.label,"File/library breadcrumb for the top-level folder. Angle brackets are visible punctuation, not control tokens.",<Root Folder>,<ルートフォルダ>
+ui.files.root_folder.label,"File/library breadcrumb for the top-level folder. Angle brackets are visible punctuation, not control tokens.",<Root Folder>,〈ルートフォルダ〉
 ui.tutorial.deck.pick_up.vr.instruction,Legacy VR tutorial instruction for picking up a whole card deck. {0} is the controller control; angle brackets form its cue. Hand means the VR hand here.,<{0}> and hold your hand on the deck.,デッキに手を置いて <{0}> を押し続けてください。
 ui.tutorial.deck.draw.vr.instruction,Legacy VR tutorial instruction for drawing one card quickly from a deck. {0} is the controller control; preserve angle brackets.,<{0}> and quickly drag away from the deck.,<{0}> を押したまま、デッキの外へ素早くドラッグしてください。
 ui.settings.network_access.destinations.one_pending.status,Network permissions summary for exactly one distinct requested network destination awaiting a decision.,1 destination pending,接続先1件が保留中
@@ -433,7 +433,7 @@ UDP 3478（送信）
 UDP 4379（送信）
 UDP 4380（送信）"
 ui.players.connection.connecting.tooltip,Connection status while establishing a link to a specific player.,Connecting to this player.,このプレイヤーに接続しています。
-ui.connection.connecting.status,Status while connecting to a multiplayer server; ellipsis indicates work in progress.,Connecting...,接続中...
+ui.connection.connecting.status,Status while connecting to a multiplayer server; ellipsis indicates work in progress.,Connecting...,接続中…
 ui.console.title,Developer/game command console window title; not a game controller or piece of furniture.,Console,コンソール
 ui.settings.other.console.hotkey_lock.label,Console preference for locking its activation hotkey behavior.,Console Hotkey Lock,コンソールのホットキーを固定
 ui.console.aliases.category,Console help category listing command aliases; no formatting placeholders.,Aliases,エイリアス
@@ -655,7 +655,7 @@ ui.measurement.origin.edge.label,Ruler origin option measuring from the hovered 
 ui.common.edit.button,Shared action editing the selected item; short imperative verb.,Edit,編集
 ui.notes.edit.tooltip,On-screen notes action entering text-edit mode.,Edit Note,メモを編集
 ui.tags.edit.button,Action opening tag editing for the selected objects or zone.,Edit Tags,タグを編集
-ui.tags.edit_open.button,Legacy tag-edit action with ellipsis indicating a further dialog.,Edit Tags...,タグを編集...
+ui.tags.edit_open.button,Legacy tag-edit action with ellipsis indicating a further dialog.,Edit Tags...,タグを編集…
 ui.fog.tags.edit.tooltip,Action help editing interaction tags on a Fog of War zone.,Edit tags on fog of war zone.,フォグ・オブ・ウォーゾーンのタグを編集します。
 ui.players.hands.tags.edit.tooltip,Action help editing interaction tags on a player card-area zone.,Edit tags on hand zone.,手札ゾーンのタグを編集します。
 ui.hidden_zone.tags.edit.tooltip,Action help editing interaction tags on a hidden-information zone.,Edit tags on hidden zone.,非公開ゾーンのタグを編集します。
@@ -952,7 +952,7 @@ ui.common.assets.image.label,"Image asset field, section heading or asset type c
 ui.custom.jigsaw.show_solution.label,Jigsaw option displaying the finished puzzle image on its board. Context: UI/CustomObjectMenu.cs.,Show Solution,完成図を表示
 ui.common.assets.image_url.label,Field label for a direct image address; retain URL abbreviation.,Image URL,画像URL
 ui.custom.dice.image.tooltip,Custom Dice image field help. The artwork must follow the texture template for the selected dice type; the template is exported with the Save Template button in the Object Creator. Save Template and Object Creator are UI names.,Artwork laid out on the template for this dice type. Get the template with Save Template in the Object Creator.,このサイコロの種類のテンプレートに沿って配置した画像です。テンプレートはオブジェクトクリエイターの「テンプレートを保存」で入手できます。
-ui.settings.theme_editor.import_export.action,Theme editor popup offering Steam publishing and browsing plus text import/export.,Import/Export...,インポート／エクスポート...
+ui.settings.theme_editor.import_export.action,Theme editor popup offering Steam publishing and browsing plus text import/export.,Import/Export...,インポート／エクスポート…
 ui.workshop.invalid_id.error,Workshop upload validation error for an invalid numeric Workshop item ID. Context: Managers/WorkshopMenuSession.cs.,Invalid Workshop ID.,ワークショップIDが無効です。
 ui.settings.graphics.anisotropic_filtering.tooltip,Graphics setting tooltip explaining clearer textures viewed at an angle. Context: Settings/Config/ConfigGraphics.cs.,Improves texture quality at angles. Recommended on unless starved for performance.,斜めから見たときのテクスチャ品質を向上させます。動作に余裕がない場合を除き、オンを推奨します。
 ui.server_browser.players_online.suffix,Short suffix after the count of people currently playing Tabletop Simulator. Context: UI/UIFrontEnd.Servers.cs.,In-Game,ゲーム内
@@ -1082,7 +1082,7 @@ ui.input.load_camera_view.label,Control binding for restoring a saved camera vie
 ui.settings.network_access.permissions.load_mod.tooltip,Network permissions tooltip shown before any mod is loaded. Context: UI/NetworkPermissionsView.cs.,Load a mod to view its permissions.,権限を表示するにはMODを読み込んでください。
 ui.common.library.sort.loaded.option,Library sort choice using the time a game was last loaded. Context: Managers/GamesCatalog.cs.,Loaded,読み込み完了
 ui.loading.progress.label,Title on the loading progress bar. Context: UI/UIFrontEnd.Status.cs.,Loading,読み込み中
-ui.loading.pending.status,Temporary loading status while content is being fetched. Context: UI/UIFrontEnd.Search.cs.,Loading...,読み込み中...
+ui.loading.pending.status,Temporary loading status while content is being fetched. Context: UI/UIFrontEnd.Search.cs.,Loading...,読み込み中…
 ui.files.location.local.option,File destination choice for this computer rather than cloud storage. Context: UI/UIFrontEnd.Dialogs.cs.,Local,ローカル
 ui.settings.network_access.destination.local_network.label,Network permission destination category for addresses on the local network. Context: UI/NetworkPermissionsView.cs.,Local Network,ローカルネットワーク
 ui.tools.gizmo.coordinate_space.tooltip,Transform tool tooltip distinguishing selected-object axes from world axes.,Local: Gizmos are in selected object's rotation. Global: Gizmos are in global rotation.,ローカル：ギズモは選択オブジェクトの回転に合わせます。グローバル：ギズモはグローバル座標の回転に合わせます。
@@ -1156,7 +1156,7 @@ ui.game_options.game_info.minimum_players.label,Game metadata field for the smal
 ui.game_options.game_info.minimum_playing_time.label,Game metadata field for the shortest expected play duration.,Minimum Playing Time,最短プレイ時間
 ui.settings.other.tab,Settings navigation label for the last page which holds every remaining option; translate as Other rather than Miscellaneous. Context: UI/UIFrontEnd.Settings.cs.,Other,その他
 ui.settings.other.title,Title for miscellaneous settings.,Misc. Settings,その他の設定
-ui.settings.other.open.action,Action opening further miscellaneous settings.,Misc. Settings...,その他の設定...
+ui.settings.other.open.action,Action opening further miscellaneous settings.,Misc. Settings...,その他の設定…
 ui.games.miscellaneous.category,General miscellaneous category for entries outside named groups.,Miscellaneous,その他
 ui.settings.vr.missing_binding_warning.label,VR checkbox displaying a warning when an action lacks a control binding. Context: Managers/VRSettingsCatalog.cs.,Missing Binding Warning,キー割り当て未設定の警告
 game.dlc.mistfall.name,Licensed DLC game title Mistfall; retain official title.,Mistfall,Mistfall
@@ -1625,7 +1625,7 @@ ui.object_menu.script.copy_guid_lua,"Object right-click menu action, in the Scri
 ui.object_menu.save_selection.action,Object-menu action to save one or more selected objects to the Saved Objects library.,Save Object(s),オブジェクトを保存
 ui.camera.save_slot.label,Camera-save slot caption; {0} is the numbered camera slot.,Save Slot {0},セーブスロット {0}
 ui.help.save_load.description,Help text describing saving a table session and continuing later.,Save a game you've been playing for a long time and load it again when you're ready to continue.,長時間プレイしているゲームをセーブし、再開したいときに読み込めます。
-ui.settings.theme_editor.save_as.action,Theme editor command to save the current theme under another name.,Save as...,名前を付けて保存...
+ui.settings.theme_editor.save_as.action,Theme editor command to save the current theme under another name.,Save as...,名前を付けて保存…
 ui.object_menu.save_to_chest.action,Legacy object-library action to save an object into the personal chest.,Save to Chest,チェストに保存
 ui.modding.scripting.save_play.tooltip,Script editor tooltip explaining that Save & Play reloads the last opened save and discards nonscript table changes.,Saves script changes to the last opened save and reloads the game with those changes. Any changes unrelated to scripts will be lost.,スクリプトの変更を最後に開いたセーブに保存し、その変更を反映してゲームを再読み込みします。スクリプト以外の変更は失われます。
 ui.common.saving.status,Progress status while changes or a file are being saved.,Saving,保存中
@@ -2048,7 +2048,7 @@ ui.common.asset_url.lut_image.tooltip,"Game Options > Lighting, Custom LUT field
 ui.common.asset_url.choose_file.tooltip,"Tooltip for the folder button inside asset URL fields. It opens the asset picker, where the player chooses a file from their computer, their Steam Cloud, or the current game's assets. Cloud means the player's Steam Cloud files.","Choose a file from your computer, your Cloud, or this game",パソコン、クラウド、またはこのゲームからファイルを選択
 ui.custom_token.image_url.tooltip,"Custom Token image field help. The token's outline is traced from the image's transparency, so a transparent PNG shapes the token.",The token's image. Use a PNG with transparency to shape the token.,トークンの画像です。透明部分のあるPNGを使うと形を作れます。
 ui.custom_model.url.tooltip,Custom Model mesh field help. The model must be triangulated (all faces split into triangles) in the modeling program before import.,The model file. Triangulate the model before importing it.,モデルファイルです。インポート前に三角形分割してください。
-ui.common.assets.uploading.placeholder,"Temporary placeholder while uploading the selected custom asset. Short progress status, not an upload command.",Uploading...,アップロード中...
+ui.common.assets.uploading.placeholder,"Temporary placeholder while uploading the selected custom asset. Short progress status, not an upload command.",Uploading...,アップロード中…
 ui.tutorial.camera_pan.gamepad_instruction,Legacy gamepad camera-pan instruction; retain the <Dpad> control token.,Use <Dpad> to pan the camera around.,<Dpad> でカメラを平行移動します。
 ui.tutorial.object_rotate.gamepad_instruction,Legacy gamepad object-rotation instruction; retain <Right Trigger> and <Left Trigger> tokens.,Use <Right Trigger> or <Left Trigger> while holding an object.,オブジェクトを持った状態で <Right Trigger> または <Left Trigger> を使います。
 ui.tutorial.camera_pan.keyboard_instruction,Legacy keyboard camera-pan instruction; retain the <WASD> control token.,Use <WASD> to pan the camera around.,<WASD> でカメラを平行移動します。
@@ -2073,7 +2073,7 @@ ui.games.genre.user_interface.label,Workshop/game tag for scripted user-interfac
 ui.games.genre.utility.label,Workshop/game tag for utility tools and helpers.,Utility,ユーティリティ
 ui.settings.other.table.visual_mode.tooltip,Visual-mode tooltip comparing realistic rendering and abstract high-contrast Pure Mode.,"Render the game realistically, or in a more abstract high-contrast style.",ゲームをリアルに描画するか、より抽象的なハイコントラストの見た目で描画します。
 ui.settings.vr.title,Settings navigation label for the virtual-reality category (its controls and interface preferences).,VR,VR
-ui.settings.vr.open.action,Button opening VR settings; ellipsis indicates another menu opens.,VR Settings...,VR設定...
+ui.settings.vr.open.action,Button opening VR settings; ellipsis indicates another menu opens.,VR Settings...,VR設定…
 ui.modding.scripting.vscode_debug.label,Script editor option for debugging through VS Code; retain the product name.,VS Code Debug,VS Codeデバッグ
 ui.settings.display.vsync.label,Graphics option for vertical synchronization; retain the familiar VSync abbreviation.,VSync,垂直同期
 ui.object.value.label,"Object field for a numeric value or rotation value, including a die's upward face.",Value,値
@@ -2399,7 +2399,7 @@ ui.settings.theme_editor.section.console,Theme editor section heading grouping s
 ui.settings.theme_editor.section.shape,"Theme editor section heading for whole-interface percentage sliders (text size, spacing, corner roundness, border width, shadow depth) and the font. Advanced headings expand or collapse. Keep concise.",Size & Shape,大きさと形
 ui.settings.theme_editor.section.custom_colors,Theme editor section heading (Advanced mode) for colors the player adds to the theme and names themselves. Advanced headings expand or collapse. Keep concise.,Custom Colors,カスタムカラー
 ui.settings.theme_editor.custom_colors.add.action,Theme editor button under Custom Colors that asks for a name and adds a new named color to the theme. Keep the leading plus sign.,+ Add Color,+ 色を追加
-ui.settings.theme_editor.custom_colors.add.prompt,"Theme editor dialog prompt asking for the name of a new custom color, saved into the current theme.",Save color as...,色に名前を付けて保存...
+ui.settings.theme_editor.custom_colors.add.prompt,"Theme editor dialog prompt asking for the name of a new custom color, saved into the current theme.",Save color as...,色に名前を付けて保存…
 ui.settings.theme_editor.custom_colors.row.tooltip,Theme editor tooltip on a custom color row: the color belongs to this theme and can be chosen by name for colors in Components mode.,A color of this theme's own. Choose it by name for any color in Components.,このテーマ独自の色です。「コンポーネント」内のどの色にも、名前を指定して使えます。
 ui.settings.theme_editor.custom_colors.delete.tooltip,Theme editor tooltip on the button that deletes a custom color from the theme.,Delete color,色を削除
 ui.settings.theme_editor.custom_colors.invalid_name.error,"Theme editor error when a new custom color's name is empty or uses characters other than letters, numbers, spaces, hyphens and underscores.","Color names need a letter or number, and may use only letters, numbers, spaces, hyphens and underscores.",色の名前には文字か数字が必要です。使えるのは文字、数字、スペース、ハイフン、アンダースコアのみです。
@@ -2643,9 +2643,9 @@ ui.feedback.steam_connection.error,"Built-in player notification from Managers/N
 ui.feedback.object_transfer_size.error,"Built-in player notification from Managers/ManagerPhysicsObject.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Saved object is too large to transfer.,保存したオブジェクトが大きすぎて転送できません。
 ui.feedback.save_transfer_size.error,"Built-in player notification from Managers/ManagerPhysicsObject.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Save is too large to transfer.,セーブが大きすぎて転送できません。
 ui.feedback.local_assets_multiplayer.warning,"Built-in player notification from Managers/ManagerPhysicsObject.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Local files currently loaded. These will not work in multiplayer.,ローカルファイルが読み込まれています。これらはマルチプレイでは使えません。
-ui.feedback.host_migration_start.status,"Built-in player notification from Managers/HostMigrationManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Starting Server Host Migration...,サーバーホストの移行を開始しています...
+ui.feedback.host_migration_start.status,"Built-in player notification from Managers/HostMigrationManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Starting Server Host Migration...,サーバーホストの移行を開始しています…
 ui.feedback.host_migration_size.error,"Built-in player notification from Managers/HostMigrationManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Save is too large to transfer for Host Migration.,セーブが大きすぎて、ホスト移行で転送できません。
-ui.feedback.become_host.status,"Built-in player notification from Managers/HostMigrationManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Migrating server host to you...,サーバーホストをあなたに移行しています...
+ui.feedback.become_host.status,"Built-in player notification from Managers/HostMigrationManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Migrating server host to you...,サーバーホストをあなたに移行しています…
 ui.feedback.cloud_reload.status,"Built-in player notification from Managers/CloudAssetUploadSession.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Reloading the game to replace all files with their Steam Cloud versions. Resave the game now.,すべてのファイルをSteamクラウド版に置き換えるため、ゲームを再読み込みします。今すぐゲームを保存し直してください。
 ui.feedback.host_no_dlc.status,"Built-in player notification from Managers/DLCManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",The host owns no DLC.,ホストはDLCを所有していません。
 ui.feedback.screenshot.status,"Built-in player notification from Serialize/ScreenshotUtility.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",Screenshot taken.,スクリーンショットを撮影しました。
@@ -2689,7 +2689,7 @@ ui.feedback.connect_failed.error,"Built-in player notification from Managers/Net
 ui.feedback.missing_player.error,Built-in player notification from Managers/NetworkUI.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,Player {0} does not exist.,プレイヤー {0} は存在しません。
 ui.feedback.dlc_not_owned.error,Built-in player notification from Managers/DLCManager.cs. Translate the complete message. {0} is the DLC title. Keep supplied names and technical details unchanged; arguments may move for grammar.,You do not own DLC {0}. Cannot load.,DLC {0} を所有していないため、読み込めません。
 ui.feedback.expansion_not_owned.error,Built-in player notification from Managers/DLCManager.cs. Translate the complete message. {0} is the expansion title. Keep supplied names and technical details unchanged; arguments may move for grammar.,Expansion {0} not owned.,拡張 {0} を所有していません。
-ui.feedback.expansion_loading.status,Built-in player notification from Managers/DLCManager.cs. Translate the complete message. {0} is the expansion title. Keep supplied names and technical details unchanged; arguments may move for grammar.,Expansion {0} loading...,拡張 {0} を読み込んでいます...
+ui.feedback.expansion_loading.status,Built-in player notification from Managers/DLCManager.cs. Translate the complete message. {0} is the expansion title. Keep supplied names and technical details unchanged; arguments may move for grammar.,Expansion {0} loading...,拡張 {0} を読み込んでいます…
 ui.feedback.image_saved.status,Built-in player notification from Serialize/ScreenshotUtility.cs. Translate the complete message. {0} is the saved image file path. Keep supplied names and technical details unchanged; arguments may move for grammar.,Image saved to {0},画像を {0} に保存しました
 ui.feedback.object_fell.error,Built-in player notification from NetPhysObject/NetPhysObject.cs. Translate the complete message. {0} is the object name. Keep supplied names and technical details unchanged; arguments may move for grammar.,Destroying {0} because it fell through the world.,{0} がワールドの下に落ちたため削除します。
 ui.feedback.permission_search.error,"Complete permission-denied message. Notebook, counter, calculator, clock and music player are built-in UI/object names. Digital and Music refer to permission categories.",You do not have permission to search.,検索する権限がありません。
@@ -2839,8 +2839,8 @@ ui.feedback.player_color.status,"Multiplayer game-chat notice when a player take
 ui.feedback.player_blocked.status,"Multiplayer game-chat notice when a blocked player tries to connect. {0} is the player-authored name, passed literally. Bracketed text points to the blocked-player settings.",{0} is blocked. [Configuration -> Blocked],{0} はブロックされています。[環境設定 -> ブロック]
 ui.feedback.player_connected.status,"Multiplayer game-chat notice when a player joins. {0} is the player-authored name, passed literally. Complete sentence.",{0} connected.,{0} が接続しました。
 ui.feedback.player_disconnected.status,"Multiplayer game-chat notice when a player leaves. {0} is the player-authored name, passed literally. Complete sentence.",{0} has disconnected.,{0} が切断しました。
-ui.feedback.fast_forward.status,Multiplayer game-chat status while the host restores a newer rewind snapshot of the table.,Fast-forwarding time...,時間を早送りしています...
-ui.feedback.rewind.status,Multiplayer game-chat status while the host restores an older rewind snapshot of the table.,Rewinding time...,時間を巻き戻しています...
+ui.feedback.fast_forward.status,Multiplayer game-chat status while the host restores a newer rewind snapshot of the table.,Fast-forwarding time...,時間を早送りしています…
+ui.feedback.rewind.status,Multiplayer game-chat status while the host restores an older rewind snapshot of the table.,Rewinding time...,時間を巻き戻しています…
 ui.feedback.bag_reordered.status,Multiplayer game-chat notice after a player reorders the contents of a bag through Search. {0} is the player-authored name and {1} is the bag object GUID. Keep both arguments literal.,{0} has changed the order of items in the bag ({1}).,{0} が袋の中のアイテムの順番を変更しました（{1}）。
 ui.feedback.deck_reordered.status,Multiplayer game-chat notice after a player reorders cards in a deck through Search. {0} is the player-authored name and {1} is the deck object GUID. Keep both arguments literal.,{0} has changed the order of cards in the deck ({1}).,{0} がデッキ内のカードの順番を変更しました（{1}）。
 ui.feedback.table_flip_failed.status,Humorous multiplayer game-chat notice when table flipping is not allowed. {0} is the player-authored name and {1} is the host-generated pretend die roll. Keep 1d20 dice notation and arguments literal.,{0} tries to flip the table but is too weak! (Strength check failed 1d20 = {1}),{0} はテーブルをひっくり返そうとしたが、力が足りなかった！（筋力判定失敗 1d20 = {1}）
@@ -2877,7 +2877,7 @@ ui.settings.theme_editor.components.unlisted.note,Theme editor Components tab no
 ui.settings.theme_editor.components.narrow.label,Theme editor Components tab: tab beside All Widths. Settings on it apply only while the game's interface is narrower than the width shown next to it. Short tab caption.,Narrow Window,狭いウィンドウ
 ui.settings.theme_editor.components.narrow.tooltip,"Theme editor Components tab: tooltip for the All Widths / Narrow Window tabs and the width field beside them. Width means the width of the game's interface, in interface pixels.","Narrow Window settings apply only while the interface is narrower than this width. Unset, they follow All Widths.",「狭いウィンドウ」の設定は、インターフェースがこの幅より狭い場合にのみ適用されます。未設定の項目は「すべての幅」に従います。
 ui.settings.theme_editor.components.layout.title,"Theme editor Components tab: section heading over padding, margin, rotation, offset, scale and width settings of an override for one menu or one control. Keep concise.",Position & Size,位置と大きさ
-ui.settings.theme_editor.description.placeholder,"Theme editor default description for old custom themes; invitation to edit, maximum 200 characters.",Add a theme description...,テーマの説明を追加...
+ui.settings.theme_editor.description.placeholder,"Theme editor default description for old custom themes; invitation to edit, maximum 200 characters.",Add a theme description...,テーマの説明を追加…
 ui.settings.theme_editor.description.auto,"Italic description of the built-in Auto theme, which follows OS appearance.",Automatically follows your system's light or dark appearance.,システムのライト／ダーク表示に自動で合わせます。
 ui.settings.theme_editor.description.light,Description of the built-in light theme.,"Clear eyes, full hearts.",澄んだ瞳、満ちた心。
 ui.settings.theme_editor.description.dark,Description of the built-in dark theme.,...and that means comfort.,……つまり、快適ということ。
@@ -2896,8 +2896,8 @@ ui.settings.theme_editor.workshop.success,Theme Workshop publishing UI. Applies 
 ui.settings.theme_editor.workshop.agreement,Theme Workshop publishing UI. Applies to a saved interface theme; Workshop is the Steam community content service.,"Accept the Steam Workshop agreement, then retry.",Steamワークショップの規約に同意してから、再試行してください。
 ui.settings.theme_editor.description.edit.tooltip,Tooltip on the theme description pencil button. Opens the description text editor.,Edit Description.,説明を編集します。
 ui.settings.theme_editor.workshop.publish_action,Publish action in the theme Import/Export menu. Opens a review before publishing to Steam Workshop.,Publish to Steam,Steamに公開
-ui.settings.theme_editor.workshop.browse_action,Browse all interface themes published on Steam Workshop.,Browse all themes...,すべてのテーマを見る...
-ui.settings.theme_editor.edit_text.action,"Opens the theme's JSON in its own window, to copy or edit and import, from the Import/Export menu.",Edit JSON...,JSONを編集...
+ui.settings.theme_editor.workshop.browse_action,Browse all interface themes published on Steam Workshop.,Browse all themes...,すべてのテーマを見る…
+ui.settings.theme_editor.edit_text.action,"Opens the theme's JSON in its own window, to copy or edit and import, from the Import/Export menu.",Edit JSON...,JSONを編集…
 ui.settings.theme_editor.from_game_light.button,Read-only light interface theme supplied by the currently loaded game.,From Game (Light),ゲームから（ライト）
 ui.settings.theme_editor.from_game_dark.button,Read-only dark interface theme supplied by the currently loaded game.,From Game (Dark),ゲームから（ダーク）
 ui.common.sections.expand_all.action,Section-header context menu: expand all collapsible sections in this panel,Expand all,すべて展開
@@ -2910,13 +2910,13 @@ ui.settings.theme_editor.workshop.remove_confirmation,"Theme Workshop action, co
 ui.settings.theme_editor.workshop.post_upload.description,Guidance after publishing a new theme to Steam Workshop. Themes do not need screenshots.,You still need to visit your Workshop page and make the theme public.,ワークショップのページで、テーマを公開設定にする必要があります。
 ui.settings.theme_editor.workshop.unsubscribe_action,Unsubscribe button tooltip for a downloaded interface theme.,Unsubscribe.,サブスクライブを解除します。
 ui.settings.theme_editor.workshop.unsubscribe_confirmation,Confirmation before unsubscribing and removing a downloaded interface theme.,Unsubscribe from this theme and remove it from your themes?,このテーマのサブスクライブを解除して、テーマ一覧から削除しますか？
-ui.settings.theme_editor.workshop.browse_mine_action,Open UI themes published by the current user on Steam.,Published themes...,公開したテーマ...
-ui.settings.theme_editor.workshop.update_action,Theme transfer menu action: upload saved edits to the original Steam Workshop item owned by this player. Disabled until changes are saved locally.,Publish update to Steam...,Steamに更新を公開...
+ui.settings.theme_editor.workshop.browse_mine_action,Open UI themes published by the current user on Steam.,Published themes...,公開したテーマ…
+ui.settings.theme_editor.workshop.update_action,Theme transfer menu action: upload saved edits to the original Steam Workshop item owned by this player. Disabled until changes are saved locally.,Publish update to Steam...,Steamに更新を公開…
 ui.settings.theme_editor.search.keywords,Search keyword for user interface color themes; used alongside the English word themes.,themes,テーマ
-ui.settings.theme_editor.workshop.view_action,Open this theme's Steam Workshop page.,View on Steam...,Steamで表示...
-ui.settings.theme_editor.workshop.browse_subscribed_action,Open the user's subscribed UI themes on Steam.,Subscribed themes...,サブスクライブ中のテーマ...
+ui.settings.theme_editor.workshop.view_action,Open this theme's Steam Workshop page.,View on Steam...,Steamで表示…
+ui.settings.theme_editor.workshop.browse_subscribed_action,Open the user's subscribed UI themes on Steam.,Subscribed themes...,サブスクライブ中のテーマ…
 ui.settings.theme_editor.use.action,Apply this theme from a global search result.,Use This Theme,このテーマを使用
-ui.settings.theme_editor.description.save_as_placeholder,Placeholder for a newly saved theme description; preserve angle brackets.,<Add description...>,<説明を追加...>
+ui.settings.theme_editor.description.save_as_placeholder,Placeholder for a newly saved theme description; preserve angle brackets.,<Add description...>,〈説明を追加…〉
 ui.settings.theme_editor.workshop.description_required.tooltip,Explains why publishing requires a saved description.,Add and save a description before publishing this theme.,このテーマを公開する前に、説明を追加して保存してください。
 ui.settings.theme_editor.workshop.pending_update.tooltip,Warning for unpublished saved changes; double-click starts the update.,Saved changes have not been published to Steam. Double-click to publish the update.,保存した変更はSteamに公開されていません。ダブルクリックで更新を公開します。
 ui.settings.theme_editor.auto_light.tooltip,Explains the sun marker on the most recently selected light theme.,"This is the most recently selected Light theme.
@@ -3217,7 +3217,7 @@ ui.help_view.search.title,"Help pages (the Script window's Help page, the script
 ui.help_view.picker.empty,"Help pages (the Script window's Help page, the scripting API's documentation, and the Help window's knowledge base): shown in a list of help pages or headings when the search matches none of them.",Nothing matches.,一致する項目はありません。
 ui.help_view.details.tooltip,"Help pages (the Script window's Help page, the scripting API's documentation, and the Help window's knowledge base): tooltip of the small info button at the end of a row in a docs table, which jumps to that function's or variable's details further down the page.",Details,詳細
 ui.help_view.menu.edit,"Help pages (the Script window's Help page, the scripting API's documentation, and the Help window's knowledge base): entry in the menu a right-click on a page opens, which opens the page's source text to edit (shown only in the Unity Editor, to the game's developers). Short.",Edit,編集
-ui.help_view.menu.view_online,"Help pages (the Script window's Help page, the scripting API's documentation, and the Help window's knowledge base): entry in the menu a right-click on a page opens, which opens the same page on its website in the web browser, at the place clicked (the menu is shown only in the Unity Editor, to the game's developers). Short; the ellipsis says it opens something outside the game.",View Online...,オンラインで表示...
+ui.help_view.menu.view_online,"Help pages (the Script window's Help page, the scripting API's documentation, and the Help window's knowledge base): entry in the menu a right-click on a page opens, which opens the same page on its website in the web browser, at the place clicked (the menu is shown only in the Unity Editor, to the game's developers). Short; the ellipsis says it opens something outside the game.",View Online...,オンラインで表示…
 ui.controls.title,"Title of the Controls window (the keyboard and controller controls reference, formerly called Help), and its entry in the Menu and the search. Help is now the knowledge base's window.",Controls,操作
 ui.common.right_click_for_options.tooltip,"A tooltip on something whose options are in its right-click menu (the Script window's Library title, say).",Right-click for options,右クリックでオプション
 ui.input.ping.label,Input binding label: point out the cursor location to everyone with the existing visible ping arrow. Not network latency.,Ping Location,位置ピン
@@ -4551,8 +4551,8 @@ ui.settings.graphics.dlss.renderer,Unavailable setting feedback when the active 
 ui.settings.graphics.dlss.managed,Reason shown when a player tries to adjust render scale or anti-aliasing while DLSS is active.,DLSS controls render resolution and anti-aliasing. Turn it off to change this setting.,DLSSがレンダー解像度とアンチエイリアスを制御しています。この設定を変えるにはDLSSをオフにしてください。
 ui.objects.table_builder.undo.tooltip,"Table Builder history button beside Table Presets. Undo reverses the last change to the table's settings, preset or saved table choice made in this window; Redo reapplies it.",Undo,元に戻す
 ui.objects.table_builder.redo.tooltip,"Table Builder history button beside Table Presets. Undo reverses the last change to the table's settings, preset or saved table choice made in this window; Redo reapplies it.",Redo,やり直す
-ui.objects.table_builder.save_as.action,Table Builder icon button tooltip beside the Table Presets dropdown. Saves the current table settings as a new Saved Table under a name the player enters; Saved Tables are listed in the Table Presets dropdown in every game. Short action name.,Save As...,名前を付けて保存...
-ui.objects.table_builder.save_as.prompt,"Table Builder Save As dialog prompt asking for a name for a new Saved Table (the player's own table preset, stored in the Saved Tables folder).",Save current table as...,現在のテーブルを別名で保存...
+ui.objects.table_builder.save_as.action,Table Builder icon button tooltip beside the Table Presets dropdown. Saves the current table settings as a new Saved Table under a name the player enters; Saved Tables are listed in the Table Presets dropdown in every game. Short action name.,Save As...,名前を付けて保存…
+ui.objects.table_builder.save_as.prompt,"Table Builder Save As dialog prompt asking for a name for a new Saved Table (the player's own table preset, stored in the Saved Tables folder).",Save current table as...,現在のテーブルを別名で保存…
 ui.objects.table_builder.save_as.overwrite_confirmation,Table Builder Save As confirmation when a Saved Table with the entered name already exists. {0} is that name. The Overwrite button replaces the saved file; Cancel keeps it.,A saved table named {0} already exists. Overwrite it?,{0} という名前の保存したテーブルがすでにあります。上書きしますか？
 ui.objects.table_builder.save_as.reserved_name.error,Table Builder Save As error when the entered name matches a built-in table preset (such as Gaming Table) or the Custom status shown in the Table Presets dropdown. {0} is the entered name.,{0} is already used by the Table Presets list. Choose another name.,{0} はテーブルプリセット一覧ですでに使われています。別の名前を選んでください。
 ui.objects.table_builder.save.failed.error,"Table Builder error dialog when a Saved Table file can't be written, for example because the Saved Tables folder is read-only. {0} is the saved table's name.",The table couldn't be saved as {0}.,テーブルを {0} として保存できませんでした。
