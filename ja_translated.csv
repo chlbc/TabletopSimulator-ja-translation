@@ -3020,7 +3020,7 @@ ui.common.status.label,Caption for the acknowledged save checkpoint status in a 
 ui.settings.controls.capture_prompt,Visible active binding capture instruction in Controls and Search. A keyboard key or controller button is accepted.,Press a key or button,キーかボタンを押してください
 ui.settings.controls.capture_cancel,Visible instruction during binding capture; preserve the literal Esc key name.,Esc cancels; your previous binding is kept.,Escでキャンセルします。以前の割り当ては保持されます。
 ui.games.load_preview.minutes,"Game load preview duration; {0} is a formatted minute count or range, possibly ending with +.",{0} minutes,{0}分
-ui.main_menu.play_tutorial.button,Primary launch button that starts the interactive tutorial.,Play Tutorial,チュートリアルをプレイ
+ui.main_menu.play_tutorial.button,Primary launch button that starts the interactive tutorial.,Play Tutorial,チュートリアル
 ui.main_menu.singleplayer.button,Primary launch button that starts a single-player sandbox session.,Singleplayer,シングルプレイ
 ui.main_menu.multiplayer.button,Primary launch button leading to multiplayer and local hotseat choices.,Multiplayer,マルチプレイ
 ui.multiplayer.host_server.friends_help,Inline explanation of Friends visibility while hosting; retain Steam as a proper name.,Your Steam friends can join this table.,Steamのフレンドがこのテーブルに参加できます。
