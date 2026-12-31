@@ -50,5 +50,5 @@ feel free to open an issue, start a discussion, or submit a PR.
 
 ## 下載
 
-- [Steamワークショップ－日本語化／Japanese Translation／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864523773)
-- [Steamワークショップ－日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864196627)
+- [Steam 工作坊－日本語化／Japanese Translation／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864523773)
+- [Steam 工作坊－日本語化 legacy版／Japanese Translation for Legacy Version／ja](https://steamcommunity.com/sharedfiles/filedetails/?id=3864196627)
